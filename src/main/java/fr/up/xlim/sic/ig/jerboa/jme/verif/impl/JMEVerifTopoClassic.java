@@ -970,12 +970,13 @@ public final class JMEVerifTopoClassic {
 
             // i and j orbit
             case 5:
+                //JMERule rule = graph.getRule();
                 if (graph.isLeft())
                     return 1;
-                else if (graph.getRule().left.getHooks().isEmpty())
+                else if (((JMERule)graph.getRule()).left.getHooks().isEmpty())
                     return -1;
                 else { // We need to check all hooks!
-                    List/*<JMENode>*/ hooks = graph.getRule().left.getHooks();
+                    List/*<JMENode>*/ hooks = ((JMERule)graph.getRule()).left.getHooks();
                     for (int k = 0; k < hooks.size(); k++) {
                         JMENode hook = (JMENode) hooks.get(k);
                         pos_i = orbit.indexOf(i);
