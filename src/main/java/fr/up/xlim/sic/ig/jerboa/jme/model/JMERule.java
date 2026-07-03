@@ -21,7 +21,8 @@ public final class JMERule implements JMEElement, Cloneable, Comparable/*<JMERul
 
 	protected final String midprocess;
 
-	/*@ accessible left.nodes.seq;
+	/*@ model_behavior
+	  @ accessible left.nodes.seq;
 	  @ helper model public boolean hasHookIfNotEmpty() {
 	      return (left.nodes.seq.length > 0) ==>
 	       (\exists \bigint i; 0 <= i && i < left.nodes.seq.length; ((JMENode)left.nodes.seq[i]).kind == JMENodeKind.HOOK);

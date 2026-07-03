@@ -37,19 +37,22 @@ public final class JMEGraph implements JMEElement {
         }
       @*/
 
-    /*@ accessible arcs,arcs.seq;
+    /*@ model_behavior
+      @ accessible arcs,arcs.seq;
       @ helper model public boolean arcsAreUnique() {
         return !(\exists int a; 0 <= a && a < arcs.seq.length; (\exists int b; a < b && b < arcs.seq.length; arcs.seq[a] == arcs.seq[b]));
       }
       @*/
 
-    /*@ accessible nodes,nodes.seq;
+    /*@ model_behavior
+      @ accessible nodes,nodes.seq;
       @ helper model public boolean nodesAreUnique() {
         return !(\exists int a; 0 <= a && a < nodes.seq.length; (\exists int b; a < b && b < nodes.seq.length; nodes.seq[a] == nodes.seq[b]));
       }
       @*/
 
-    /*@ accessible arcs,arcs.seq,nodes,nodes.seq;
+    /*@ model_behavior
+      @ accessible arcs,arcs.seq,nodes,nodes.seq;
       @ helper model public boolean arcsAreInGraph() {
         return (\forall \bigint a; 0 <= a && a < arcs.seq.length;
                  (\exists int b; 0 < b && b < nodes.seq.length; ((JMEArc)arcs.seq[a]).a == nodes.seq[b])
