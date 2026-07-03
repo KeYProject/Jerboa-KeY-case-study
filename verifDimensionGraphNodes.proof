@@ -5631,7 +5631,7 @@
                                                 (rule "ifthenelse_negated" (formula "13") (term "0"))
                                                 (rule "hide_left" (formula "1") (inst "b=  \\if (  boolean::select(heapAfter_size,
                          graph,
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::select(heapAfter_size,
                                                                 graph,
@@ -5651,16 +5651,16 @@
                                                 (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heap,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__0<<selectSK>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=  \\if (java_lang_Object_created__0<<selectSK>> = TRUE)
       \\then (java_util_Collection_seq_0<<selectSK>>)
@@ -5731,7 +5731,7 @@
                                                 (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heapAfter_size,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (Seq::select(heapAfter_size,
                          java.util.List::final(graph,
@@ -5816,17 +5816,17 @@
                                                 (rule "hide_left" (formula "2") (inst "b=wellFormed(heap)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    self,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=(  fr.up.xlim.sic.ig.jerboa.jme.verif.impl.JMEVerifTopoClassic::exactInstance(self)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    rule,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    graph,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=measuredByEmpty<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=java.lang.Object::<inv>(heap,
@@ -5953,7 +5953,7 @@
                                                 (rule "hide_left" (formula "3") (inst "b=  \\if (  boolean::select(heap,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (Seq::select(heap,
                          java.util.List::final(graph,
@@ -5981,31 +5981,31 @@
                                                 (rule "hide_left" (formula "3") (inst "b=(exc_1 = null)<<origin(\"<none> (implicit)\",\"[ensures @ file List.java @ line 20, ensures (implicit)]\")>>"))
                                                 (rule "hide_left" (formula "3") (inst "b=  \\if (  boolean::select(heap,
                          result_get,
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__3<<selectSK>>"))
                                                 (rule "hide_left" (formula "3") (inst "b=  \\if (java_lang_Object_created__3<<selectSK>> = TRUE)
       \\then (java_lang_Object_created__3<<selectSK>>)
       \\else (boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__2<<selectSK>>"))
                                                 (rule "hide_left" (formula "3") (inst "b=  java_lang_Object_created__2<<selectSK>> = TRUE
 |   boolean::select(anon_heap_get<<anonHeapFunction>>,
                     result_get,
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE"))
                                                 (rule "hide_left" (formula "3") (inst "b=  java_lang_Object_created__0<<selectSK>> = TRUE
 |   boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                     java.util.List::final(graph,
                                           fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE
 |   Seq::select(anon_heap_get<<anonHeapFunction>>,
                 java.util.List::final(graph,
@@ -7109,7 +7109,7 @@
                                           (rule "ifthenelse_negated" (formula "12") (term "0"))
                                           (rule "hide_left" (formula "1") (inst "b=  \\if (  boolean::select(heapAfter_size,
                          graph,
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::select(heapAfter_size,
                                                                 graph,
@@ -7129,16 +7129,16 @@
                                           (rule "hide_left" (formula "1") (inst "b=  \\if (  boolean::select(heap,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__0<<selectSK>>"))
                                           (rule "hide_left" (formula "1") (inst "b=  \\if (java_lang_Object_created__0<<selectSK>> = TRUE)
       \\then (java_util_Collection_seq_0<<selectSK>>)
@@ -7205,7 +7205,7 @@
                                           (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heapAfter_size,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (Seq::select(heapAfter_size,
                          java.util.List::final(graph,
@@ -7290,17 +7290,17 @@
                                           (rule "hide_left" (formula "2") (inst "b=wellFormed(heap)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                           (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    self,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                           (rule "hide_left" (formula "2") (inst "b=(  fr.up.xlim.sic.ig.jerboa.jme.verif.impl.JMEVerifTopoClassic::exactInstance(self)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                           (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    rule,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                           (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    graph,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                           (rule "hide_left" (formula "2") (inst "b=measuredByEmpty<<origin(\"requires (implicit)\", \"[]\")>>"))
                                           (rule "hide_left" (formula "2") (inst "b=java.lang.Object::<inv>(heap,
@@ -7433,7 +7433,7 @@
                                           (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heap,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (Seq::select(heap,
                          java.util.List::final(graph,
@@ -7461,31 +7461,31 @@
                                           (rule "hide_left" (formula "2") (inst "b=(exc_1 = null)<<origin(\"<none> (implicit)\",\"[ensures @ file List.java @ line 20, ensures (implicit)]\")>>"))
                                           (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heap,
                          result_get,
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__3<<selectSK>>"))
                                           (rule "hide_left" (formula "2") (inst "b=  \\if (java_lang_Object_created__3<<selectSK>> = TRUE)
       \\then (java_lang_Object_created__3<<selectSK>>)
       \\else (boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__2<<selectSK>>"))
                                           (rule "hide_left" (formula "2") (inst "b=  java_lang_Object_created__2<<selectSK>> = TRUE
 |   boolean::select(anon_heap_get<<anonHeapFunction>>,
                     result_get,
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE"))
                                           (rule "hide_left" (formula "2") (inst "b=  java_lang_Object_created__0<<selectSK>> = TRUE
 |   boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                     java.util.List::final(graph,
                                           fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE
 |   Seq::select(anon_heap_get<<anonHeapFunction>>,
                 java.util.List::final(graph,
@@ -20581,7 +20581,7 @@
                                                    (rule "ifthenelse_negated" (formula "1") (term "0"))
                                                    (rule "hide_left" (formula "1") (inst "b=  \\if (  boolean::select(heapAfter_size,
                          graph,
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::select(heapAfter_size,
                                                                 graph,
@@ -20603,16 +20603,16 @@
                                                    (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heap,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__0<<selectSK>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=  \\if (java_lang_Object_created__0<<selectSK>> = TRUE)
       \\then (java_util_Collection_seq_0<<selectSK>>)
@@ -20661,7 +20661,7 @@
                                                    (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heapAfter_size,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (Seq::select(heapAfter_size,
                          java.util.List::final(graph,
@@ -20740,17 +20740,17 @@
                                                    (rule "hide_left" (formula "2") (inst "b=wellFormed(heap)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    self,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=(  fr.up.xlim.sic.ig.jerboa.jme.verif.impl.JMEVerifTopoClassic::exactInstance(self)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    rule,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=(  boolean::select(heap,
                    graph,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=measuredByEmpty<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=java.lang.Object::<inv>(heap, graph)"))
@@ -20772,7 +20772,7 @@
                                                    (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heap,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (Seq::select(heap,
                          java.util.List::final(graph,
@@ -20800,31 +20800,31 @@
                                                    (rule "hide_left" (formula "2") (inst "b=(exc_1 = null)<<origin(\"<none> (implicit)\",\"[ensures @ file List.java @ line 20, ensures (implicit)]\")>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heap,
                          result_get,
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__3<<selectSK>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=  \\if (java_lang_Object_created__3<<selectSK>> = TRUE)
       \\then (java_lang_Object_created__3<<selectSK>>)
       \\else (boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__2<<selectSK>>"))
                                                    (rule "hide_left" (formula "2") (inst "b=  java_lang_Object_created__2<<selectSK>> = TRUE
 |   boolean::select(anon_heap_get<<anonHeapFunction>>,
                     result_get,
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE"))
                                                    (rule "hide_left" (formula "2") (inst "b=  \\if (  java_lang_Object_created__0<<selectSK>> = TRUE
        |   boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                            java.util.List::final(graph,
                                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                           java.lang.Object::<created>)
+                           java.lang.Object::#$created)
          = TRUE)
       \\then (java_util_Collection_seq_1<<selectSK>>)
       \\else (Seq::select(anon_heap_get<<anonHeapFunction>>,
@@ -22158,16 +22158,16 @@
                                                 (rule "hide_left" (formula "1") (inst "b=  \\if (  boolean::select(heap,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__0<<selectSK>>"))
                                                 (rule "hide_left" (formula "1") (inst "b=  \\if (java_lang_Object_created__0<<selectSK>> = TRUE)
       \\then (java_util_Collection_seq_0<<selectSK>>)
@@ -22247,17 +22247,17 @@
                                                 (rule "hide_left" (formula "1") (inst "b=wellFormed(heap)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "1") (inst "b=(  boolean::select(heap,
                    self,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "1") (inst "b=(  fr.up.xlim.sic.ig.jerboa.jme.verif.impl.JMEVerifTopoClassic::exactInstance(self)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "1") (inst "b=(  boolean::select(heap,
                    rule,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "1") (inst "b=(  boolean::select(heap,
                    graph,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "1") (inst "b=measuredByEmpty<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                 (rule "hide_left" (formula "1") (inst "b=java.lang.Object::<inv>(heap,
@@ -22381,7 +22381,7 @@
                                                 (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heap,
                          java.util.List::final(graph,
                                                fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (Seq::select(heap,
                          java.util.List::final(graph,
@@ -22409,31 +22409,31 @@
                                                 (rule "hide_left" (formula "2") (inst "b=(exc_1 = null)<<origin(\"<none> (implicit)\",\"[ensures @ file List.java @ line 20, ensures (implicit)]\")>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=  \\if (  boolean::select(heap,
                          result_get,
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__3<<selectSK>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=  \\if (java_lang_Object_created__3<<selectSK>> = TRUE)
       \\then (java_lang_Object_created__3<<selectSK>>)
       \\else (boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__2<<selectSK>>"))
                                                 (rule "hide_left" (formula "2") (inst "b=  java_lang_Object_created__2<<selectSK>> = TRUE
 |   boolean::select(anon_heap_get<<anonHeapFunction>>,
                     result_get,
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE"))
                                                 (rule "hide_left" (formula "2") (inst "b=  \\if (  java_lang_Object_created__0<<selectSK>> = TRUE
        |   boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                            java.util.List::final(graph,
                                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                           java.lang.Object::<created>)
+                           java.lang.Object::#$created)
          = TRUE)
       \\then (java_util_Collection_seq_1<<selectSK>>)
       \\else (Seq::select(anon_heap_get<<anonHeapFunction>>,
@@ -32427,7 +32427,7 @@
                              int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
                                                                             fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
                                           up.jerboa.core.JerboaOrbit::$dim),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (java_lang_Object_created__8<<selectSK>>)
 = java_lang_Object_created__7<<selectSK>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=  \\if (  !  int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
@@ -32438,18 +32438,18 @@
                             int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
                                                                            fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
                                          up.jerboa.core.JerboaOrbit::$dim),
-                            java.lang.Object::<created>)
+                            java.lang.Object::#$created)
           = TRUE)
       \\then (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
                                                                             fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
                                           up.jerboa.core.JerboaOrbit::$dim),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(heap,
                              int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
                                                                             fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
                                           up.jerboa.core.JerboaOrbit::$dim),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__8<<selectSK>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=  \\if (  !  int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
                                                            fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
@@ -32461,13 +32461,13 @@
                                int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
                                                                               fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
                                             up.jerboa.core.JerboaOrbit::$dim),
-                               java.lang.Object::<created>)
+                               java.lang.Object::#$created)
              = TRUE))
       \\then (boolean::select(anon_heap_get<<anonHeapFunction>>,
                              int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
                                                                             fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
                                           up.jerboa.core.JerboaOrbit::$dim),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (java_lang_Object_created__7<<selectSK>>)
 = java_lang_Object_created__6<<selectSK>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=  \\if (  !  int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
@@ -32478,7 +32478,7 @@
                             int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
                                                                            fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
                                          up.jerboa.core.JerboaOrbit::$dim),
-                            java.lang.Object::<created>)
+                            java.lang.Object::#$created)
           = TRUE)
       \\then (int::select(anon_heap_size<<anonHeapFunction>>,
                          int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)result_get,
@@ -32593,7 +32593,7 @@
       \\then (boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (java_lang_Object_created__0<<selectSK>>)
 = java_lang_Object_created__5<<selectSK>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=  \\if (  !  java_lang_Object_created__5<<selectSK>>
@@ -32604,7 +32604,7 @@
       \\then (boolean::select(anon_heap_get<<anonHeapFunction>>,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (java_lang_Object_created__5<<selectSK>>)
 = java_lang_Object_created__4<<selectSK>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=  seqLen(\\if (  !  java_lang_Object_created__4<<selectSK>>
@@ -32677,16 +32677,16 @@
        & !  boolean::select(heap,
                             java.util.List::final(graph,
                                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                            java.lang.Object::<created>)
+                            java.lang.Object::#$created)
           = TRUE)
       \\then (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(heap,
                              java.util.List::final(graph,
                                                    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__0<<selectSK>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=geq(seqLen(java_util_Collection_seq_1<<selectSK>>),
     Z(0(#)))"))
@@ -32774,17 +32774,17 @@
                                                    (rule "hide_left" (formula "1") (inst "b=wellFormed(heap)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=(  boolean::select(heap,
                    self,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=(  fr.up.xlim.sic.ig.jerboa.jme.verif.impl.JMEVerifTopoClassic::exactInstance(self)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=(  boolean::select(heap,
                    rule,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=(  boolean::select(heap,
                    graph,
-                   java.lang.Object::<created>)
+                   java.lang.Object::#$created)
  = TRUE)<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=measuredByEmpty<<origin(\"requires (implicit)\", \"[]\")>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=java.lang.Object::<inv>(heap, graph)"))
@@ -32795,7 +32795,7 @@
 |   boolean::select(heap,
                     fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
                                                                        fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE"))
                                                    (rule "hide_left" (formula "1") (inst "b=    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
                                                        fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right)
@@ -32803,7 +32803,7 @@
 |   boolean::select(heap,
                     fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
                                                                        fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE"))
                                                    (rule "hide_left" (formula "1") (inst "b=(    fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
                                                         fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left)
@@ -32831,7 +32831,7 @@
                 & !  boolean::select(heap,
                                      java.util.List::final(graph,
                                                            fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                                     java.lang.Object::<created>)
+                                     java.lang.Object::#$created)
                    = TRUE)
                \\then (Seq::select(anon_heap_size<<anonHeapFunction>>,
                                   java.util.List::final(graph,
@@ -32848,7 +32848,7 @@
               & !  boolean::select(heap,
                                    java.util.List::final(graph,
                                                          fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                                   java.lang.Object::<created>)
+                                   java.lang.Object::#$created)
                  = TRUE)
              \\then (Seq::select(anon_heap_size<<anonHeapFunction>>,
                                 java.util.List::final(graph,
@@ -32867,7 +32867,7 @@
                        & !  boolean::select(heap,
                                             java.util.List::final(graph,
                                                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                                            java.lang.Object::<created>)
+                                            java.lang.Object::#$created)
                           = TRUE)
                       \\then (Seq::select(anon_heap_size<<anonHeapFunction>>,
                                          java.util.List::final(graph,
@@ -32884,7 +32884,7 @@
                          & !  boolean::select(heap,
                                               java.util.List::final(graph,
                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                                              java.lang.Object::<created>)
+                                              java.lang.Object::#$created)
                             = TRUE)
                         \\then (Seq::select(anon_heap_size<<anonHeapFunction>>,
                                            java.util.List::final(graph,
@@ -32903,7 +32903,7 @@
        & !  boolean::select(heap,
                             java.util.List::final(graph,
                                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                            java.lang.Object::<created>)
+                            java.lang.Object::#$created)
           = TRUE)
       \\then (Seq::select(anon_heap_size<<anonHeapFunction>>,
                          java.util.List::final(graph,
@@ -32924,7 +32924,7 @@
 |   boolean::select(heap,
                     java.util.List::final(graph,
                                           fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE"))
                                                    (rule "hide_left" (formula "1") (inst "b=java.lang.Object::<inv>(heapAfter_size,
                         java.util.List::final(graph,
@@ -32939,25 +32939,25 @@
                                                    (rule "hide_left" (formula "1") (inst "b=(exc_1 = null)<<origin(\"<none> (implicit)\",\"[ensures @ file List.java @ line 20, ensures (implicit)]\")>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=  \\if (  boolean::select(heap,
                          result_get,
-                         java.lang.Object::<created>)
+                         java.lang.Object::#$created)
        = TRUE)
       \\then (boolean::select(heap,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
       \\else (boolean::select(anon_heap_size<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__3<<selectSK>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=  \\if (java_lang_Object_created__3<<selectSK>> = TRUE)
       \\then (java_lang_Object_created__3<<selectSK>>)
       \\else (boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                              result_get,
-                             java.lang.Object::<created>))
+                             java.lang.Object::#$created))
 = java_lang_Object_created__2<<selectSK>>"))
                                                    (rule "hide_left" (formula "1") (inst "b=  java_lang_Object_created__2<<selectSK>> = TRUE
 |   boolean::select(anon_heap_get<<anonHeapFunction>>,
                     result_get,
-                    java.lang.Object::<created>)
+                    java.lang.Object::#$created)
   = TRUE"))
                                                    (rule "hide_left" (formula "1") (inst "b=  seqLen(\\if (  !  java.util.List::final(graph,
                                          fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes)
@@ -32967,7 +32967,7 @@
                   |   boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                                       java.util.List::final(graph,
                                                             fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                                      java.lang.Object::<created>)
+                                      java.lang.Object::#$created)
                     = TRUE))
              \\then (Seq::select(anon_heap_get<<anonHeapFunction>>,
                                 java.util.List::final(graph,
@@ -32985,7 +32985,7 @@
                            |   boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                                                java.util.List::final(graph,
                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                                               java.lang.Object::<created>)
+                                               java.lang.Object::#$created)
                              = TRUE))
                       \\then (Seq::select(anon_heap_get<<anonHeapFunction>>,
                                          java.util.List::final(graph,
@@ -33001,7 +33001,7 @@
                              |   boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                                                  java.util.List::final(graph,
                                                                        fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                                                 java.lang.Object::<created>)
+                                                 java.lang.Object::#$created)
                                = TRUE))
                         \\then (Seq::select(anon_heap_get<<anonHeapFunction>>,
                                            java.util.List::final(graph,
@@ -33019,7 +33019,7 @@
            |   boolean::select(anon_heap_LOOP_0<<anonHeapFunction>>,
                                java.util.List::final(graph,
                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                               java.lang.Object::<created>)
+                               java.lang.Object::#$created)
              = TRUE))
       \\then (Seq::select(anon_heap_get<<anonHeapFunction>>,
                          java.util.List::final(graph,
@@ -33118,7 +33118,7 @@
                                   ((  (  (!(o = null)<<origin(\"assignable (implicit)\",\"[]\")>>)<<origin(\"assignable (implicit)\",\"[assignable (implicit)]\")>>
                                        & (!(  boolean::select(heapAtPre,
                                                               o,
-                                                              java.lang.Object::<created>)
+                                                              java.lang.Object::#$created)
                                             = TRUE)<<origin(\"assignable (implicit)\",\"[]\")>>)<<origin(\"assignable (implicit)\",\"[assignable (implicit)]\")>>)<<origin(\"assignable (implicit)\",\"[assignable (implicit)]\")>>
                                     | (  any::select(heapAtPre,
                                                      o,
@@ -33164,7 +33164,7 @@
                                 (    !o = null
                                    & !  boolean::select(h,
                                                         o,
-                                                        java.lang.Object::<created>)
+                                                        java.lang.Object::#$created)
                                       = TRUE
                                  |   any::select(h,
                                                  o,
@@ -33234,7 +33234,7 @@
                         (    !o_0 = null
                            & !  boolean::select(h_3,
                                                 o_0,
-                                                java.lang.Object::<created>)
+                                                java.lang.Object::#$created)
                               = TRUE
                          |   any::select(h_3, o_0, f)
                            = any::select(heap, o_0, f)))<<origin(\"<none> (implicit)\",\"[loop_invariant @ file JMEVerifTopoClassic.java @ line 142]\")>>
@@ -43803,7 +43803,7 @@
                                                                               (branch "Assume (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim[k_0]@heapAfter_JMERuleError != (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(graph.nodes.seq[j_0]).orbit.dim[k_0]"
                                                                                  (rule "selectOfAnonEQ" (formula "2") (term "0,0") (ifseqformula "103") (userinteraction))
                                                                                  (rule "ifthenelse_split" (formula "2") (term "0,0") (userinteraction))
-                                                                                 (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_get[anon({})]) TRUE"
+                                                                                 (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_get[anon({})]) TRUE"
                                                                                     (rule "typeEqDerived2" (formula "58") (term "0") (ifseqformula "59"))
                                                                                      (builtin "One Step Simplification" (formula "64"))
                                                                                      (builtin "One Step Simplification" (formula "63"))
@@ -44222,10 +44222,10 @@
                                                                                      (builtin "One Step Simplification" (formula "81") (ifInst ""  (formula "96")))
                                                                                     (rule "closeTrue" (formula "81"))
                                                                                  )
-                                                                                 (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_get[anon({})]) FALSE"
+                                                                                 (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_get[anon({})]) FALSE"
                                                                                     (rule "selectOfAnon" (formula "2") (term "0,0") (userinteraction))
                                                                                     (rule "ifthenelse_split" (formula "2") (term "0,0") (userinteraction))
-                                                                                    (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_get) TRUE"
+                                                                                    (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_get) TRUE"
                                                                                        (rule "typeEqDerived2" (formula "58") (term "0") (ifseqformula "59"))
                                                                                         (builtin "One Step Simplification" (formula "64"))
                                                                                         (builtin "One Step Simplification" (formula "63"))
@@ -44687,10 +44687,10 @@
                                                                                        (rule "orRight" (formula "81"))
                                                                                        (rule "close" (formula "81") (ifseqformula "65"))
                                                                                     )
-                                                                                    (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_get) FALSE"
+                                                                                    (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_get) FALSE"
                                                                                        (rule "selectOfAnonEQ" (formula "2") (term "0,0") (ifseqformula "81") (userinteraction))
                                                                                        (rule "ifthenelse_split" (formula "2") (term "0,0") (userinteraction))
-                                                                                       (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_size[anon({})]) TRUE"
+                                                                                       (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_size[anon({})]) TRUE"
                                                                                           (rule "typeEqDerived2" (formula "58") (term "0") (ifseqformula "59"))
                                                                                            (builtin "One Step Simplification" (formula "64"))
                                                                                            (builtin "One Step Simplification" (formula "63"))
@@ -58476,10 +58476,10 @@
                                                                                              )
                                                                                           )
                                                                                        )
-                                                                                       (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_size[anon({})]) FALSE"
+                                                                                       (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_size[anon({})]) FALSE"
                                                                                           (rule "selectOfAnon" (formula "2") (term "0,0") (userinteraction))
                                                                                           (rule "ifthenelse_split" (formula "2") (term "0,0") (userinteraction))
-                                                                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_size) TRUE"
+                                                                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_size) TRUE"
                                                                                              (rule "cut_direct" (formula "2") (term "0,0") (userinteraction))
                                                                                              (branch "CUT: ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} TRUE"
                                                                                                 (rule "typeEqDerived2" (formula "59") (term "0") (ifseqformula "60"))
@@ -63608,7 +63608,7 @@
                                                                                                 )
                                                                                              )
                                                                                           )
-                                                                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_size) FALSE"
+                                                                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in {} & !arr(k_0) = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)graph.nodes.seq[j_0].orbit.dim, arr(k_0)) in freshLocs(heapAfter_size) FALSE"
                                                                                               (builtin "One Step Simplification" (formula "108") (userinteraction))
                                                                                              (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "101") (inst "i=i_3") (ifseqformula "113") (userinteraction))
                                                                                              (rule "allLeft" (formula "101") (inst "t=j_0") (userinteraction))

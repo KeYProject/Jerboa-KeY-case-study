@@ -881,7 +881,7 @@
                                  (rule "qeq_literals" (formula "23") (term "0,0"))
                                   (builtin "One Step Simplification" (formula "23"))
                                  (rule "ifthenelse_split" (formula "2") (term "0"))
-                                 (branch " (!f_0 = java.lang.Object::<created> | !o_0 = null) & ( !f_0 = java.lang.Object::<created> | !o_0.<created> = TRUE) & (!o_0 = self.dim | !o_0.<created> = TRUE) TRUE"
+                                 (branch " (!f_0 = java.lang.Object::#$created | !o_0 = null) & ( !f_0 = java.lang.Object::#$created | !o_0.<created> = TRUE) & (!o_0 = self.dim | !o_0.<created> = TRUE) TRUE"
                                     (rule "andLeft" (formula "2"))
                                     (rule "andLeft" (formula "2"))
                                     (rule "applyEqReverse" (formula "31") (term "1") (ifseqformula "5"))
@@ -914,7 +914,7 @@
                                        (rule "close" (formula "31") (ifseqformula "1"))
                                     )
                                  )
-                                 (branch " (!f_0 = java.lang.Object::<created> | !o_0 = null) & ( !f_0 = java.lang.Object::<created> | !o_0.<created> = TRUE) & (!o_0 = self.dim | !o_0.<created> = TRUE) FALSE"
+                                 (branch " (!f_0 = java.lang.Object::#$created | !o_0 = null) & ( !f_0 = java.lang.Object::#$created | !o_0.<created> = TRUE) & (!o_0 = self.dim | !o_0.<created> = TRUE) FALSE"
                                     (rule "applyEqReverse" (formula "29") (term "1") (ifseqformula "2"))
                                     (rule "applyEqReverse" (formula "1") (term "2,0") (ifseqformula "2"))
                                     (rule "hideAuxiliaryEq" (formula "2"))
@@ -1560,7 +1560,7 @@
                                     (rule "leq_literals" (formula "23") (term "0,0"))
                                      (builtin "One Step Simplification" (formula "23"))
                                     (rule "ifthenelse_split" (formula "1") (term "0"))
-                                    (branch " (!f_0 = java.lang.Object::<created> | !o_0 = null) & ( !f_0 = java.lang.Object::<created> | !o_0.<created> = TRUE) & (!o_0 = self.dim | !o_0.<created> = TRUE) TRUE"
+                                    (branch " (!f_0 = java.lang.Object::#$created | !o_0 = null) & ( !f_0 = java.lang.Object::#$created | !o_0.<created> = TRUE) & (!o_0 = self.dim | !o_0.<created> = TRUE) TRUE"
                                        (rule "andLeft" (formula "1"))
                                        (rule "andLeft" (formula "1"))
                                        (rule "applyEqReverse" (formula "5") (term "2,0") (ifseqformula "4"))
@@ -1592,7 +1592,7 @@
                                           (rule "close" (formula "32") (ifseqformula "4"))
                                        )
                                     )
-                                    (branch " (!f_0 = java.lang.Object::<created> | !o_0 = null) & ( !f_0 = java.lang.Object::<created> | !o_0.<created> = TRUE) & (!o_0 = self.dim | !o_0.<created> = TRUE) FALSE"
+                                    (branch " (!f_0 = java.lang.Object::#$created | !o_0 = null) & ( !f_0 = java.lang.Object::#$created | !o_0.<created> = TRUE) & (!o_0 = self.dim | !o_0.<created> = TRUE) FALSE"
                                        (rule "applyEqReverse" (formula "30") (term "0") (ifseqformula "1"))
                                        (rule "applyEqReverse" (formula "2") (term "2,0") (ifseqformula "1"))
                                        (rule "hideAuxiliaryEq" (formula "1"))

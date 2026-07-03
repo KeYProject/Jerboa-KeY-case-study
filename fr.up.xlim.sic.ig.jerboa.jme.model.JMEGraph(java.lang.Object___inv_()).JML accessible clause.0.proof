@@ -5482,7 +5482,7 @@
       (rule "castedGetAny" (formula "16") (term "1,1,1,0,1,0"))
       (rule "selectOfAnon" (formula "11") (term "0") (userinteraction))
       (rule "ifthenelse_split" (formula "11") (term "0") (userinteraction))
-      (branch " (self.arcs, java.util.Collection::$seq) in allLocs setMinus self.footprint & ! java.util.Collection::$seq = java.lang.Object::<created> | (self.arcs, java.util.Collection::$seq) in freshLocs(heap) TRUE"
+      (branch " (self.arcs, java.util.Collection::$seq) in allLocs setMinus self.footprint & ! java.util.Collection::$seq = java.lang.Object::#$created | (self.arcs, java.util.Collection::$seq) in freshLocs(heap) TRUE"
           (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "15")))
          (rule "castedGetAny" (formula "11") (term "1,1,0,1,0,0,0,0,0"))
          (rule "castedGetAny" (formula "11") (term "1,1,0,1,0,0,0"))
@@ -7350,7 +7350,7 @@
             (rule "close" (formula "18") (ifseqformula "6"))
          )
       )
-      (branch " (self.arcs, java.util.Collection::$seq) in allLocs setMinus self.footprint & ! java.util.Collection::$seq = java.lang.Object::<created> | (self.arcs, java.util.Collection::$seq) in freshLocs(heap) FALSE"
+      (branch " (self.arcs, java.util.Collection::$seq) in allLocs setMinus self.footprint & ! java.util.Collection::$seq = java.lang.Object::#$created | (self.arcs, java.util.Collection::$seq) in freshLocs(heap) FALSE"
           (builtin "One Step Simplification" (formula "12"))
          (rule "closeTrue" (formula "12"))
       )
@@ -7359,7 +7359,7 @@
 (branch "Case 2"
    (rule "selectOfAnon" (formula "15") (term "0") (userinteraction))
    (rule "ifthenelse_split" (formula "15") (term "0") (userinteraction))
-   (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::<created> | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) TRUE"
+   (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) TRUE"
        (builtin "One Step Simplification" (formula "11"))
        (builtin "One Step Simplification" (formula "10"))
        (builtin "One Step Simplification" (formula "9"))
@@ -7456,7 +7456,7 @@
        (builtin "One Step Simplification" (formula "11"))
       (rule "closeTrue" (formula "11"))
    )
-   (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::<created> | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) FALSE"
+   (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) FALSE"
        (builtin "One Step Simplification" (formula "10") (userinteraction))
        (builtin "One Step Simplification" (formula "16") (userinteraction))
       (rule "eqTermCut" (formula "16") (term "0,1,1,0,0,1,0,0,0,0,1") (inst "s=Seq::select(heap,
@@ -7608,9 +7608,9 @@
                                           (rule "Partial_inv_axiom_for_JML_class_invariant_in_up_jerboa_core_JerboaOrbit_no_2" (formula "15") (ifseqformula "20") (userinteraction))
                                           (rule "selectOfAnon" (formula "24") (term "2") (userinteraction))
                                           (rule "ifthenelse_split" (formula "24") (term "2") (userinteraction))
-                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in freshLocs(heap) TRUE"
+                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in freshLocs(heap) TRUE"
                                              (rule "orLeft" (formula "1") (userinteraction))
-                                             (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::<created>"
+                                             (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::#$created"
                                                  (builtin "One Step Simplification" (formula "20"))
                                                  (builtin "One Step Simplification" (formula "19"))
                                                  (builtin "One Step Simplification" (formula "1"))
@@ -8477,7 +8477,7 @@
                                                 (rule "close" (formula "24") (ifseqformula "12"))
                                              )
                                           )
-                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::<created> | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in freshLocs(heap) FALSE"
+                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in freshLocs(heap) FALSE"
                                              (rule "close" (formula "25") (ifseqformula "3"))
                                           )
                                        )

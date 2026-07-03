@@ -8003,7 +8003,7 @@
                                                    (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_get != result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                       (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "71") (userinteraction))
                                                       (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                      (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) TRUE"
+                                                      (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) TRUE"
                                                           (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "84")))
                                                          (rule "replaceKnownSelect_taclet001000_27" (formula "90") (term "0,0,0,0,0,1,0,1"))
                                                          (rule "replaceKnownAuxiliaryConstant_taclet001000_29" (formula "90") (term "0,0,0,0,0,1,0,1"))
@@ -8315,10 +8315,10 @@
                                                          (rule "orRight" (formula "66"))
                                                          (rule "close" (formula "66") (ifseqformula "43"))
                                                       )
-                                                      (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) FALSE"
+                                                      (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) FALSE"
                                                          (rule "selectOfAnon" (formula "1") (term "0,0") (userinteraction))
                                                          (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                         (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size) TRUE"
+                                                         (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size) TRUE"
                                                              (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "85")))
                                                              (builtin "One Step Simplification" (formula "80") (ifInst ""  (formula "85")))
                                                             (rule "replaceKnownSelect_taclet1000_14" (formula "1") (term "0,0,1"))
@@ -8440,10 +8440,10 @@
                                                             (rule "applyEq" (formula "80") (term "1,0") (ifseqformula "3"))
                                                             (rule "close" (formula "80") (ifseqformula "39"))
                                                          )
-                                                         (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size) FALSE"
+                                                         (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size) FALSE"
                                                             (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "66") (userinteraction))
                                                             (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                            (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_getIncidentArcsFromNode) TRUE"
+                                                            (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_getIncidentArcsFromNode) TRUE"
                                                                 (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "86")))
                                                                 (builtin "One Step Simplification" (formula "81") (ifInst ""  (formula "86")))
                                                                 (builtin "One Step Simplification" (formula "80") (ifInst ""  (formula "86")))
@@ -8468,7 +8468,7 @@
                                                                (rule "notLeft" (formula "2"))
                                                                (rule "close" (formula "79") (ifseqformula "53"))
                                                             )
-                                                            (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_getIncidentArcsFromNode) FALSE"
+                                                            (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_getIncidentArcsFromNode) FALSE"
                                                                 (builtin "One Step Simplification" (formula "81") (ifInst ""  (formula "86")))
                                                                 (builtin "One Step Simplification" (formula "80") (ifInst ""  (formula "86")))
                                                                 (builtin "One Step Simplification" (formula "79") (ifInst ""  (formula "86")))
@@ -29058,7 +29058,7 @@
                                                                      (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_add != result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                         (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "104") (userinteraction))
                                                                         (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                                        (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_contains) TRUE"
+                                                                        (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_contains) TRUE"
                                                                            (rule "typeEqDerived2" (formula "58") (term "0") (ifseqformula "59"))
                                                                             (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "114")))
                                                                             (builtin "One Step Simplification" (formula "58"))
@@ -29776,10 +29776,10 @@
                                                                            (rule "applyEq" (formula "103") (term "1,0") (ifseqformula "2"))
                                                                            (rule "close" (formula "103") (ifseqformula "35"))
                                                                         )
-                                                                        (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_contains) FALSE"
+                                                                        (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_contains) FALSE"
                                                                            (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "90") (userinteraction))
                                                                            (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                                           (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) TRUE"
+                                                                           (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) TRUE"
                                                                               (rule "typeEqDerived2" (formula "58") (term "0") (ifseqformula "59"))
                                                                                (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "115")))
                                                                                (builtin "One Step Simplification" (formula "109") (ifInst ""  (formula "115")))
@@ -30344,7 +30344,7 @@
                                                                               (rule "orRight" (formula "95"))
                                                                               (rule "close" (formula "95") (ifseqformula "45"))
                                                                            )
-                                                                           (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) FALSE"
+                                                                           (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) FALSE"
                                                                               (rule "typeEqDerived2" (formula "57") (term "0") (ifseqformula "58"))
                                                                                (builtin "One Step Simplification" (formula "109") (ifInst ""  (formula "115")))
                                                                                (builtin "One Step Simplification" (formula "108") (ifInst ""  (formula "115")))
@@ -127371,7 +127371,7 @@
                                                             (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_contains != result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "81") (userinteraction))
                                                                (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                               (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) TRUE"
+                                                               (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) TRUE"
                                                                    (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "90")))
                                                                   (rule "notLeft" (formula "2"))
                                                                   (rule "notLeft" (formula "1"))
@@ -127763,10 +127763,10 @@
                                                                   (rule "orRight" (formula "76"))
                                                                   (rule "close" (formula "76") (ifseqformula "49"))
                                                                )
-                                                               (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) FALSE"
+                                                               (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) FALSE"
                                                                   (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "72") (userinteraction))
                                                                   (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                                  (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) TRUE"
+                                                                  (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) TRUE"
                                                                       (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "91")))
                                                                       (builtin "One Step Simplification" (formula "85") (ifInst ""  (formula "91")))
                                                                      (rule "notLeft" (formula "2"))
@@ -128067,7 +128067,7 @@
                                                                      (rule "orRight" (formula "71"))
                                                                      (rule "close" (formula "71") (ifseqformula "44"))
                                                                   )
-                                                                  (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::<created> | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) FALSE"
+                                                                  (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) FALSE"
                                                                      (rule "selectOfAnon" (formula "1") (term "0,0") (userinteraction))
                                                                       (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "91")))
                                                                       (builtin "One Step Simplification" (formula "85") (ifInst ""  (formula "91")))

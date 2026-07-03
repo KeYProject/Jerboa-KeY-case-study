@@ -5512,7 +5512,7 @@
                                            (builtin "One Step Simplification" (formula "11"))
                                           (rule "true_left" (formula "11"))
                                           (rule "cut_direct" (formula "58") (term "0"))
-                                          (branch "CUT: boolean::select(heap, null, java.lang.Object::<created>) = TRUE TRUE"
+                                          (branch "CUT: boolean::select(heap, null, java.lang.Object::#$created) = TRUE TRUE"
                                               (builtin "One Step Simplification" (formula "59"))
                                              (rule "onlyCreatedObjectsAreReferencedFinal" (formula "28") (term "1,0,1,0") (ifseqformula "17") (ifseqformula "4"))
                                              (rule "replace_known_right" (formula "28") (term "0") (ifseqformula "49"))
@@ -5521,7 +5521,7 @@
                                              (rule "applyEq" (formula "7") (term "0,0") (ifseqformula "6"))
                                              (rule "close" (formula "51") (ifseqformula "7"))
                                           )
-                                          (branch "CUT: boolean::select(heap, null, java.lang.Object::<created>) = TRUE FALSE"
+                                          (branch "CUT: boolean::select(heap, null, java.lang.Object::#$created) = TRUE FALSE"
                                               (builtin "One Step Simplification" (formula "59"))
                                              (rule "false_right" (formula "59"))
                                              (rule "onlyCreatedObjectsAreReferencedFinal" (formula "27") (term "1,0,1,0") (ifseqformula "16") (ifseqformula "3"))
