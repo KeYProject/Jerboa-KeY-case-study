@@ -1309,7 +1309,7 @@
                                        )
                                     )
                                     (branch "Case 2"
-                                       (rule "eqTermCut" (formula "39") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap, visited, java.util.Collection::$seq)") (userinteraction))
+                                       (rule "eqTermCut" (formula "39") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap, visited, java.util.Collection::#seq)") (userinteraction))
                                        (branch "Assume visited.seq@heapAfter_size = visited.seq"
                                           (rule "allRight" (formula "40") (inst "sk=i_0") (userinteraction))
                                           (rule "allLeft" (formula "15") (inst "t=i_0") (userinteraction))
@@ -2822,7 +2822,7 @@
                   (branch "CUT: self.arcs = self_0 FALSE"
                       (builtin "One Step Simplification" (formula "9"))
                      (rule "orLeft" (formula "9"))
-                     (branch "exists int i; ( (self_0, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                     (branch "exists int i; ( (self_0, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                         (rule "exLeft" (formula "9") (inst "sk=i_0"))
                         (rule "andLeft" (formula "9"))
                         (rule "andLeft" (formula "9"))
@@ -2890,7 +2890,7 @@
                          (builtin "One Step Simplification" (formula "9") (ifInst ""  (formula "68")))
                         (rule "closeFalse" (formula "9"))
                      )
-                     (branch "exists int i_0; ( (self_0, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                     (branch "exists int i_0; ( (self_0, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                         (rule "exLeft" (formula "9") (inst "sk=i_0_0"))
                         (rule "andLeft" (formula "9"))
                         (rule "andLeft" (formula "9"))
@@ -4263,13 +4263,13 @@
                                                 (branch "Case 1"
                                                    (rule "eqTermCut" (formula "134") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_orbitIterationPart,
             self_0,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume self_0.seq@heapAfter_orbitIterationPart = self_0.seq@anon_heap_orbitIterationPart"
                                                       (rule "applyEq" (formula "135") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                                                       (rule "applyEq" (formula "135") (term "0,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                       (rule "applyEq" (formula "135") (term "0,0,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                       (rule "applyEq" (formula "135") (term "0,0,0,1,1,0,1") (ifseqformula "1") (userinteraction))
-                                                      (rule "eqTermCut" (formula "86") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                                      (rule "eqTermCut" (formula "86") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                                       (branch "Assume java_util_Collection_seq_9<<selectSK>> = stack.seq"
                                                          (rule "applyEq" (formula "87") (term "0,0") (ifseqformula "86") (userinteraction))
                                                          (rule "allLeft" (formula "55") (inst "t=j_0") (userinteraction))
@@ -4742,7 +4742,7 @@
                                                             (branch "Case 1"
                                                                (rule "eqTermCut" (formula "143") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_add,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                                (branch "Assume visited.seq@heapAfter_orbitIterationPart = visited.seq@anon_heap_add"
                                                                   (rule "applyEq" (formula "144") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                                                                   (rule "applyEq" (formula "144") (term "0,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -4754,8 +4754,8 @@
                                                                      (rule "applyEq" (formula "144") (term "0,1,1,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                                      (rule "eqTermCut" (formula "144") (term "0,1,1,0,0,1,0,1,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                      (branch "Assume self.nodes.seq@heapAfter_orbitIterationPart = self.nodes.seq"
                                                                         (rule "applyEq" (formula "145") (term "0,1,1,0,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                                         (rule "applyEq" (formula "145") (term "0,1,0,1,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -4763,7 +4763,7 @@
                                                                         (rule "applyEq" (formula "145") (term "0,3,0,1,1,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                                         (rule "andRight" (formula "145") (userinteraction))
                                                                         (branch "Case 1"
-                                                                           (rule "eqTermCut" (formula "145") (term "0,1,1,0,0,1,1,0,1") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                                                           (rule "eqTermCut" (formula "145") (term "0,1,1,0,0,1,1,0,1") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                                                            (branch "Assume stack.seq@heapAfter_orbitIterationPart = stack.seq"
                                                                               (rule "applyEq" (formula "146") (term "0,1,1,0,0,1,1,0,1") (ifseqformula "1") (userinteraction))
                                                                               (rule "applyEq" (formula "146") (term "0,0,1,0,1,1,0,1") (ifseqformula "1") (userinteraction))
@@ -8606,7 +8606,7 @@
                                                                                        (rule "impRight" (formula "147") (userinteraction))
                                                                                        (rule "exRight" (formula "148") (inst "t=sub(seqLen(select<[Seq]>(anon_heap_add,
                        visited,
-                       java.util.Collection::$seq)),
+                       java.util.Collection::#seq)),
     Z(1(#)))") (userinteraction))
                                                                                        (rule "typeEqDerived2" (formula "62") (term "0") (ifseqformula "60"))
                                                                                         (builtin "One Step Simplification" (formula "62"))
@@ -14261,12 +14261,12 @@
                                                                                  (rule "cut" (inst "cutFormula=lt(i_0,
    sub(seqLen(select<[Seq]>(anon_heap_add,
                           visited,
-                          java.util.Collection::$seq)),
+                          java.util.Collection::#seq)),
        Z(1(#))))<<origin(\"User_Interaction @ node 120860 (cut)\",\"[]\")>>") (userinteraction))
                                                                                  (branch "CUT: i_0 < visited.seq@anon_heap_add.length - 1 TRUE"
                                                                                     (rule "impRight" (formula "147"))
                                                                                     (rule "andLeft" (formula "1"))
-                                                                                    (rule "eqTermCut" (formula "21") (term "0,0,0,0,0,1,1,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                                                                    (rule "eqTermCut" (formula "21") (term "0,0,0,0,0,1,1,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                                                                     (branch "Assume java_util_Collection_seq_5<<selectSK>> = stack.seq"
                                                                                        (rule "applyEq" (formula "22") (term "0,0,0,0,0,1,1,0") (ifseqformula "21") (userinteraction))
                                                                                        (rule "allLeft" (formula "22") (inst "t=i_0") (userinteraction))
@@ -14742,8 +14742,8 @@
                                                                                              (rule "andLeft" (formula "26"))
                                                                                              (rule "eqTermCut" (formula "25") (term "0,1,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                                              (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                                                                 (rule "applyEq" (formula "26") (term "0,1,0,0,0") (ifseqformula "25") (userinteraction))
                                                                                                 (rule "applyEq" (formula "26") (term "0,3,0,0,1,0") (ifseqformula "25") (userinteraction))
@@ -16006,8 +16006,8 @@
                                                                                                             (rule "castedGetAny" (formula "55") (term "1,0") (userinteraction))
                                                                                                             (rule "eqTermCut" (formula "55") (term "0,1,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
-                                                                                                            (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+                                                                                                            (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
                                                                                                                (rule "applyEq" (formula "56") (term "0,1,0") (ifseqformula "55") (userinteraction))
                                                                                                                (rule "seqGetAlphaCast" (formula "56") (term "1,0") (userinteraction))
                                                                                                                (rule "ineffectiveCast2" (formula "56") (term "0") (ifseqformula "49") (userinteraction))
@@ -24580,7 +24580,7 @@
                                                                                                                   )
                                                                                                                )
                                                                                                             )
-                                                                                                            (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
+                                                                                                            (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
                                                                                                                (rule "typeEqDerived2" (formula "51") (term "0") (ifseqformula "49"))
                                                                                                                (rule "typeEqDerived2" (formula "79") (term "0") (ifseqformula "77"))
                                                                                                                 (builtin "One Step Simplification" (formula "57"))
@@ -28488,8 +28488,8 @@
                                                                                              (rule "andLeft" (formula "2"))
                                                                                              (rule "eqTermCut" (formula "129") (term "0,1,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                                              (branch "Assume java_util_Collection_seq_14<<selectSK>> = self.nodes.seq"
                                                                                                 (rule "applyEq" (formula "130") (term "0,1,0,0,0") (ifseqformula "129") (userinteraction))
                                                                                                 (rule "applyEq" (formula "130") (term "0,3,0,0,1,0") (ifseqformula "129") (userinteraction))
@@ -34878,7 +34878,7 @@
                                                                            (rule "cut" (inst "cutFormula=lt(l_0,
    seqLen(select<[Seq]>(anon_heap_LOOP_0,
                       self_0,
-                      java.util.Collection::$seq)))<<origin(\"User_Interaction @ node 102685 (cut)\",\"[]\")>>") (userinteraction))
+                      java.util.Collection::#seq)))<<origin(\"User_Interaction @ node 102685 (cut)\",\"[]\")>>") (userinteraction))
                                                                            (branch "CUT: l_0 < self_0.seq@anon_heap_LOOP_0.length TRUE"
                                                                               (rule "impRight" (formula "146"))
                                                                               (rule "andLeft" (formula "1"))
@@ -34926,8 +34926,8 @@
                                                                                  (rule "andLeft" (formula "39"))
                                                                                  (rule "eqTermCut" (formula "39") (term "0,3,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                                  (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                                                     (rule "applyEq" (formula "40") (term "0,3,0") (ifseqformula "39") (userinteraction))
                                                                                     (rule "exRight" (formula "155") (inst "t=i_0") (userinteraction))
@@ -38542,8 +38542,8 @@
                                                                                                             (rule "createdDefinition" (formula "51") (term "0") (userinteraction))
                                                                                                             (rule "eqTermCut" (formula "51") (term "0,0,1,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
-                                                                                                            (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+                                                                                                            (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
                                                                                                                (rule "applyEq" (formula "52") (term "0,0,1,0") (ifseqformula "51") (userinteraction))
                                                                                                                (rule "castedGetAny" (formula "52") (term "1,0") (userinteraction))
                                                                                                                (rule "seqGetAlphaCast" (formula "52") (term "1,0") (userinteraction))
@@ -45244,7 +45244,7 @@
                                                                                                                   (rule "close" (formula "141") (ifseqformula "116"))
                                                                                                                )
                                                                                                             )
-                                                                                                            (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
+                                                                                                            (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
                                                                                                                (rule "typeEqDerived2" (formula "47") (term "0") (ifseqformula "1"))
                                                                                                                (rule "typeEqDerived2" (formula "86") (term "0") (ifseqformula "87"))
                                                                                                                (rule "typeEqDerived2" (formula "75") (term "0") (ifseqformula "73"))
@@ -45969,8 +45969,8 @@
                                                                               (rule "andLeft" (formula "1"))
                                                                               (rule "eqTermCut" (formula "125") (term "0,1,1,0,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                               (branch "Assume java_util_Collection_seq_14<<selectSK>> = self.nodes.seq"
                                                                                  (rule "applyEq" (formula "126") (term "0,1,1,0,0,1,0") (ifseqformula "125") (userinteraction))
                                                                                  (rule "applyEq" (formula "126") (term "0,1,1,0,0,0,1,0") (ifseqformula "125") (userinteraction))
@@ -46376,7 +46376,7 @@
                                                                                     (rule "andLeft" (formula "126"))
                                                                                     (rule "exRight" (formula "153") (inst "t=sub(seqLen(select<[Seq]>(anon_heap_add,
                        visited,
-                       java.util.Collection::$seq)),
+                       java.util.Collection::#seq)),
     Z(1(#)))") (userinteraction))
                                                                                     (rule "andRight" (formula "153") (userinteraction))
                                                                                     (branch "Case 1"
@@ -48865,7 +48865,7 @@
                                                                      (rule "cut" (inst "cutFormula=lt(i_0,
    seqLen(select<[Seq]>(anon_heap_LOOP_0,
                       visited,
-                      java.util.Collection::$seq)))<<origin(\"User_Interaction @ node 96957 (cut)\",\"[]\")>>") (userinteraction))
+                      java.util.Collection::#seq)))<<origin(\"User_Interaction @ node 96957 (cut)\",\"[]\")>>") (userinteraction))
                                                                      (branch "CUT: i_0 < visited.seq@anon_heap_LOOP_0.length TRUE"
                                                                         (rule "allLeft" (formula "37") (inst "t=i_0") (userinteraction))
                                                                         (rule "typeEqDerived2" (formula "62") (term "0") (ifseqformula "60"))
@@ -54372,7 +54372,7 @@
                                                                (rule "cut" (inst "cutFormula=lt(i_0,
    seqLen(select<[Seq]>(anon_heap_LOOP_0,
                       self_0,
-                      java.util.Collection::$seq)))<<origin(\"User_Interaction @ node 91291 (cut)\",\"[]\")>>") (userinteraction))
+                      java.util.Collection::#seq)))<<origin(\"User_Interaction @ node 91291 (cut)\",\"[]\")>>") (userinteraction))
                                                                (branch "CUT: i_0 < self_0.seq@anon_heap_LOOP_0.length TRUE"
                                                                   (rule "allLeft" (formula "36") (inst "t=i_0") (userinteraction))
                                                                   (rule "impLeft" (formula "36") (userinteraction))
@@ -61856,7 +61856,7 @@
                                                    (rule "close" (formula "90") (ifseqformula "2"))
                                                 )
                                                 (branch "Case 2"
-                                                   (rule "eqTermCut" (formula "84") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                                   (rule "eqTermCut" (formula "84") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume java_util_Collection_seq_9<<selectSK>> = stack.seq"
                                                       (rule "applyEq" (formula "85") (term "0,0") (ifseqformula "84") (userinteraction))
                                                       (rule "allLeft" (formula "54") (inst "t=j_0") (userinteraction))
@@ -64599,7 +64599,7 @@
                                  )
                               )
                               (branch "Case 2"
-                                 (rule "eqTermCut" (formula "84") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                 (rule "eqTermCut" (formula "84") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                  (branch "Assume java_util_Collection_seq_9<<selectSK>> = stack.seq"
                                     (rule "applyEq" (formula "85") (term "0,0") (ifseqformula "84") (userinteraction))
                                     (rule "allLeft" (formula "54") (inst "t=j_0") (userinteraction))
@@ -67599,7 +67599,7 @@
                         )
                         (branch "Pre (add)"
                             (builtin "One Step Simplification" (formula "106") (ifInst ""  (formula "89")))
-                           (rule "eqTermCut" (formula "84") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                           (rule "eqTermCut" (formula "84") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                            (branch "Assume java_util_Collection_seq_9<<selectSK>> = stack.seq"
                               (rule "applyEq" (formula "85") (term "0,0") (ifseqformula "84") (userinteraction))
                               (rule "allLeft" (formula "54") (inst "t=j_0") (userinteraction))
@@ -71486,7 +71486,7 @@
                                              (branch "Case 1"
                                                 (rule "eqTermCut" (formula "106") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             self_0,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                 (branch "Assume self_0.seq@heapAfter_contains = self_0.seq@anon_heap_LOOP_0"
                                                    (rule "applyEq" (formula "107") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                                                    (rule "applyEq" (formula "107") (term "0,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -71499,13 +71499,13 @@
                                                          (rule "applyEq" (formula "107") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                                                          (rule "eqTermCut" (formula "107") (term "0,1,1,0,0,1,0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                          (branch "Assume visited.seq@heapAfter_contains = visited.seq@anon_heap_LOOP_0"
                                                             (rule "applyEq" (formula "108") (term "0,1,1,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                             (rule "eqTermCut" (formula "108") (term "0,3,0,1,1,0,1,0,1,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                             (branch "Assume self.nodes.seq@heapAfter_contains = self.nodes.seq"
                                                                (rule "applyEq" (formula "109") (term "0,3,0,1,1,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                                (rule "applyEq" (formula "109") (term "0,2,0,1,1,0,1,0,1,0,1") (ifseqformula "2") (userinteraction))
@@ -71521,7 +71521,7 @@
                                                                   (rule "applyEq" (formula "109") (term "0,1,1,0,0,1,1,0,0,1,0,1") (ifseqformula "3") (userinteraction))
                                                                   (rule "applyEq" (formula "109") (term "0,0,1,0,1,1,0,0,1,0,1") (ifseqformula "3") (userinteraction))
                                                                   (rule "applyEq" (formula "109") (term "0,1,1,0,1,1,0,0,1,0,1") (ifseqformula "1") (userinteraction))
-                                                                  (rule "eqTermCut" (formula "109") (term "0,1,1,0,0,1,1,0,1") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                                                  (rule "eqTermCut" (formula "109") (term "0,1,1,0,0,1,1,0,1") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                                                   (branch "Assume stack.seq@heapAfter_contains = stack.seq"
                                                                      (rule "applyEq" (formula "110") (term "0,1,1,0,0,1,1,0,1") (ifseqformula "1") (userinteraction))
                                                                      (rule "applyEq" (formula "110") (term "0,0,1,0,1,1,0,1") (ifseqformula "1") (userinteraction))
@@ -73501,7 +73501,7 @@
                                                                               (rule "andLeft" (formula "1"))
                                                                               (rule "eqTermCut" (formula "2") (term "1,1") (inst "s=i_0") (userinteraction))
                                                                               (branch "Assume j_0 = i_0"
-                                                                                 (rule "eqTermCut" (formula "92") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                                                                 (rule "eqTermCut" (formula "92") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                                                                  (branch "Assume java_util_Collection_seq_9<<selectSK>> = stack.seq"
                                                                                     (rule "applyEq" (formula "93") (term "0,0") (ifseqformula "92") (userinteraction))
                                                                                     (rule "allLeft" (formula "62") (inst "t=j_0") (userinteraction))
@@ -73781,7 +73781,7 @@
                                                                                        (rule "cut" (inst "cutFormula=geq(i_1,
     seqLen(select<[Seq]>(heap,
                        visited,
-                       java.util.Collection::$seq)))<<origin(\"User_Interaction @ node 81364 (cut)\",\"[]\")>>") (userinteraction))
+                       java.util.Collection::#seq)))<<origin(\"User_Interaction @ node 81364 (cut)\",\"[]\")>>") (userinteraction))
                                                                                        (branch "CUT: i_1 >= visited.seq.length TRUE"
                                                                                           (rule "exRight" (formula "123") (inst "t=i_1") (userinteraction))
                                                                                           (rule "allLeft" (formula "41") (inst "t=i_1") (userinteraction))
@@ -82414,8 +82414,8 @@
                                                                            (rule "andLeft" (formula "21"))
                                                                            (rule "eqTermCut" (formula "21") (term "0,1,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                            (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                                               (rule "applyEq" (formula "22") (term "0,1,0,0,0") (ifseqformula "21") (userinteraction))
                                                                               (rule "applyEq" (formula "22") (term "0,3,0,0,1,0") (ifseqformula "21") (userinteraction))
@@ -84558,8 +84558,8 @@
                                                                                                 (rule "createdDefinition" (formula "53") (term "0") (userinteraction))
                                                                                                 (rule "eqTermCut" (formula "53") (term "0,0,1,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
-                                                                                                (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+                                                                                                (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
                                                                                                    (rule "applyEq" (formula "54") (term "0,0,1,0") (ifseqformula "53") (userinteraction))
                                                                                                    (rule "castedGetAny" (formula "54") (term "1,0") (userinteraction))
                                                                                                    (rule "seqGetAlphaCast" (formula "54") (term "1,0") (userinteraction))
@@ -93011,7 +93011,7 @@
                                                                                                       )
                                                                                                    )
                                                                                                 )
-                                                                                                (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
+                                                                                                (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
                                                                                                    (rule "typeEqDerived2" (formula "49") (term "0") (ifseqformula "47"))
                                                                                                    (rule "typeEqDerived2" (formula "86") (term "0") (ifseqformula "87"))
                                                                                                     (builtin "One Step Simplification" (formula "55"))
@@ -94920,8 +94920,8 @@
                                                                      (rule "andLeft" (formula "39"))
                                                                      (rule "eqTermCut" (formula "39") (term "0,3,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                      (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                                         (rule "applyEq" (formula "40") (term "0,3,0") (ifseqformula "39") (userinteraction))
                                                                         (rule "applyEq" (formula "42") (term "0,1") (ifseqformula "39") (userinteraction))
@@ -95803,8 +95803,8 @@
                                                                                        (rule "createdDefinition" (formula "49") (term "0") (userinteraction))
                                                                                        (rule "eqTermCut" (formula "49") (term "0,0,1,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
-                                                                                       (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+                                                                                       (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
                                                                                           (rule "applyEq" (formula "50") (term "0,0,1,0") (ifseqformula "49") (userinteraction))
                                                                                           (rule "castedGetAny" (formula "50") (term "1,0") (userinteraction))
                                                                                           (rule "seqGetAlphaCast" (formula "110") (term "0") (userinteraction))
@@ -103715,7 +103715,7 @@
                                                                                              )
                                                                                           )
                                                                                        )
-                                                                                       (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
+                                                                                       (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
                                                                                            (builtin "One Step Simplification" (formula "51"))
                                                                                           (rule "replaceKnownSelect_taclet0000100_38" (formula "4") (term "0"))
                                                                                           (rule "replaceKnownAuxiliaryConstant_taclet0000100_51" (formula "4") (term "0"))
@@ -107407,7 +107407,7 @@
                   )
                   (branch "Pre (contains)"
                       (builtin "One Step Simplification" (formula "90"))
-                     (rule "eqTermCut" (formula "74") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                     (rule "eqTermCut" (formula "74") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                      (branch "Assume java_util_Collection_seq_9<<selectSK>> = stack.seq"
                         (rule "applyEq" (formula "75") (term "0,0") (ifseqformula "74") (userinteraction))
                         (rule "allLeft" (formula "46") (inst "t=j_0") (userinteraction))
@@ -111010,7 +111010,7 @@
                )
                (branch "ClassCastException (!(o instanceof JMENode))"
                    (builtin "One Step Simplification" (formula "68") (ifInst ""  (formula "69")))
-                  (rule "eqTermCut" (formula "66") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                  (rule "eqTermCut" (formula "66") (term "0,0") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_9<<selectSK>> = stack.seq"
                      (rule "applyEq" (formula "67") (term "0,0") (ifseqformula "66") (userinteraction))
                      (rule "allLeft" (formula "38") (inst "t=j_0") (userinteraction))
@@ -112829,12 +112829,12 @@
                      (branch "Case 1"
                         (rule "eqTermCut" (formula "78") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_removeAll,
             self_0,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                         (branch "Assume self_0.seq@heapAfter_removeAll = self_0.seq@anon_heap_removeAll"
                            (rule "applyEq" (formula "79") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                            (rule "eqTermCut" (formula "79") (term "0,1,1,0,0,0,0,1,0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                            (branch "Assume visited.seq@heapAfter_removeAll = visited.seq@anon_heap_LOOP_0"
                               (rule "applyEq" (formula "80") (term "0,1,1,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                               (rule "applyEq" (formula "80") (term "0,0,1,0,0,0,1,0,1") (ifseqformula "2") (userinteraction))
@@ -112842,8 +112842,8 @@
                               (rule "applyEq" (formula "80") (term "0,1,1,0,0,1,1,0,1") (ifseqformula "1") (userinteraction))
                               (rule "eqTermCut" (formula "80") (term "0,1,1,0,0,1,0,1,1,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                               (branch "Assume self.nodes.seq@heapAfter_removeAll = self.nodes.seq"
                                  (rule "applyEq" (formula "81") (term "0,1,1,0,0,1,0,1,1,0,1") (ifseqformula "1") (userinteraction))
                                  (rule "applyEq" (formula "81") (term "0,0,0,1,0,1,0,1,1,0,1") (ifseqformula "3") (userinteraction))
@@ -112854,7 +112854,7 @@
                                  (branch "Case 1"
                                     (rule "applyEq" (formula "81") (term "0,1,1,0,0,1") (ifseqformula "2") (userinteraction))
                                     (rule "applyEq" (formula "81") (term "0,0,1,0,1,0,1") (ifseqformula "2") (userinteraction))
-                                    (rule "eqTermCut" (formula "81") (term "0,1,1,0,0,1,0,1") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                    (rule "eqTermCut" (formula "81") (term "0,1,1,0,0,1,0,1") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                     (branch "Assume stack.seq@heapAfter_removeAll = stack.seq"
                                        (rule "applyEq" (formula "82") (term "0,1,1,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                        (rule "applyEq" (formula "82") (term "0,1,1,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -113047,9 +113047,9 @@
                                                                         )
                                                                         (branch "Case 2"
                                                                            (rule "notRight" (formula "93") (userinteraction))
-                                                                           (rule "cut" (inst "cutFormula=(  instance<[fr.up.xlim.sic.ig.jerboa.jme.model.JMENode]>(any::seqGet(select<[Seq]>(anon_heap_removeAll,
+                                                                           (rule "cut" (inst "cutFormula=(  instance<[fr.up.xlim.sic.ig.jerboa.jme.model.JMENode]>(seqGet<[any]>(select<[Seq]>(anon_heap_removeAll,
                                                                                 self_0,
-                                                                                java.util.Collection::$seq),
+                                                                                java.util.Collection::#seq),
                                                                     i_0))
  = TRUE)<<origin(\"User_Interaction @ node 46174 (cut)\",\"[]\")>>") (userinteraction))
                                                                            (branch "CUT: instance<[fr.up.xlim.sic.ig.jerboa.jme.model.JMENode]>(self_0.seq@anon_heap_removeAll[i_0]) = TRUE TRUE"
@@ -119776,7 +119776,7 @@
                                                    (rule "impRight" (formula "89"))
                                                    (rule "andLeft" (formula "1"))
                                                    (rule "notLeft" (formula "2"))
-                                                   (rule "eqTermCut" (formula "14") (term "0,1") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::$seq)") (userinteraction))
+                                                   (rule "eqTermCut" (formula "14") (term "0,1") (inst "s=select<[Seq]>(heap, stack, java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume java_util_Collection_seq_5<<selectSK>> = stack.seq"
                                                       (rule "applyEq" (formula "15") (term "0,1") (ifseqformula "14") (userinteraction))
                                                       (rule "allLeft" (formula "50") (inst "t=i_0") (userinteraction))
@@ -119812,8 +119812,8 @@
                                                          (rule "ineffectiveCast" (formula "1") (term "0") (ifseqformula "51") (userinteraction))
                                                          (rule "eqTermCut" (formula "24") (term "0,1,0,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                          (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                             (rule "applyEq" (formula "25") (term "0,1,0,0,0,0,1,0") (ifseqformula "24") (userinteraction))
                                                             (rule "applyEq" (formula "25") (term "0,3,0,0,1,0,0,1,0") (ifseqformula "24") (userinteraction))
@@ -120303,9 +120303,9 @@
                                                                      (rule "notLeft" (formula "36"))
                                                                      (rule "seqGetAlphaCast" (formula "86") (term "0") (userinteraction))
                                                                      (rule "ineffectiveCast" (formula "1") (term "0") (ifseqformula "37") (userinteraction))
-                                                                     (rule "eqTermCut" (formula "5") (term "2,0") (inst "s=(fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(any::seqGet(select<[Seq]>(anon_heap_LOOP_0,
+                                                                     (rule "eqTermCut" (formula "5") (term "2,0") (inst "s=(fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(seqGet<[any]>(select<[Seq]>(anon_heap_LOOP_0,
                                                                      visited,
-                                                                     java.util.Collection::$seq),
+                                                                     java.util.Collection::#seq),
                                                          k_0))") (userinteraction))
                                                                      (branch "Assume (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)stack.seq[i_0] = (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(visited.seq@anon_heap_LOOP_0[k_0])"
                                                                         (rule "applyEq" (formula "6") (term "2,0") (ifseqformula "5") (userinteraction))
@@ -121741,8 +121741,8 @@
                                                                                     (rule "createdDefinition" (formula "42") (term "0") (userinteraction))
                                                                                     (rule "eqTermCut" (formula "42") (term "0,0,1,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
-                                                                                    (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+                                                                                    (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
                                                                                        (rule "applyEq" (formula "43") (term "0,0,1,0") (ifseqformula "42") (userinteraction))
                                                                                        (rule "castedGetAny" (formula "43") (term "1,0") (userinteraction))
                                                                                        (rule "seqGetAlphaCast" (formula "43") (term "1,0") (userinteraction))
@@ -124568,7 +124568,7 @@
                                                                                           (rule "close" (formula "106") (ifseqformula "49"))
                                                                                        )
                                                                                     )
-                                                                                    (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
+                                                                                    (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
                                                                                        (rule "typeEqDerived2" (formula "39") (term "0") (ifseqformula "1"))
                                                                                        (rule "typeEqDerived2" (formula "76") (term "0") (ifseqformula "77"))
                                                                                        (rule "typeEqDerived2" (formula "64") (term "0") (ifseqformula "3"))
@@ -131936,8 +131936,8 @@
                                              (rule "andLeft" (formula "22"))
                                              (rule "eqTermCut" (formula "22") (term "0,3,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                              (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                 (rule "applyEq" (formula "23") (term "0,3,0") (ifseqformula "22") (userinteraction))
                                                 (rule "exRightHide" (formula "94") (inst "t=i_0") (userinteraction))
@@ -133342,8 +133342,8 @@
                                                                      (rule "castedGetAny" (formula "30") (term "1,0") (userinteraction))
                                                                      (rule "eqTermCut" (formula "30") (term "0,1,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
-                                                                     (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+                                                                     (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
                                                                         (rule "applyEq" (formula "31") (term "0,1,0") (ifseqformula "30") (userinteraction))
                                                                         (rule "allLeft" (formula "28") (inst "t=i_0") (userinteraction))
                                                                         (rule "impLeft" (formula "28") (userinteraction))
@@ -136302,7 +136302,7 @@
                                                                            )
                                                                         )
                                                                      )
-                                                                     (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
+                                                                     (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
                                                                         (rule "typeEqDerived2" (formula "63") (term "0") (ifseqformula "64"))
                                                                          (builtin "One Step Simplification" (formula "69"))
                                                                          (builtin "One Step Simplification" (formula "68"))
@@ -139905,7 +139905,7 @@
                            (rule "commute_and_2" (formula "16") (term "0,1,0"))
                            (rule "commute_and_2" (formula "17") (term "0,1,1,0"))
                            (rule "cut_direct" (formula "99") (term "0"))
-                           (branch "CUT: f_0 = java.util.Collection::$seq TRUE"
+                           (branch "CUT: f_0 = java.util.Collection::#seq TRUE"
                                (builtin "One Step Simplification" (formula "100"))
                               (rule "replace_known_left" (formula "11") (term "1,0,0") (ifseqformula "1"))
                                (builtin "One Step Simplification" (formula "11"))
@@ -140632,7 +140632,7 @@
                                  (rule "closeTrue" (formula "98"))
                               )
                            )
-                           (branch "CUT: f_0 = java.util.Collection::$seq FALSE"
+                           (branch "CUT: f_0 = java.util.Collection::#seq FALSE"
                                (builtin "One Step Simplification" (formula "100"))
                               (rule "false_right" (formula "100"))
                               (rule "replace_known_right" (formula "10") (term "1,0,0") (ifseqformula "99"))
@@ -140662,15 +140662,15 @@
                 (builtin "One Step Simplification" (formula "71") (ifInst ""  (formula "19")) (ifInst ""  (formula "18")) (ifInst ""  (formula "63")) (ifInst ""  (formula "69")) (ifInst ""  (formula "63")) (ifInst ""  (formula "69")))
                (rule "eqTermCut" (formula "71") (term "0,1,1,0,0,1,0,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             self_0,
-            java.util.Collection::$seq)") (userinteraction))
-               (branch "Assume self_0.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = self_0.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+               (branch "Assume self_0.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = self_0.seq@anon_heap_LOOP_0"
                   (rule "applyEq" (formula "72") (term "0,1,1,0,0,1,0,0") (ifseqformula "1") (userinteraction))
                   (rule "applyEq" (formula "72") (term "0,0,0,0,1,0,1,0,0") (ifseqformula "1") (userinteraction))
                   (rule "applyEq" (formula "72") (term "0,0,0,1,1,0,1,0,0") (ifseqformula "1") (userinteraction))
                   (rule "eqTermCut" (formula "72") (term "0,1,1,0,0,1,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             visited,
-            java.util.Collection::$seq)") (userinteraction))
-                  (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+                  (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq@anon_heap_LOOP_0"
                      (rule "applyEq" (formula "73") (term "0,1,1,0,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "73") (term "0,0,0,0,1,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "73") (term "0,0,0,1,1,0,1,0") (ifseqformula "1") (userinteraction))
@@ -141076,7 +141076,7 @@
                         (rule "close" (formula "56") (ifseqformula "30"))
                      )
                   )
-                  (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
+                  (branch "Assume visited.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq@anon_heap_LOOP_0"
                      (rule "wellFormedAnon" (formula "73") (term "0,0,1"))
                      (rule "wellFormedAnonEQ" (formula "73") (term "0,0,0,1") (ifseqformula "55"))
                      (rule "wellFormedAnonEQ" (formula "73") (term "0,0,0,0,1") (ifseqformula "46"))
@@ -141317,7 +141317,7 @@
                      (rule "closeTrue" (formula "60"))
                   )
                )
-               (branch "Assume self_0.seq@heapAfter_size[anon( {(self_0, java.util.Collection::$seq)} cup {(visited, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != self_0.seq@anon_heap_LOOP_0"
+               (branch "Assume self_0.seq@heapAfter_size[anon( {(self_0, java.util.Collection::#seq)} cup {(visited, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != self_0.seq@anon_heap_LOOP_0"
                   (rule "wellFormedAnon" (formula "72") (term "0,0,1"))
                   (rule "wellFormedAnonEQ" (formula "72") (term "0,0,0,1") (ifseqformula "54"))
                   (rule "wellFormedAnonEQ" (formula "72") (term "0,0,0,0,1") (ifseqformula "45"))

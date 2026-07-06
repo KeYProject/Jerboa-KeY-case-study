@@ -1889,9 +1889,9 @@
                    (builtin "One Step Simplification" (formula "30") (ifInst ""  (formula "24")))
                   (rule "eqTermCut" (formula "26") (term "0,1,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#right),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_1<<selectSK>> = rule.right.nodes.seq"
                      (rule "applyEq" (formula "27") (term "0,1,0,0,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "27") (term "0,0,0,0,0,0,1,0") (ifseqformula "1") (userinteraction))
@@ -1899,9 +1899,9 @@
                      (rule "applyEq" (formula "27") (term "0,1,1,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "eqTermCut" (formula "28") (term "0,1,0,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                      (branch "Assume java_util_Collection_seq_0<<selectSK>> = rule.left.nodes.seq"
                         (rule "applyEq" (formula "29") (term "0,1,0,0,0,0") (ifseqformula "1") (userinteraction))
                         (rule "applyEq" (formula "29") (term "0,0,0,0,0,1,0,0") (ifseqformula "1") (userinteraction))

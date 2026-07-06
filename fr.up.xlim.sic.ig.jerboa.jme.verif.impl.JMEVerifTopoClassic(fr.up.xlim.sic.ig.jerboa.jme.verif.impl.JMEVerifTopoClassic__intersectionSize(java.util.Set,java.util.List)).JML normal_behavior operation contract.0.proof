@@ -1554,7 +1554,7 @@
                                              (rule "commute_or" (formula "27") (term "0,0"))
                                              (rule "allLeft" (formula "28") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                              (rule "inEqSimp_commuteGeq" (formula "28") (term "1"))
                                              (rule "applyEq" (formula "28") (term "0,0,0,0") (ifseqformula "40"))
                                               (builtin "One Step Simplification" (formula "28"))
@@ -2196,7 +2196,7 @@
                                                 (rule "commute_or" (formula "39") (term "0,0"))
                                                 (rule "allLeft" (formula "39") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                 (rule "inEqSimp_commuteGeq" (formula "39") (term "1"))
                                                 (rule "applyEq" (formula "39") (term "0,0,0,0") (ifseqformula "38"))
                                                 (rule "replace_known_right" (formula "39") (term "0,0,0") (ifseqformula "52"))
@@ -2204,7 +2204,7 @@
                                                 (rule "true_left" (formula "39"))
                                                 (rule "allLeft" (formula "40") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                 (rule "inEqSimp_commuteGeq" (formula "40") (term "1"))
                                                 (rule "applyEq" (formula "40") (term "0,0,0,0") (ifseqformula "38"))
                                                  (builtin "One Step Simplification" (formula "40"))
@@ -2808,7 +2808,7 @@
                                                 (rule "commute_or" (formula "38") (term "0,0"))
                                                 (rule "allLeft" (formula "39") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                 (rule "inEqSimp_commuteGeq" (formula "39") (term "1"))
                                                 (rule "applyEq" (formula "39") (term "0,0,0,0") (ifseqformula "37"))
                                                  (builtin "One Step Simplification" (formula "39"))
@@ -4779,7 +4779,7 @@
                                              (rule "commute_or" (formula "6") (term "0,0"))
                                              (rule "allLeft" (formula "7") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                              (rule "inEqSimp_commuteGeq" (formula "7") (term "1"))
                                              (rule "applyEq" (formula "7") (term "0,0,0,0") (ifseqformula "40"))
                                               (builtin "One Step Simplification" (formula "7"))
@@ -6308,7 +6308,7 @@
                                                             (rule "applyEqReverse" (formula "40") (term "2,0") (ifseqformula "39"))
                                                             (rule "hideAuxiliaryEq" (formula "39"))
                                                             (rule "ifthenelse_split" (formula "62") (term "0"))
-                                                            (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
+                                                            (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
                                                                (rule "eqSymm" (formula "63"))
                                                                 (builtin "One Step Simplification" (formula "63"))
                                                                (rule "equal_literals" (formula "63") (term "1"))
@@ -6505,7 +6505,7 @@
                                                                   )
                                                                )
                                                             )
-                                                            (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
+                                                            (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
                                                                (rule "eqSymm" (formula "63"))
                                                                 (builtin "One Step Simplification" (formula "63"))
                                                                (rule "equal_literals" (formula "63") (term "1"))
@@ -17408,7 +17408,7 @@
                                                    (rule "commute_or" (formula "28") (term "0,0"))
                                                    (rule "allLeft" (formula "29") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                    (rule "inEqSimp_commuteGeq" (formula "29") (term "1"))
                                                    (rule "applyEq" (formula "29") (term "0,0,0,0") (ifseqformula "41"))
                                                     (builtin "One Step Simplification" (formula "29"))
@@ -17528,7 +17528,7 @@
                                                       (rule "commute_or" (formula "38") (term "0,0"))
                                                       (rule "allLeft" (formula "39") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                       (rule "inEqSimp_commuteGeq" (formula "39") (term "1"))
                                                       (rule "applyEq" (formula "39") (term "0,0,0,0") (ifseqformula "37"))
                                                        (builtin "One Step Simplification" (formula "39"))
@@ -17737,7 +17737,7 @@
                                                       (rule "commute_or" (formula "28") (term "0,0"))
                                                       (rule "allLeft" (formula "28") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                       (rule "inEqSimp_commuteGeq" (formula "28") (term "1"))
                                                       (rule "applyEq" (formula "28") (term "0,0,0,0") (ifseqformula "41"))
                                                       (rule "replace_known_right" (formula "28") (term "0,0,0") (ifseqformula "50"))
@@ -17745,7 +17745,7 @@
                                                       (rule "true_left" (formula "28"))
                                                       (rule "allLeft" (formula "29") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                       (rule "inEqSimp_commuteGeq" (formula "29") (term "1"))
                                                       (rule "applyEq" (formula "29") (term "0,0,0,0") (ifseqformula "41"))
                                                        (builtin "One Step Simplification" (formula "29"))
@@ -18741,7 +18741,7 @@
                                                    (rule "commute_or" (formula "38") (term "0,0"))
                                                    (rule "allLeft" (formula "38") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                    (rule "replace_known_left" (formula "38") (term "0,0,0") (ifseqformula "37"))
                                                     (builtin "One Step Simplification" (formula "38"))
                                                    (rule "inEqSimp_commuteGeq" (formula "38") (term "1"))
@@ -19202,7 +19202,7 @@
                                                    (rule "commute_or" (formula "28") (term "0,0"))
                                                    (rule "allLeft" (formula "29") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                    (rule "inEqSimp_commuteGeq" (formula "29") (term "1"))
                                                    (rule "applyEq" (formula "29") (term "0,0,0,0") (ifseqformula "40"))
                                                     (builtin "One Step Simplification" (formula "29"))
@@ -23656,7 +23656,7 @@
                                                       (rule "commute_or" (formula "28") (term "0,0"))
                                                       (rule "allLeft" (formula "28") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                                                       (rule "replace_known_left" (formula "28") (term "0,0,0") (ifseqformula "42"))
                                                        (builtin "One Step Simplification" (formula "28"))
                                                       (rule "inEqSimp_commuteGeq" (formula "28") (term "1"))
@@ -25315,7 +25315,7 @@
                                                                   (rule "mul_literals" (formula "1") (term "1,1,0"))
                                                                   (rule "hideAuxiliaryEqConcrete" (formula "43"))
                                                                   (rule "ifthenelse_split" (formula "63") (term "0"))
-                                                                  (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
+                                                                  (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
                                                                      (rule "eqSymm" (formula "64"))
                                                                       (builtin "One Step Simplification" (formula "64"))
                                                                      (rule "equal_literals" (formula "64") (term "1"))
@@ -25686,7 +25686,7 @@
                                                                         (rule "close" (formula "63") (ifseqformula "11"))
                                                                      )
                                                                   )
-                                                                  (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
+                                                                  (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
                                                                      (rule "eqSymm" (formula "64"))
                                                                       (builtin "One Step Simplification" (formula "64"))
                                                                      (rule "equal_literals" (formula "64") (term "1"))
@@ -26071,7 +26071,7 @@
                                                                   (rule "inEqSimp_sepPosMonomial0" (formula "1") (term "1,0"))
                                                                   (rule "mul_literals" (formula "1") (term "1,1,0"))
                                                                   (rule "ifthenelse_split" (formula "63") (term "0"))
-                                                                  (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
+                                                                  (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
                                                                      (rule "eqSymm" (formula "64"))
                                                                       (builtin "One Step Simplification" (formula "64"))
                                                                      (rule "equal_literals" (formula "64") (term "1"))
@@ -26761,7 +26761,7 @@
                                                                         )
                                                                      )
                                                                   )
-                                                                  (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
+                                                                  (branch " b.contains((java.lang.Object)a.seq[i0_0]) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
                                                                      (rule "eqSymm" (formula "64"))
                                                                       (builtin "One Step Simplification" (formula "64"))
                                                                      (rule "equal_literals" (formula "64") (term "1"))
@@ -30430,7 +30430,7 @@
                                                                         (rule "commute_or_2" (formula "1") (term "0"))
                                                                         (rule "commute_and" (formula "12") (term "0,2,0,0,2,0"))
                                                                         (rule "ifthenelse_split" (formula "57") (term "0"))
-                                                                        (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
+                                                                        (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
                                                                            (rule "eqSymm" (formula "58"))
                                                                             (builtin "One Step Simplification" (formula "58"))
                                                                            (rule "equal_literals" (formula "58") (term "1"))
@@ -30592,7 +30592,7 @@
                                                                               (rule "closeFalse" (formula "8"))
                                                                            )
                                                                         )
-                                                                        (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
+                                                                        (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
                                                                            (rule "eqSymm" (formula "58"))
                                                                             (builtin "One Step Simplification" (formula "58"))
                                                                            (rule "equal_literals" (formula "58") (term "1"))
@@ -30947,7 +30947,7 @@
                                                                            (rule "commute_or_2" (formula "2") (term "0"))
                                                                            (rule "commute_and" (formula "13") (term "0,2,0,0,2,0"))
                                                                            (rule "ifthenelse_split" (formula "55") (term "0"))
-                                                                           (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
+                                                                           (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
                                                                               (rule "eqSymm" (formula "56"))
                                                                                (builtin "One Step Simplification" (formula "56"))
                                                                               (rule "equal_literals" (formula "56") (term "1"))
@@ -31073,7 +31073,7 @@
                                                                                  (rule "closeFalse" (formula "9"))
                                                                               )
                                                                            )
-                                                                           (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
+                                                                           (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
                                                                               (rule "eqSymm" (formula "56"))
                                                                                (builtin "One Step Simplification" (formula "56"))
                                                                               (rule "equal_literals" (formula "56") (term "1"))
@@ -31750,7 +31750,7 @@
                                                                          (builtin "One Step Simplification" (formula "3"))
                                                                         (rule "true_left" (formula "3"))
                                                                         (rule "ifthenelse_split" (formula "58") (term "0"))
-                                                                        (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
+                                                                        (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
                                                                            (rule "eqSymm" (formula "59"))
                                                                             (builtin "One Step Simplification" (formula "59"))
                                                                            (rule "equal_literals" (formula "59") (term "1"))
@@ -32027,7 +32027,7 @@
                                                                               (rule "close" (formula "61") (ifseqformula "13"))
                                                                            )
                                                                         )
-                                                                        (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
+                                                                        (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
                                                                            (rule "eqSymm" (formula "59"))
                                                                             (builtin "One Step Simplification" (formula "59"))
                                                                            (rule "equal_literals" (formula "59") (term "1"))
@@ -32668,7 +32668,7 @@
                                                                             (builtin "One Step Simplification" (formula "4"))
                                                                            (rule "true_left" (formula "4"))
                                                                            (rule "ifthenelse_split" (formula "56") (term "0"))
-                                                                           (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
+                                                                           (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
                                                                               (rule "eqSymm" (formula "57"))
                                                                                (builtin "One Step Simplification" (formula "57"))
                                                                               (rule "equal_literals" (formula "57") (term "1"))
@@ -32958,7 +32958,7 @@
                                                                                  (rule "close" (formula "59") (ifseqformula "14"))
                                                                               )
                                                                            )
-                                                                           (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
+                                                                           (branch " b.contains(null) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
                                                                               (rule "eqSymm" (formula "57"))
                                                                                (builtin "One Step Simplification" (formula "57"))
                                                                               (rule "equal_literals" (formula "57") (term "1"))
@@ -39371,7 +39371,7 @@
                            (rule "commute_or" (formula "4") (term "0,0"))
                            (rule "allLeft" (formula "4") (inst "t=select<[int]>(anon_heap_LOOP_0<<anonHeapFunction>>,
             result_iterator,
-            java.util.Iterator::$index)"))
+            java.util.Iterator::#index)"))
                            (rule "replace_known_left" (formula "4") (term "0,0,0") (ifseqformula "39"))
                             (builtin "One Step Simplification" (formula "4"))
                            (rule "inEqSimp_commuteGeq" (formula "4") (term "1"))
@@ -39803,11 +39803,11 @@
              (builtin "One Step Simplification" (formula "36"))
             (rule "andRight" (formula "36") (userinteraction))
             (branch "Case 1"
-               (rule "eqTermCut" (formula "36") (term "0,1,0") (inst "s=select<[Seq]>(heap, a, java.util.Collection::$seq)") (userinteraction))
-               (branch "Assume a.seq@heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = a.seq"
+               (rule "eqTermCut" (formula "36") (term "0,1,0") (inst "s=select<[Seq]>(heap, a, java.util.Collection::#seq)") (userinteraction))
+               (branch "Assume a.seq@heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = a.seq"
                   (rule "applyEq" (formula "37") (term "0,1,0") (ifseqformula "1") (userinteraction))
                   (rule "applyEq" (formula "37") (term "0,2,0,0,2,0") (ifseqformula "1") (userinteraction))
-                  (rule "eqTermCut" (formula "9") (term "1,0") (inst "s=seqLen(select<[Seq]>(heap, a, java.util.Collection::$seq))") (userinteraction))
+                  (rule "eqTermCut" (formula "9") (term "1,0") (inst "s=seqLen(select<[Seq]>(heap, a, java.util.Collection::#seq))") (userinteraction))
                   (branch "Assume values_1_0.length = a.seq.length"
                      (rule "replaceKnownSelect_taclet10_11" (formula "1") (term "0"))
                      (rule "replaceKnownAuxiliaryConstant_taclet10_13" (formula "1") (term "0"))
@@ -40567,7 +40567,7 @@
                                (builtin "One Step Simplification" (formula "37"))
                               (rule "polySimp_addComm0" (formula "37") (term "1"))
                               (rule "ifthenelse_split" (formula "37") (term "0"))
-                              (branch " b.contains(if ( a.seq.length >= 1 + i_0 + result_iterator.index@anon_heap_LOOP_0<<anonHeapFunction>> * -1) then ((java.lang.Object)a.seq[ i_0 + a.seq.length * -1]) else ((java.lang.Object)(seqGetOutside))) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
+                              (branch " b.contains(if ( a.seq.length >= 1 + i_0 + result_iterator.index@anon_heap_LOOP_0<<anonHeapFunction>> * -1) then ((java.lang.Object)a.seq[ i_0 + a.seq.length * -1]) else ((java.lang.Object)(seqGetOutside))) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE TRUE"
                                  (rule "polySimp_homoEq" (formula "38"))
                                  (rule "mul_literals" (formula "38") (term "1,0"))
                                  (rule "polySimp_addComm1" (formula "38") (term "0"))
@@ -40632,7 +40632,7 @@
                                     (rule "allLeft" (formula "22") (inst "t=add(i_0,
     mul(seqLen(select<[Seq]>(heap,
                            a,
-                           java.util.Collection::$seq)),
+                           java.util.Collection::#seq)),
         Z(neglit(1(#)))))"))
                                     (rule "inEqSimp_homoInEq0" (formula "22") (term "1,0"))
                                     (rule "polySimp_mulComm0" (formula "22") (term "1,0,1,0"))
@@ -44501,7 +44501,7 @@
                                     (rule "closeFalse" (formula "4"))
                                  )
                               )
-                              (branch " b.contains(if ( a.seq.length >= 1 + i_0 + result_iterator.index@anon_heap_LOOP_0<<anonHeapFunction>> * -1) then ((java.lang.Object)a.seq[ i_0 + a.seq.length * -1]) else ((java.lang.Object)(seqGetOutside))) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
+                              (branch " b.contains(if ( a.seq.length >= 1 + i_0 + result_iterator.index@anon_heap_LOOP_0<<anonHeapFunction>> * -1) then ((java.lang.Object)a.seq[ i_0 + a.seq.length * -1]) else ((java.lang.Object)(seqGetOutside))) @heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = TRUE FALSE"
                                  (rule "polySimp_homoEq" (formula "38"))
                                  (rule "mul_literals" (formula "38") (term "1,0"))
                                  (rule "add_zero_right" (formula "38") (term "0"))
@@ -44558,7 +44558,7 @@
                                     (rule "allLeft" (formula "21") (inst "t=add(i_0,
     mul(seqLen(select<[Seq]>(heap,
                            a,
-                           java.util.Collection::$seq)),
+                           java.util.Collection::#seq)),
         Z(neglit(1(#)))))"))
                                     (rule "inEqSimp_homoInEq1" (formula "21") (term "1"))
                                     (rule "polySimp_mulComm0" (formula "21") (term "1,0,1"))
@@ -48449,7 +48449,7 @@
                      )
                   )
                )
-               (branch "Assume a.seq@heapAfter_iterator[anon({(result_iterator, java.util.Iterator::$index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != a.seq"
+               (branch "Assume a.seq@heapAfter_iterator[anon({(result_iterator, java.util.Iterator::#index)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != a.seq"
                   (rule "replaceKnownSelect_taclet10_11" (formula "1") (term "0,0"))
                   (rule "replaceKnownAuxiliaryConstant_taclet10_13" (formula "1") (term "0,0"))
                   (rule "replaceKnownSelect_taclet10_11" (formula "37") (term "0,1,0"))
@@ -48703,7 +48703,7 @@
                       (builtin "One Step Simplification" (formula "7"))
                      (rule "true_left" (formula "7"))
                      (rule "ifthenelse_split" (formula "2") (term "0"))
-                     (branch " f_0 = java.util.Iterator::$index & o_0 = result_iterator TRUE"
+                     (branch " f_0 = java.util.Iterator::#index & o_0 = result_iterator TRUE"
                         (rule "andLeft" (formula "2"))
                         (rule "applyEqReverse" (formula "36") (term "1") (ifseqformula "4"))
                         (rule "hideAuxiliaryEq" (formula "4"))
@@ -48716,7 +48716,7 @@
                         (rule "applyEq" (formula "1") (term "1,0") (ifseqformula "3"))
                         (rule "close" (formula "30") (ifseqformula "1"))
                      )
-                     (branch " f_0 = java.util.Iterator::$index & o_0 = result_iterator FALSE"
+                     (branch " f_0 = java.util.Iterator::#index & o_0 = result_iterator FALSE"
                         (rule "close" (formula "35") (ifseqformula "2"))
                      )
                   )
@@ -48763,7 +48763,7 @@
                       (builtin "One Step Simplification" (formula "33"))
                      (rule "notRight" (formula "33"))
                      (rule "ifthenelse_split" (formula "2") (term "0"))
-                     (branch " f_0 = java.util.Iterator::$index & o_0 = result_iterator TRUE"
+                     (branch " f_0 = java.util.Iterator::#index & o_0 = result_iterator TRUE"
                         (rule "andLeft" (formula "2"))
                         (rule "applyEqReverse" (formula "36") (term "1") (ifseqformula "4"))
                         (rule "hideAuxiliaryEq" (formula "4"))
@@ -48775,7 +48775,7 @@
                         (rule "applyEq" (formula "1") (term "1,0") (ifseqformula "3"))
                         (rule "close" (formula "30") (ifseqformula "1"))
                      )
-                     (branch " f_0 = java.util.Iterator::$index & o_0 = result_iterator FALSE"
+                     (branch " f_0 = java.util.Iterator::#index & o_0 = result_iterator FALSE"
                         (rule "close" (formula "35") (ifseqformula "2"))
                      )
                   )

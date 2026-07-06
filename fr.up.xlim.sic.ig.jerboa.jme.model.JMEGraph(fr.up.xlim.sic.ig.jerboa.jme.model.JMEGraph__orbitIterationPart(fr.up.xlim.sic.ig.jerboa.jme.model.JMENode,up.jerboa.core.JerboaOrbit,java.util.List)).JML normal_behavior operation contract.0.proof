@@ -4385,13 +4385,13 @@
                                        (branch "Case 1"
                                           (rule "eqTermCut" (formula "86") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             newStack,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                           (branch "Assume newStack.seq@heapAfter_get = newStack.seq@anon_heap_LOOP_0"
                                              (rule "applyEq" (formula "87") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                                              (rule "eqTermCut" (formula "87") (term "0,1,1,0,0,1,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                              (branch "Assume self.nodes.seq@heapAfter_get = self.nodes.seq"
                                                 (rule "applyEq" (formula "88") (term "0,1,1,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                 (rule "applyEq" (formula "88") (term "0,0,0,1,0,1,0,1") (ifseqformula "2") (userinteraction))
@@ -4401,7 +4401,7 @@
                                                 (branch "Case 1"
                                                    (rule "eqTermCut" (formula "88") (term "0,0,1,1,0,1,1,1,1,0,1") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_get = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                       (rule "applyEq" (formula "89") (term "0,0,1,1,0,1,1,1,1,0,1") (ifseqformula "1") (userinteraction))
                                                       (rule "applyEq" (formula "89") (term "0,0,1,0,1,1,1,1,0,1") (ifseqformula "3") (userinteraction))
@@ -4415,7 +4415,7 @@
                                                       (rule "applyEq" (formula "89") (term "0,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                       (rule "eqTermCut" (formula "77") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                       (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                          (rule "applyEq" (formula "78") (term "0,0") (ifseqformula "77") (userinteraction))
                                                          (rule "allLeft" (formula "55") (inst "t=i_0") (userinteraction))
@@ -8003,7 +8003,7 @@
                                                    (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_get != result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                       (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "71") (userinteraction))
                                                       (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                      (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) TRUE"
+                                                      (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) TRUE"
                                                           (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "84")))
                                                          (rule "replaceKnownSelect_taclet001000_27" (formula "90") (term "0,0,0,0,0,1,0,1"))
                                                          (rule "replaceKnownAuxiliaryConstant_taclet001000_29" (formula "90") (term "0,0,0,0,0,1,0,1"))
@@ -8315,10 +8315,10 @@
                                                          (rule "orRight" (formula "66"))
                                                          (rule "close" (formula "66") (ifseqformula "43"))
                                                       )
-                                                      (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) FALSE"
+                                                      (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) FALSE"
                                                          (rule "selectOfAnon" (formula "1") (term "0,0") (userinteraction))
                                                          (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                         (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size) TRUE"
+                                                         (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {(newStack, java.util.Collection::#seq)} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_size) TRUE"
                                                              (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "85")))
                                                              (builtin "One Step Simplification" (formula "80") (ifInst ""  (formula "85")))
                                                             (rule "replaceKnownSelect_taclet1000_14" (formula "1") (term "0,0,1"))
@@ -8440,10 +8440,10 @@
                                                             (rule "applyEq" (formula "80") (term "1,0") (ifseqformula "3"))
                                                             (rule "close" (formula "80") (ifseqformula "39"))
                                                          )
-                                                         (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size) FALSE"
+                                                         (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {(newStack, java.util.Collection::#seq)} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_size) FALSE"
                                                             (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "66") (userinteraction))
                                                             (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                            (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_getIncidentArcsFromNode) TRUE"
+                                                            (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_getIncidentArcsFromNode) TRUE"
                                                                 (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "86")))
                                                                 (builtin "One Step Simplification" (formula "81") (ifInst ""  (formula "86")))
                                                                 (builtin "One Step Simplification" (formula "80") (ifInst ""  (formula "86")))
@@ -8468,7 +8468,7 @@
                                                                (rule "notLeft" (formula "2"))
                                                                (rule "close" (formula "79") (ifseqformula "53"))
                                                             )
-                                                            (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_getIncidentArcsFromNode) FALSE"
+                                                            (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_getIncidentArcsFromNode) FALSE"
                                                                 (builtin "One Step Simplification" (formula "81") (ifInst ""  (formula "86")))
                                                                 (builtin "One Step Simplification" (formula "80") (ifInst ""  (formula "86")))
                                                                 (builtin "One Step Simplification" (formula "79") (ifInst ""  (formula "86")))
@@ -8488,8 +8488,8 @@
                                                    (rule "andLeft" (formula "1"))
                                                    (rule "eqTermCut" (formula "31") (term "0,1,1,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                       (rule "applyEq" (formula "32") (term "0,1,1,0,0,0,1,0") (ifseqformula "31") (userinteraction))
                                                       (rule "applyEq" (formula "32") (term "0,1,1,0,0,1,0") (ifseqformula "31") (userinteraction))
@@ -15480,13 +15480,13 @@
                                                    (branch "Case 1"
                                                       (rule "eqTermCut" (formula "107") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_add,
             newStack,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                       (branch "Assume newStack.seq@heapAfter_add = newStack.seq@anon_heap_add"
                                                          (rule "applyEq" (formula "108") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                                                          (rule "eqTermCut" (formula "108") (term "0,1,1,0,0,1,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                          (branch "Assume self.nodes.seq@heapAfter_add = self.nodes.seq"
                                                             (rule "applyEq" (formula "109") (term "0,1,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                             (rule "applyEq" (formula "109") (term "0,1,1,0,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -15494,7 +15494,7 @@
                                                             (rule "applyEq" (formula "109") (term "0,0,0,1,0,1,0,1") (ifseqformula "2") (userinteraction))
                                                             (rule "eqTermCut" (formula "78") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                             (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                (rule "applyEq" (formula "79") (term "0,0") (ifseqformula "78") (userinteraction))
                                                                (rule "allLeft" (formula "56") (inst "t=i_0") (userinteraction))
@@ -15864,7 +15864,7 @@
                                                                      (rule "applyEq" (formula "118") (term "0,0,1,0,1,1,1,1,0,1") (ifseqformula "2") (userinteraction))
                                                                      (rule "eqTermCut" (formula "118") (term "0,0,1,1,0,1,1,1,1,0,1") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                                      (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_add = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                         (rule "applyEq" (formula "119") (term "0,0,1,1,0,1,1,1,1,0,1") (ifseqformula "1") (userinteraction))
                                                                         (rule "applyEq" (formula "119") (term "0,0,0,0,1,1,1,0,1") (ifseqformula "1") (userinteraction))
@@ -21327,7 +21327,7 @@
                                                                                  (rule "impRight" (formula "124") (userinteraction))
                                                                                  (rule "exRightHide" (formula "125") (inst "t=sub(seqLen(select<[Seq]>(anon_heap_add,
                        newStack,
-                       java.util.Collection::$seq)),
+                       java.util.Collection::#seq)),
     Z(1(#)))") (userinteraction))
                                                                                  (rule "typeEqDerived2" (formula "63") (term "0") (ifseqformula "64"))
                                                                                   (builtin "One Step Simplification" (formula "63"))
@@ -21803,7 +21803,7 @@
                                                                                  (rule "impRight" (formula "124") (userinteraction))
                                                                                  (rule "exRightHide" (formula "125") (inst "t=sub(seqLen(select<[Seq]>(anon_heap_add,
                        newStack,
-                       java.util.Collection::$seq)),
+                       java.util.Collection::#seq)),
     Z(1(#)))") (userinteraction))
                                                                                  (rule "typeEqDerived2" (formula "63") (term "0") (ifseqformula "64"))
                                                                                   (builtin "One Step Simplification" (formula "63"))
@@ -29058,7 +29058,7 @@
                                                                      (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_add != result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                         (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "104") (userinteraction))
                                                                         (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                                        (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_contains) TRUE"
+                                                                        (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {(newStack, java.util.Collection::#seq)} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_contains) TRUE"
                                                                            (rule "typeEqDerived2" (formula "58") (term "0") (ifseqformula "59"))
                                                                             (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "114")))
                                                                             (builtin "One Step Simplification" (formula "58"))
@@ -29776,10 +29776,10 @@
                                                                            (rule "applyEq" (formula "103") (term "1,0") (ifseqformula "2"))
                                                                            (rule "close" (formula "103") (ifseqformula "35"))
                                                                         )
-                                                                        (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {(newStack, java.util.Collection::$seq)} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_contains) FALSE"
+                                                                        (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {(newStack, java.util.Collection::#seq)} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_contains) FALSE"
                                                                            (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "90") (userinteraction))
                                                                            (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                                           (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) TRUE"
+                                                                           (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_get) TRUE"
                                                                               (rule "typeEqDerived2" (formula "58") (term "0") (ifseqformula "59"))
                                                                                (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "115")))
                                                                                (builtin "One Step Simplification" (formula "109") (ifInst ""  (formula "115")))
@@ -30344,7 +30344,7 @@
                                                                               (rule "orRight" (formula "95"))
                                                                               (rule "close" (formula "95") (ifseqformula "45"))
                                                                            )
-                                                                           (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) FALSE"
+                                                                           (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_get) FALSE"
                                                                               (rule "typeEqDerived2" (formula "57") (term "0") (ifseqformula "58"))
                                                                                (builtin "One Step Simplification" (formula "109") (ifInst ""  (formula "115")))
                                                                                (builtin "One Step Simplification" (formula "108") (ifInst ""  (formula "115")))
@@ -30385,7 +30385,7 @@
                                                                      (rule "cut" (inst "cutFormula=lt(j_0,
    sub(seqLen(select<[Seq]>(anon_heap_add,
                           newStack,
-                          java.util.Collection::$seq)),
+                          java.util.Collection::#seq)),
        Z(1(#))))<<origin(\"User_Interaction @ node 148848 (cut)\",\"[]\")>>") (userinteraction))
                                                                      (branch "CUT: j_0 < newStack.seq@anon_heap_add.length - 1 TRUE"
                                                                         (rule "allLeft" (formula "34") (inst "t=j_0") (userinteraction))
@@ -30763,8 +30763,8 @@
                                                                            (rule "exLeft" (formula "34") (inst "sk=i_3") (userinteraction))
                                                                            (rule "eqTermCut" (formula "34") (term "0,3,0,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                            (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                                               (rule "applyEq" (formula "35") (term "0,3,0,0,0,0") (ifseqformula "34") (userinteraction))
                                                                               (rule "applyEq" (formula "35") (term "0,1,1,0,0") (ifseqformula "34") (userinteraction))
@@ -43048,8 +43048,8 @@
                                                                               (rule "castDel" (formula "123") (term "0,0,1,0") (userinteraction))
                                                                               (rule "eqTermCut" (formula "63") (term "0,0,0,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#arcs),
+            java.util.Collection::#seq)") (userinteraction))
                                                                               (branch "Assume java_util_Collection_seq_1<<selectSK>> = self.arcs.seq"
                                                                                  (rule "applyEq" (formula "64") (term "0,0,0,0,0,0") (ifseqformula "63") (userinteraction))
                                                                                  (rule "applyEq" (formula "64") (term "0,1,1,0,0,0") (ifseqformula "63") (userinteraction))
@@ -103710,7 +103710,7 @@
                                         (builtin "One Step Simplification" (formula "92") (ifInst ""  (formula "90")) (ifInst ""  (formula "90")) (userinteraction))
                                        (rule "eqTermCut" (formula "76") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                        (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                           (rule "applyEq" (formula "77") (term "0,0") (ifseqformula "76") (userinteraction))
                                           (rule "allLeft" (formula "54") (inst "t=i_0") (userinteraction))
@@ -104312,7 +104312,7 @@
                                                 (rule "castedGetAny" (formula "67") (term "1,0") (userinteraction))
                                                 (rule "eqTermCut" (formula "67") (term "0,1,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                 (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_getIncidentArcsFromNode = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                    (rule "applyEq" (formula "68") (term "0,1,0") (ifseqformula "67") (userinteraction))
                                                    (rule "andRight" (formula "104") (userinteraction))
@@ -111266,7 +111266,7 @@
                                         (builtin "One Step Simplification" (formula "92") (userinteraction))
                                        (rule "eqTermCut" (formula "76") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                        (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                           (rule "applyEq" (formula "77") (term "0,0") (ifseqformula "76") (userinteraction))
                                           (rule "allLeft" (formula "54") (inst "t=i_0") (userinteraction))
@@ -111784,13 +111784,13 @@
                                                 (branch "Case 1"
                                                    (rule "eqTermCut" (formula "92") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             newStack,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume newStack.seq@heapAfter_contains = newStack.seq@anon_heap_LOOP_0"
                                                       (rule "applyEq" (formula "93") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                                                       (rule "eqTermCut" (formula "93") (term "0,1,1,0,0,1,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                       (branch "Assume self.nodes.seq@heapAfter_contains = self.nodes.seq"
                                                          (rule "applyEq" (formula "94") (term "0,1,1,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                          (rule "applyEq" (formula "94") (term "0,0,0,1,0,1,0,1") (ifseqformula "2") (userinteraction))
@@ -111800,7 +111800,7 @@
                                                          (branch "Case 1"
                                                             (rule "eqTermCut" (formula "94") (term "0,0,1,1,0,1,1,1,1,0,1") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                             (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_contains = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                (rule "applyEq" (formula "95") (term "0,0,1,1,0,1,1,1,1,0,1") (ifseqformula "1") (userinteraction))
                                                                (rule "applyEq" (formula "95") (term "0,0,0,0,1,1,1,0,1") (ifseqformula "1") (userinteraction))
@@ -112682,7 +112682,7 @@
                                                                      (rule "andLeft" (formula "1"))
                                                                      (rule "eqTermCut" (formula "83") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                                      (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                         (rule "applyEq" (formula "84") (term "0,0") (ifseqformula "83") (userinteraction))
                                                                          (builtin "Evaluate Query" (formula "2") (term "0") (newnames "alpha_0,callee,queryResult,res_contains") (userinteraction))
@@ -112859,14 +112859,14 @@
                                                                            (branch "exists int i; ( i < orbit.dim.length & i >= 0 & orbit.dim[i]@heapAfter_contains_0 = (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)java_util_Collection_seq_9<<selectSK>>[i_0].dim) TRUE"
                                                                               (rule "eqTermCut" (formula "96") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                                               (branch "Assume java_util_Collection_seq_14<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                                  (rule "applyEq" (formula "97") (term "0,0") (ifseqformula "96") (userinteraction))
                                                                                  (rule "exLeft" (formula "106") (inst "sk=i_3") (userinteraction))
                                                                                  (rule "exRight" (formula "109") (inst "t=i_3") (userinteraction))
                                                                                  (rule "eqTermCut" (formula "106") (term "0,0,1,1") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                                                  (branch "Assume java_util_Collection_seq_9<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                                     (rule "applyEq" (formula "107") (term "0,0,1,1") (ifseqformula "106") (userinteraction))
                                                                                     (rule "allLeft" (formula "72") (inst "t=i_0") (userinteraction))
@@ -118512,7 +118512,7 @@
                                                                      (branch "Case 2"
                                                                         (rule "eqTermCut" (formula "88") (term "0,0,2,0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                                         (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                            (rule "applyEq" (formula "89") (term "0,0,2,0,0") (ifseqformula "1") (userinteraction))
                                                                            (rule "applyEq" (formula "89") (term "0,0,0,1") (ifseqformula "1") (userinteraction))
@@ -123696,7 +123696,7 @@
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "0,1,1,0"))
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "1,1,1,0"))
                                                                                                    (rule "cut_direct" (formula "65") (term "0,0"))
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                        (builtin "One Step Simplification" (formula "66"))
                                                                                                       (rule "true_left" (formula "66"))
                                                                                                       (rule "andRight" (formula "78"))
@@ -124024,7 +124024,7 @@
                                                                                                          )
                                                                                                       )
                                                                                                    )
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                        (builtin "One Step Simplification" (formula "65"))
                                                                                                       (rule "replace_known_left" (formula "64") (term "0") (ifseqformula "65"))
                                                                                                        (builtin "One Step Simplification" (formula "64") (ifInst ""  (formula "65")))
@@ -124077,7 +124077,7 @@
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "0,1,1,0"))
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "1,1,1,0"))
                                                                                                    (rule "cut_direct" (formula "66") (term "0,0"))
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                        (builtin "One Step Simplification" (formula "67"))
                                                                                                       (rule "true_left" (formula "67"))
                                                                                                       (rule "andRight" (formula "80"))
@@ -124268,7 +124268,7 @@
                                                                                                          )
                                                                                                       )
                                                                                                    )
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                        (builtin "One Step Simplification" (formula "66"))
                                                                                                       (rule "replace_known_left" (formula "65") (term "0,1") (ifseqformula "66"))
                                                                                                        (builtin "One Step Simplification" (formula "65") (ifInst ""  (formula "66")))
@@ -124321,7 +124321,7 @@
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "0,1,1,0"))
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "1,1,1,0"))
                                                                                                    (rule "cut_direct" (formula "67") (term "0,0"))
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                        (builtin "One Step Simplification" (formula "68"))
                                                                                                       (rule "true_left" (formula "68"))
                                                                                                       (rule "nnf_notAnd" (formula "46") (term "0,0"))
@@ -124482,7 +124482,7 @@
                                                                                                          )
                                                                                                       )
                                                                                                    )
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                        (builtin "One Step Simplification" (formula "67"))
                                                                                                       (rule "replace_known_left" (formula "66") (term "0") (ifseqformula "67"))
                                                                                                        (builtin "One Step Simplification" (formula "66") (ifInst ""  (formula "67")))
@@ -124535,7 +124535,7 @@
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "0,1,1,0"))
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "1,1,1,0"))
                                                                                                    (rule "cut_direct" (formula "68") (term "0,0"))
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                        (builtin "One Step Simplification" (formula "69"))
                                                                                                       (rule "true_left" (formula "69"))
                                                                                                       (rule "nnf_notOr" (formula "47") (term "0,1,0"))
@@ -124863,7 +124863,7 @@
                                                                                                          )
                                                                                                       )
                                                                                                    )
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                        (builtin "One Step Simplification" (formula "68"))
                                                                                                       (rule "replace_known_left" (formula "67") (term "0,1") (ifseqformula "68"))
                                                                                                        (builtin "One Step Simplification" (formula "67") (ifInst ""  (formula "68")))
@@ -125117,7 +125117,7 @@
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "1,1,1,0"))
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "0,1,1,0"))
                                                                                                    (rule "cut_direct" (formula "67") (term "0,0"))
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                        (builtin "One Step Simplification" (formula "68"))
                                                                                                       (rule "true_left" (formula "68"))
                                                                                                       (rule "andRight" (formula "81"))
@@ -125328,7 +125328,7 @@
                                                                                                          )
                                                                                                       )
                                                                                                    )
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                        (builtin "One Step Simplification" (formula "67"))
                                                                                                       (rule "replace_known_left" (formula "66") (term "0") (ifseqformula "67"))
                                                                                                        (builtin "One Step Simplification" (formula "66") (ifInst ""  (formula "67")))
@@ -125381,7 +125381,7 @@
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "0,1,1,0"))
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "1,1,1,0"))
                                                                                                    (rule "cut_direct" (formula "67") (term "0,0"))
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                        (builtin "One Step Simplification" (formula "68"))
                                                                                                       (rule "true_left" (formula "68"))
                                                                                                       (rule "andRight" (formula "82"))
@@ -125773,7 +125773,7 @@
                                                                                                          )
                                                                                                       )
                                                                                                    )
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                        (builtin "One Step Simplification" (formula "67"))
                                                                                                       (rule "replace_known_left" (formula "66") (term "0,1") (ifseqformula "67"))
                                                                                                        (builtin "One Step Simplification" (formula "66") (ifInst ""  (formula "67")))
@@ -125826,7 +125826,7 @@
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "1,1,1,0"))
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "0,1,1,0"))
                                                                                                    (rule "cut_direct" (formula "69") (term "0,0"))
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                        (builtin "One Step Simplification" (formula "70"))
                                                                                                       (rule "true_left" (formula "70"))
                                                                                                       (rule "nnf_notAnd" (formula "48") (term "0,0"))
@@ -126072,7 +126072,7 @@
                                                                                                          )
                                                                                                       )
                                                                                                    )
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                        (builtin "One Step Simplification" (formula "69"))
                                                                                                       (rule "replace_known_left" (formula "68") (term "0,1") (ifseqformula "69"))
                                                                                                        (builtin "One Step Simplification" (formula "68") (ifInst ""  (formula "69")))
@@ -126125,7 +126125,7 @@
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "1,1,1,0"))
                                                                                                    (rule "nnf_imp2or" (formula "17") (term "0,1,1,0"))
                                                                                                    (rule "cut_direct" (formula "69") (term "0,0"))
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                        (builtin "One Step Simplification" (formula "70"))
                                                                                                       (rule "true_left" (formula "70"))
                                                                                                       (rule "andRight" (formula "85"))
@@ -126877,7 +126877,7 @@
                                                                                                          )
                                                                                                       )
                                                                                                    )
-                                                                                                   (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                   (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                        (builtin "One Step Simplification" (formula "69"))
                                                                                                       (rule "replace_known_left" (formula "68") (term "0,1") (ifseqformula "69"))
                                                                                                        (builtin "One Step Simplification" (formula "68") (ifInst ""  (formula "69")))
@@ -127177,7 +127177,7 @@
                                                                         (rule "andLeft" (formula "19") (userinteraction))
                                                                         (rule "eqTermCut" (formula "19") (term "0,0,0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                                                         (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                            (rule "andRight" (formula "103") (userinteraction))
                                                                            (branch "Case 1"
@@ -127371,7 +127371,7 @@
                                                             (branch "Assume result_getIncidentArcsFromNode.seq@heapAfter_contains != result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                                                (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "81") (userinteraction))
                                                                (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                               (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) TRUE"
+                                                               (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_get) TRUE"
                                                                    (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "90")))
                                                                   (rule "notLeft" (formula "2"))
                                                                   (rule "notLeft" (formula "1"))
@@ -127763,10 +127763,10 @@
                                                                   (rule "orRight" (formula "76"))
                                                                   (rule "close" (formula "76") (ifseqformula "49"))
                                                                )
-                                                               (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_get) FALSE"
+                                                               (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_get) FALSE"
                                                                   (rule "selectOfAnonEQ" (formula "1") (term "0,0") (ifseqformula "72") (userinteraction))
                                                                   (rule "ifthenelse_split" (formula "1") (term "0,0") (userinteraction))
-                                                                  (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) TRUE"
+                                                                  (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) TRUE"
                                                                       (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "91")))
                                                                       (builtin "One Step Simplification" (formula "85") (ifInst ""  (formula "91")))
                                                                      (rule "notLeft" (formula "2"))
@@ -128067,7 +128067,7 @@
                                                                      (rule "orRight" (formula "71"))
                                                                      (rule "close" (formula "71") (ifseqformula "44"))
                                                                   )
-                                                                  (branch " (result_getIncidentArcsFromNode, java.util.Collection::$seq) in {} & ! java.util.Collection::$seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::$seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) FALSE"
+                                                                  (branch " (result_getIncidentArcsFromNode, java.util.Collection::#seq) in {} & ! java.util.Collection::#seq = java.lang.Object::#$created | (result_getIncidentArcsFromNode, java.util.Collection::#seq) in freshLocs(heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)]) FALSE"
                                                                      (rule "selectOfAnon" (formula "1") (term "0,0") (userinteraction))
                                                                       (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "91")))
                                                                       (builtin "One Step Simplification" (formula "85") (ifInst ""  (formula "91")))
@@ -128215,8 +128215,8 @@
                                                             (rule "andLeft" (formula "1"))
                                                             (rule "eqTermCut" (formula "32") (term "0,1,1,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                             (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                                                (rule "applyEq" (formula "33") (term "0,1,1,0,0,0,1,0") (ifseqformula "32") (userinteraction))
                                                                (rule "applyEq" (formula "33") (term "0,1,1,0,0,1,0") (ifseqformula "32") (userinteraction))
@@ -134911,7 +134911,7 @@
                                                                                                 (rule "true_left" (formula "35"))
                                                                                                 (rule "nnf_notOr" (formula "60") (term "0,1,0"))
                                                                                                 (rule "cut_direct" (formula "80") (term "0,0"))
-                                                                                                (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                     (builtin "One Step Simplification" (formula "81"))
                                                                                                    (rule "true_left" (formula "81"))
                                                                                                    (rule "nnf_notAnd" (formula "15") (term "0,1,0"))
@@ -135068,7 +135068,7 @@
                                                                                                    (rule "andLeft" (formula "86"))
                                                                                                    (rule "close" (formula "101") (ifseqformula "87"))
                                                                                                 )
-                                                                                                (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                     (builtin "One Step Simplification" (formula "80"))
                                                                                                    (rule "replace_known_left" (formula "79") (term "0,1") (ifseqformula "80"))
                                                                                                     (builtin "One Step Simplification" (formula "79") (ifInst ""  (formula "80")))
@@ -135318,7 +135318,7 @@
                                                                                                 (rule "mul_literals" (formula "15") (term "1,1,0,1,0"))
                                                                                                 (rule "nnf_imp2or" (formula "15") (term "1,1,1,0"))
                                                                                                 (rule "cut_direct" (formula "82") (term "0,0"))
-                                                                                                (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint TRUE"
+                                                                                                (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint TRUE"
                                                                                                     (builtin "One Step Simplification" (formula "83"))
                                                                                                    (rule "true_left" (formula "83"))
                                                                                                    (rule "nnf_imp2or" (formula "15") (term "0,1,1,0"))
@@ -135426,7 +135426,7 @@
                                                                                                    (rule "andLeft" (formula "85"))
                                                                                                    (rule "close" (formula "105") (ifseqformula "86"))
                                                                                                 )
-                                                                                                (branch "CUT: (newStack, java.util.Collection::$seq) in orbit.footprint FALSE"
+                                                                                                (branch "CUT: (newStack, java.util.Collection::#seq) in orbit.footprint FALSE"
                                                                                                     (builtin "One Step Simplification" (formula "82"))
                                                                                                    (rule "replace_known_left" (formula "81") (term "0") (ifseqformula "82"))
                                                                                                     (builtin "One Step Simplification" (formula "81") (ifInst ""  (formula "82")))
@@ -143680,7 +143680,7 @@
                                (builtin "One Step Simplification" (formula "1") (userinteraction))
                               (rule "eqTermCut" (formula "76") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                               (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                  (rule "applyEq" (formula "77") (term "0,0") (ifseqformula "76") (userinteraction))
                                  (rule "allLeft" (formula "54") (inst "t=i_0") (userinteraction))
@@ -144146,7 +144146,7 @@
                      (branch "Null Reference (i < arcsIncidentSize = null)"
                         (rule "eqTermCut" (formula "63") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                         (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                             (builtin "One Step Simplification" (formula "1") (userinteraction))
                            (rule "applyEq" (formula "64") (term "0,0") (ifseqformula "63") (userinteraction))
@@ -144578,7 +144578,7 @@
                       (builtin "One Step Simplification" (formula "64") (ifInst ""  (formula "65")) (userinteraction))
                      (rule "eqTermCut" (formula "62") (term "0,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                      (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                         (rule "applyEq" (formula "63") (term "0,0") (ifseqformula "62") (userinteraction))
                         (rule "allLeft" (formula "42") (inst "t=i_0") (userinteraction))
@@ -146040,15 +146040,15 @@
                      (branch "Case 1"
                         (rule "eqTermCut" (formula "63") (term "0,3,0,1,1,0,1,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
-                        (branch "Assume self.nodes.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = self.nodes.seq"
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
+                        (branch "Assume self.nodes.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = self.nodes.seq"
                            (rule "applyEq" (formula "64") (term "0,3,0,1,1,0,1,0,1") (ifseqformula "1") (userinteraction))
                            (rule "applyEq" (formula "64") (term "0,1,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
                            (rule "eqTermCut" (formula "64") (term "0,0,0,1,0,1,0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             newStack,
-            java.util.Collection::$seq)") (userinteraction))
-                           (branch "Assume newStack.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = newStack.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+                           (branch "Assume newStack.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = newStack.seq@anon_heap_LOOP_0"
                               (rule "applyEq" (formula "65") (term "0,1,1,0,0,1,0,1") (ifseqformula "2") (userinteraction))
                               (rule "applyEq" (formula "65") (term "0,0,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
                               (rule "applyEq" (formula "65") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
@@ -146136,7 +146136,7 @@
                                     (rule "andLeft" (formula "2"))
                                     (rule "eqTermCut" (formula "13") (term "0,0,2,0,0,0,1,0") (inst "s=select<[Seq]>(anon_heap_getIncidentArcsFromNode,
             result_getIncidentArcsFromNode,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                                     (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getIncidentArcsFromNode.seq@anon_heap_getIncidentArcsFromNode"
                                        (rule "applyEq" (formula "14") (term "0,0,2,0,0,0,1,0") (ifseqformula "13") (userinteraction))
                                        (rule "applyEq" (formula "14") (term "0,0,0,1,0,1,0") (ifseqformula "13") (userinteraction))
@@ -146146,8 +146146,8 @@
                                        (rule "applyEq" (formula "14") (term "0,0,1,0,0,0,1,1,1,1,0") (ifseqformula "13") (userinteraction))
                                        (rule "eqTermCut" (formula "52") (term "0,1,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#arcs),
+            java.util.Collection::#seq)") (userinteraction))
                                        (branch "Assume java_util_Collection_seq_1<<selectSK>> = self.arcs.seq"
                                           (rule "applyEq" (formula "53") (term "0,1,0,0,0") (ifseqformula "52") (userinteraction))
                                           (rule "applyEq" (formula "53") (term "0,0,0,0,0,1,0") (ifseqformula "52") (userinteraction))
@@ -146157,9 +146157,9 @@
                                            (builtin "One Step Simplification" (formula "1") (userinteraction))
                                           (rule "eqTermCut" (formula "1") (term "0,0,0,0,1,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-            java.util.Collection::$seq)") (userinteraction))
-                                          (branch "Assume self.arcs.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = self.arcs.seq"
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#arcs),
+            java.util.Collection::#seq)") (userinteraction))
+                                          (branch "Assume self.arcs.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = self.arcs.seq"
                                              (rule "applyEq" (formula "2") (term "0,0,0,0,1,0,1,0") (ifseqformula "1") (userinteraction))
                                              (rule "applyEq" (formula "2") (term "0,0,0,2,0,1,1,0") (ifseqformula "1") (userinteraction))
                                              (rule "applyEq" (formula "2") (term "0,0,0,0,1,1,0,0,1,0") (ifseqformula "1") (userinteraction))
@@ -149628,7 +149628,7 @@
                                                 )
                                              )
                                           )
-                                          (branch "Assume self.arcs.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != self.arcs.seq"
+                                          (branch "Assume self.arcs.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != self.arcs.seq"
                                              (rule "replaceKnownSelect_taclet1000_9" (formula "6") (term "0"))
                                              (rule "replaceKnownSelect_taclet1000_7" (formula "5") (term "0"))
                                              (rule "replaceKnownAuxiliaryConstant_taclet1000_8" (formula "5") (term "0"))
@@ -151112,8 +151112,8 @@
                                  (rule "andLeft" (formula "1"))
                                  (rule "eqTermCut" (formula "20") (term "0,3,0,0,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                  (branch "Assume java_util_Collection_seq_4<<selectSK>> = self.nodes.seq"
                                     (rule "applyEq" (formula "21") (term "0,3,0,0,0,0,0,1,0") (ifseqformula "20") (userinteraction))
                                     (rule "applyEq" (formula "21") (term "0,1,1,0,0,0,1,0") (ifseqformula "20") (userinteraction))
@@ -151176,7 +151176,7 @@
                                  )
                               )
                            )
-                           (branch "Assume newStack.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != newStack.seq@anon_heap_LOOP_0"
+                           (branch "Assume newStack.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != newStack.seq@anon_heap_LOOP_0"
                               (rule "replaceKnownSelect_taclet1000_9" (formula "2") (term "0"))
                               (rule "replaceKnownSelect_taclet1000_7" (formula "1") (term "0,0"))
                               (rule "replaceKnownAuxiliaryConstant_taclet1000_8" (formula "1") (term "0,0"))
@@ -151184,7 +151184,7 @@
                               (rule "closeFalse" (formula "1"))
                            )
                         )
-                        (branch "Assume self.nodes.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != self.nodes.seq"
+                        (branch "Assume self.nodes.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != self.nodes.seq"
                            (rule "replaceKnownSelect_taclet1000_9" (formula "1") (term "0,0"))
                            (rule "replaceKnownSelect_taclet1000_11" (formula "64") (term "2,0,0,0,0,0"))
                            (rule "replaceKnownSelect_taclet1000_7" (formula "64") (term "0,1,1,0,0,1"))

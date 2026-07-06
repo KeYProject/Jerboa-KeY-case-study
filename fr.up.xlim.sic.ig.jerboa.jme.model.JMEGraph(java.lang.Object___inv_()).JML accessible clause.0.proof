@@ -126,8 +126,8 @@
 (branch "Case 1"
    (rule "eqTermCut" (formula "15") (term "0,1,1,0,0,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#arcs),
+            java.util.Collection::#seq)") (userinteraction))
    (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus self.footprint, anon_heap<<anonHeapFunction>>)] = self.arcs.seq"
       (rule "applyEq" (formula "16") (term "0,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
       (rule "applyEq" (formula "16") (term "0,1,1,0,0,0,1") (ifseqformula "1") (userinteraction))
@@ -138,8 +138,8 @@
       (branch "Case 1"
          (rule "eqTermCut" (formula "16") (term "0,0,0,0,0,1,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
          (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus self.footprint, anon_heap<<anonHeapFunction>>)] = self.nodes.seq"
             (rule "applyEq" (formula "17") (term "0,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
             (rule "applyEq" (formula "17") (term "0,0,0,1,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -1283,7 +1283,7 @@
                                   (builtin "One Step Simplification" (formula "25"))
                                  (rule "true_left" (formula "25"))
                                  (rule "ifthenelse_split" (formula "4") (term "0"))
-                                 (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE TRUE"
+                                 (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE TRUE"
                                     (rule "applyEqReverse" (formula "44") (term "1,0,1") (ifseqformula "5"))
                                     (rule "applyEqReverse" (formula "44") (term "0,0,0") (ifseqformula "5"))
                                     (rule "hideAuxiliaryEq" (formula "5"))
@@ -1332,7 +1332,7 @@
                                      (builtin "One Step Simplification" (formula "34"))
                                     (rule "closeTrue" (formula "34"))
                                  )
-                                 (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE FALSE"
+                                 (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE FALSE"
                                     (rule "orRight" (formula "33"))
                                     (rule "notRight" (formula "34"))
                                     (rule "notRight" (formula "34"))
@@ -1343,7 +1343,7 @@
                                     (rule "commuteUnion_2" (formula "44") (term "0,0"))
                                     (rule "commuteUnion" (formula "44") (term "0,0,0"))
                                     (rule "orLeft" (formula "1"))
-                                    (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                    (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                        (rule "exLeft" (formula "1") (inst "sk=i_0"))
                                        (rule "andLeft" (formula "1"))
                                        (rule "andLeft" (formula "1"))
@@ -1367,7 +1367,7 @@
                                        (rule "replace_known_right" (formula "1") (term "0") (ifseqformula "44"))
                                         (builtin "One Step Simplification" (formula "1"))
                                        (rule "ifthenelse_split" (formula "9") (term "0"))
-                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
+                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
                                           (rule "applyEqReverse" (formula "48") (term "1,0") (ifseqformula "10"))
                                           (rule "hideAuxiliaryEq" (formula "10"))
                                           (rule "eqSymm" (formula "47") (term "0"))
@@ -1403,7 +1403,7 @@
                                            (builtin "One Step Simplification" (formula "37"))
                                           (rule "closeTrue" (formula "37"))
                                        )
-                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
+                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
                                           (rule "orRight" (formula "37"))
                                           (rule "notRight" (formula "37"))
                                           (rule "notRight" (formula "38"))
@@ -1454,7 +1454,7 @@
                                           (rule "elementOfSingleton" (formula "3") (term "0,0,0,0,0,0"))
                                            (builtin "One Step Simplification" (formula "3"))
                                           (rule "orLeft" (formula "6"))
-                                          (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                          (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                              (rule "exLeft" (formula "6") (inst "sk=i_2"))
                                              (rule "andLeft" (formula "6"))
                                              (rule "andLeft" (formula "6"))
@@ -1485,7 +1485,7 @@
                                              (rule "leq_literals" (formula "14"))
                                              (rule "closeFalse" (formula "14"))
                                           )
-                                          (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                          (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                              (rule "exLeft" (formula "6") (inst "sk=i_0_0"))
                                              (rule "andLeft" (formula "6"))
                                              (rule "andLeft" (formula "6"))
@@ -1518,7 +1518,7 @@
                                           )
                                        )
                                     )
-                                    (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                    (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                        (rule "exLeft" (formula "1") (inst "sk=i_0_0"))
                                        (rule "andLeft" (formula "1"))
                                        (rule "andLeft" (formula "1"))
@@ -1542,7 +1542,7 @@
                                        (rule "replace_known_right" (formula "1") (term "0") (ifseqformula "44"))
                                         (builtin "One Step Simplification" (formula "1"))
                                        (rule "ifthenelse_split" (formula "9") (term "0"))
-                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
+                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
                                           (rule "applyEqReverse" (formula "48") (term "1,0") (ifseqformula "10"))
                                           (rule "hideAuxiliaryEq" (formula "10"))
                                           (rule "eqSymm" (formula "47") (term "0"))
@@ -1588,7 +1588,7 @@
                                            (builtin "One Step Simplification" (formula "38"))
                                           (rule "closeTrue" (formula "38"))
                                        )
-                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
+                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
                                           (rule "orRight" (formula "37"))
                                           (rule "notRight" (formula "37"))
                                           (rule "notRight" (formula "38"))
@@ -1639,7 +1639,7 @@
                                           (rule "elementOfSingleton" (formula "3") (term "0,0,0,0,0,0"))
                                            (builtin "One Step Simplification" (formula "3"))
                                           (rule "orLeft" (formula "6"))
-                                          (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                          (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                              (rule "exLeft" (formula "6") (inst "sk=i_1"))
                                              (rule "andLeft" (formula "6"))
                                              (rule "andLeft" (formula "6"))
@@ -1670,7 +1670,7 @@
                                              (rule "leq_literals" (formula "8"))
                                              (rule "closeFalse" (formula "8"))
                                           )
-                                          (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                          (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                              (rule "exLeft" (formula "6") (inst "sk=i_0_1"))
                                              (rule "andLeft" (formula "6"))
                                              (rule "andLeft" (formula "6"))
@@ -1823,7 +1823,7 @@
                                  (rule "associativeLawUnion" (formula "7") (term "1"))
                                  (rule "associativeLawUnion" (formula "5") (term "2,0"))
                                  (rule "ifthenelse_split" (formula "4") (term "0"))
-                                 (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE TRUE"
+                                 (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE TRUE"
                                     (rule "applyEqReverse" (formula "44") (term "0,0,0") (ifseqformula "5"))
                                     (rule "applyEqReverse" (formula "44") (term "1,0,1") (ifseqformula "5"))
                                     (rule "hideAuxiliaryEq" (formula "5"))
@@ -1869,7 +1869,7 @@
                                      (builtin "One Step Simplification" (formula "35"))
                                     (rule "closeTrue" (formula "35"))
                                  )
-                                 (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE FALSE"
+                                 (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE FALSE"
                                     (rule "orRight" (formula "33"))
                                     (rule "notRight" (formula "33"))
                                     (rule "notRight" (formula "34"))
@@ -1879,7 +1879,7 @@
                                     (rule "hideAuxiliaryEq" (formula "6"))
                                     (rule "commuteUnion" (formula "44") (term "0,0"))
                                     (rule "orLeft" (formula "2"))
-                                    (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                    (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                        (rule "exLeft" (formula "2") (inst "sk=i_0"))
                                        (rule "andLeft" (formula "2"))
                                        (rule "andLeft" (formula "2"))
@@ -1909,7 +1909,7 @@
                                        (rule "leq_literals" (formula "5"))
                                        (rule "closeFalse" (formula "5"))
                                     )
-                                    (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                    (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                        (rule "exLeft" (formula "2") (inst "sk=i_0_0"))
                                        (rule "andLeft" (formula "2"))
                                        (rule "andLeft" (formula "2"))
@@ -2138,7 +2138,7 @@
                               (rule "replace_known_right" (formula "1") (term "0") (ifseqformula "46"))
                                (builtin "One Step Simplification" (formula "1"))
                               (rule "ifthenelse_split" (formula "5") (term "0"))
-                              (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE TRUE"
+                              (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE TRUE"
                                  (rule "applyEqReverse" (formula "50") (term "0,0,0") (ifseqformula "6"))
                                  (rule "applyEqReverse" (formula "50") (term "1,0,1") (ifseqformula "6"))
                                  (rule "hideAuxiliaryEq" (formula "6"))
@@ -2180,14 +2180,14 @@
                                      (builtin "One Step Simplification" (formula "35"))
                                     (rule "false_right" (formula "35"))
                                     (rule "cut_direct" (formula "37") (term "0"))
-                                    (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                    (branch "CUT: fv_0 = Collection::#seq TRUE"
                                         (builtin "One Step Simplification" (formula "38"))
                                        (rule "replace_known_left" (formula "37") (term "0") (ifseqformula "1"))
                                         (builtin "One Step Simplification" (formula "37"))
                                        (rule "applyEqRigid" (formula "5") (term "1,0,0,0,0") (ifseqformula "1"))
                                        (rule "applyEq" (formula "4") (term "1,0,0,0,0") (ifseqformula "1"))
                                        (rule "ifthenelse_split" (formula "8") (term "0"))
-                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
+                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
                                           (rule "applyEqReverse" (formula "50") (term "1,0") (ifseqformula "9"))
                                           (rule "hideAuxiliaryEq" (formula "9"))
                                           (rule "allLeft" (formula "4") (inst "t=i_1_0"))
@@ -2214,14 +2214,14 @@
                                            (builtin "One Step Simplification" (formula "35"))
                                           (rule "closeTrue" (formula "35"))
                                        )
-                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
+                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
                                           (rule "orRight" (formula "35"))
                                           (rule "notRight" (formula "35"))
                                           (rule "notRight" (formula "36"))
                                           (rule "applyEqReverse" (formula "51") (term "1,0") (ifseqformula "10"))
                                           (rule "hideAuxiliaryEq" (formula "10"))
                                           (rule "orLeft" (formula "2"))
-                                          (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                          (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                              (rule "exLeft" (formula "2") (inst "sk=i_0"))
                                              (rule "andLeft" (formula "2"))
                                              (rule "andLeft" (formula "2"))
@@ -2270,7 +2270,7 @@
                                               (builtin "One Step Simplification" (formula "39"))
                                              (rule "closeTrue" (formula "39"))
                                           )
-                                          (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                          (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                              (rule "exLeft" (formula "2") (inst "sk=i_0_0"))
                                              (rule "andLeft" (formula "2"))
                                              (rule "andLeft" (formula "2"))
@@ -2321,14 +2321,14 @@
                                           )
                                        )
                                     )
-                                    (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                    (branch "CUT: fv_0 = Collection::#seq FALSE"
                                         (builtin "One Step Simplification" (formula "38"))
                                        (rule "false_right" (formula "38"))
                                        (rule "replace_known_right" (formula "36") (term "0") (ifseqformula "37"))
                                         (builtin "One Step Simplification" (formula "36"))
                                        (rule "false_right" (formula "36"))
                                        (rule "ifthenelse_split" (formula "7") (term "0"))
-                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
+                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
                                           (rule "applyEqReverse" (formula "48") (term "1,0") (ifseqformula "8"))
                                           (rule "hideAuxiliaryEq" (formula "8"))
                                           (rule "allLeft" (formula "3") (inst "t=i_1_0"))
@@ -2354,14 +2354,14 @@
                                            (builtin "One Step Simplification" (formula "34"))
                                           (rule "closeTrue" (formula "34"))
                                        )
-                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
+                                       (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
                                           (rule "orRight" (formula "34"))
                                           (rule "notRight" (formula "35"))
                                           (rule "notRight" (formula "35"))
                                           (rule "applyEqReverse" (formula "49") (term "1,0") (ifseqformula "9"))
                                           (rule "hideAuxiliaryEq" (formula "9"))
                                           (rule "orLeft" (formula "1"))
-                                          (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                          (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                              (rule "exLeft" (formula "1") (inst "sk=i_0"))
                                              (rule "andLeft" (formula "1"))
                                              (rule "andLeft" (formula "1"))
@@ -2396,7 +2396,7 @@
                                               (builtin "One Step Simplification" (formula "37"))
                                              (rule "closeTrue" (formula "37"))
                                           )
-                                          (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                          (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                              (rule "exLeft" (formula "1") (inst "sk=i_0_0"))
                                              (rule "andLeft" (formula "1"))
                                              (rule "andLeft" (formula "1"))
@@ -2435,7 +2435,7 @@
                                     )
                                  )
                               )
-                              (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE FALSE"
+                              (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.<created> = TRUE FALSE"
                                  (rule "orRight" (formula "33"))
                                  (rule "notRight" (formula "34"))
                                  (rule "notRight" (formula "34"))
@@ -2445,7 +2445,7 @@
                                  (rule "hideAuxiliaryEq" (formula "7"))
                                  (rule "commuteUnion_2" (formula "50") (term "0,0"))
                                  (rule "orLeft" (formula "1"))
-                                 (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                 (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                     (rule "exLeft" (formula "1") (inst "sk=i_0"))
                                     (rule "andLeft" (formula "1"))
                                     (rule "andLeft" (formula "1"))
@@ -2483,14 +2483,14 @@
                                         (builtin "One Step Simplification" (formula "38"))
                                        (rule "false_right" (formula "38"))
                                        (rule "cut_direct" (formula "40") (term "0"))
-                                       (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                       (branch "CUT: fv_0 = Collection::#seq TRUE"
                                            (builtin "One Step Simplification" (formula "41"))
                                           (rule "replace_known_left" (formula "40") (term "0") (ifseqformula "1"))
                                            (builtin "One Step Simplification" (formula "40"))
                                           (rule "applyEqRigid" (formula "8") (term "1,0,0,0,0") (ifseqformula "1"))
                                           (rule "applyEq" (formula "7") (term "1,0,0,0,0") (ifseqformula "1"))
                                           (rule "ifthenelse_split" (formula "10") (term "0"))
-                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
+                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
                                              (rule "applyEqReverse" (formula "53") (term "1,0") (ifseqformula "11"))
                                              (rule "hideAuxiliaryEq" (formula "11"))
                                              (rule "eqSymm" (formula "52") (term "0"))
@@ -2531,7 +2531,7 @@
                                               (builtin "One Step Simplification" (formula "39"))
                                              (rule "closeTrue" (formula "39"))
                                           )
-                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
+                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
                                              (rule "orRight" (formula "38"))
                                              (rule "notRight" (formula "38"))
                                              (rule "notRight" (formula "39"))
@@ -2582,7 +2582,7 @@
                                              (rule "elementOfSingleton" (formula "3") (term "0,0,0,0,0,0"))
                                               (builtin "One Step Simplification" (formula "3") (ifInst ""  (formula "44")))
                                              (rule "orLeft" (formula "6"))
-                                             (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                             (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                                 (rule "exLeft" (formula "6") (inst "sk=i_2"))
                                                 (rule "andLeft" (formula "6"))
                                                 (rule "andLeft" (formula "6"))
@@ -2686,7 +2686,7 @@
                                                  (builtin "One Step Simplification" (formula "49"))
                                                 (rule "closeTrue" (formula "49"))
                                              )
-                                             (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                             (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                                 (rule "exLeft" (formula "6") (inst "sk=i_0_0"))
                                                 (rule "andLeft" (formula "6"))
                                                 (rule "andLeft" (formula "6"))
@@ -2792,14 +2792,14 @@
                                              )
                                           )
                                        )
-                                       (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                       (branch "CUT: fv_0 = Collection::#seq FALSE"
                                            (builtin "One Step Simplification" (formula "41"))
                                           (rule "false_right" (formula "41"))
                                           (rule "replace_known_right" (formula "39") (term "0") (ifseqformula "40"))
                                            (builtin "One Step Simplification" (formula "39"))
                                           (rule "false_right" (formula "39"))
                                           (rule "ifthenelse_split" (formula "9") (term "0"))
-                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
+                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
                                              (rule "applyEqReverse" (formula "51") (term "1,0") (ifseqformula "10"))
                                              (rule "hideAuxiliaryEq" (formula "10"))
                                              (rule "eqSymm" (formula "50") (term "0"))
@@ -2853,7 +2853,7 @@
                                               (builtin "One Step Simplification" (formula "38"))
                                              (rule "closeTrue" (formula "38"))
                                           )
-                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
+                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
                                              (rule "orRight" (formula "37"))
                                              (rule "notRight" (formula "37"))
                                              (rule "notRight" (formula "38"))
@@ -2904,7 +2904,7 @@
                                              (rule "elementOfSingleton" (formula "3") (term "0,0,0,0,0,0"))
                                               (builtin "One Step Simplification" (formula "3") (ifInst ""  (formula "43")))
                                              (rule "orLeft" (formula "6"))
-                                             (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                             (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                                 (rule "exLeft" (formula "6") (inst "sk=i_2"))
                                                 (rule "andLeft" (formula "6"))
                                                 (rule "andLeft" (formula "6"))
@@ -2941,7 +2941,7 @@
                                                  (builtin "One Step Simplification" (formula "44"))
                                                 (rule "closeTrue" (formula "44"))
                                              )
-                                             (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                             (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                                 (rule "exLeft" (formula "6") (inst "sk=i_0_0"))
                                                 (rule "andLeft" (formula "6"))
                                                 (rule "andLeft" (formula "6"))
@@ -3009,7 +3009,7 @@
                                        )
                                     )
                                  )
-                                 (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                 (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit, JerboaOrbit::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                     (rule "exLeft" (formula "1") (inst "sk=i_0_0"))
                                     (rule "andLeft" (formula "1"))
                                     (rule "andLeft" (formula "1"))
@@ -3054,14 +3054,14 @@
                                         (builtin "One Step Simplification" (formula "38"))
                                        (rule "false_right" (formula "38"))
                                        (rule "cut_direct" (formula "40") (term "0"))
-                                       (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                       (branch "CUT: fv_0 = Collection::#seq TRUE"
                                            (builtin "One Step Simplification" (formula "41"))
                                           (rule "replace_known_left" (formula "40") (term "0") (ifseqformula "1"))
                                            (builtin "One Step Simplification" (formula "40"))
                                           (rule "applyEqRigid" (formula "7") (term "1,0,0,0,0") (ifseqformula "1"))
                                           (rule "applyEqRigid" (formula "8") (term "1,0,0,0,0") (ifseqformula "1"))
                                           (rule "ifthenelse_split" (formula "10") (term "0"))
-                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
+                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
                                              (rule "applyEqReverse" (formula "53") (term "1,0") (ifseqformula "11"))
                                              (rule "hideAuxiliaryEq" (formula "11"))
                                              (rule "eqSymm" (formula "52") (term "0"))
@@ -3102,7 +3102,7 @@
                                               (builtin "One Step Simplification" (formula "39"))
                                              (rule "closeTrue" (formula "39"))
                                           )
-                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
+                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
                                              (rule "orRight" (formula "38"))
                                              (rule "notRight" (formula "38"))
                                              (rule "notRight" (formula "39"))
@@ -3153,7 +3153,7 @@
                                              (rule "elementOfSingleton" (formula "3") (term "0,0,0,0,0,0"))
                                               (builtin "One Step Simplification" (formula "3") (ifInst ""  (formula "44")))
                                              (rule "orLeft" (formula "6"))
-                                             (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                             (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                                 (rule "exLeft" (formula "6") (inst "sk=i_1"))
                                                 (rule "andLeft" (formula "6"))
                                                 (rule "andLeft" (formula "6"))
@@ -3244,7 +3244,7 @@
                                                  (builtin "One Step Simplification" (formula "48"))
                                                 (rule "closeTrue" (formula "48"))
                                              )
-                                             (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                             (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                                 (rule "exLeft" (formula "6") (inst "sk=i_0_1"))
                                                 (rule "andLeft" (formula "6"))
                                                 (rule "andLeft" (formula "6"))
@@ -3351,14 +3351,14 @@
                                              )
                                           )
                                        )
-                                       (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                       (branch "CUT: fv_0 = Collection::#seq FALSE"
                                            (builtin "One Step Simplification" (formula "41"))
                                           (rule "false_right" (formula "41"))
                                           (rule "replace_known_right" (formula "39") (term "0") (ifseqformula "40"))
                                            (builtin "One Step Simplification" (formula "39"))
                                           (rule "false_right" (formula "39"))
                                           (rule "ifthenelse_split" (formula "9") (term "0"))
-                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
+                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE TRUE"
                                              (rule "applyEqReverse" (formula "51") (term "1,0") (ifseqformula "10"))
                                              (rule "hideAuxiliaryEq" (formula "10"))
                                              (rule "eqSymm" (formula "50") (term "0"))
@@ -3385,7 +3385,7 @@
                                               (builtin "One Step Simplification" (formula "37"))
                                              (rule "closeTrue" (formula "37"))
                                           )
-                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
+                                          (branch " !( exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | ! (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].<created> = TRUE FALSE"
                                              (rule "orRight" (formula "37"))
                                              (rule "notRight" (formula "38"))
                                              (rule "notRight" (formula "38"))
@@ -3436,7 +3436,7 @@
                                              (rule "elementOfSingleton" (formula "3") (term "0,0,0,0,0,0"))
                                               (builtin "One Step Simplification" (formula "3") (ifInst ""  (formula "43")))
                                              (rule "orLeft" (formula "5"))
-                                             (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                             (branch "exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                                 (rule "exLeft" (formula "5") (inst "sk=i_1"))
                                                 (rule "andLeft" (formula "5"))
                                                 (rule "andLeft" (formula "5"))
@@ -3500,7 +3500,7 @@
                                                  (builtin "One Step Simplification" (formula "45"))
                                                 (rule "closeTrue" (formula "45"))
                                              )
-                                             (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                             (branch "exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                                 (rule "exLeft" (formula "5") (inst "sk=i_0_1"))
                                                 (rule "andLeft" (formula "5"))
                                                 (rule "andLeft" (formula "5"))
@@ -3804,7 +3804,7 @@
             (rule "lenNonNegative" (formula "18") (term "1,1,1,0,0,1,0"))
             (rule "inEqSimp_commuteLeq" (formula "18"))
             (rule "ifthenelse_split" (formula "3") (term "0"))
-            (branch " !( (self.nodes, java.util.Collection::$seq) in self.nodes.footprint | exists int i; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | (self.nodes, java.util.Collection::$seq) in self.arcs.footprint | exists int i_0; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | !self.nodes.<created> = TRUE TRUE"
+            (branch " !( (self.nodes, java.util.Collection::#seq) in self.nodes.footprint | exists int i; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | (self.nodes, java.util.Collection::#seq) in self.arcs.footprint | exists int i_0; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | !self.nodes.<created> = TRUE TRUE"
                (rule "applyEqReverse" (formula "1") (term "0,0") (ifseqformula "4"))
                (rule "applyEqReverse" (formula "21") (term "0,1,0") (ifseqformula "4"))
                (rule "applyEqReverse" (formula "21") (term "0,1,1,0,0,1") (ifseqformula "4"))
@@ -4043,7 +4043,7 @@
                            (rule "polySimp_mulLiterals" (formula "33") (term "1,1,0,0,1"))
                            (rule "polySimp_elimOne" (formula "33") (term "1,1,0,0,1"))
                            (rule "cut_direct" (formula "12") (term "0,0,0"))
-                           (branch "CUT: (self.arcs, java.util.Collection::$seq) in self.nodes.footprint TRUE"
+                           (branch "CUT: (self.arcs, java.util.Collection::#seq) in self.nodes.footprint TRUE"
                                (builtin "One Step Simplification" (formula "13"))
                               (rule "true_left" (formula "13"))
                               (rule "disjointNotInOtherLocset2" (formula "12") (ifseqformula "29"))
@@ -4066,12 +4066,12 @@
                                (builtin "One Step Simplification" (formula "36"))
                               (rule "closeTrue" (formula "36"))
                            )
-                           (branch "CUT: (self.arcs, java.util.Collection::$seq) in self.nodes.footprint FALSE"
+                           (branch "CUT: (self.arcs, java.util.Collection::#seq) in self.nodes.footprint FALSE"
                                (builtin "One Step Simplification" (formula "12"))
                               (rule "lenNonNegative" (formula "34") (term "0,0"))
                               (rule "inEqSimp_commuteLeq" (formula "1"))
                               (rule "cut_direct" (formula "13") (term "1,0"))
-                              (branch "CUT: (self.arcs, java.util.Collection::$seq) in self.arcs.footprint TRUE"
+                              (branch "CUT: (self.arcs, java.util.Collection::#seq) in self.arcs.footprint TRUE"
                                   (builtin "One Step Simplification" (formula "14"))
                                  (rule "true_left" (formula "14"))
                                  (rule "disjointNotInOtherLocset2" (formula "13") (ifseqformula "32"))
@@ -4095,10 +4095,10 @@
                                   (builtin "One Step Simplification" (formula "37"))
                                  (rule "closeTrue" (formula "37"))
                               )
-                              (branch "CUT: (self.arcs, java.util.Collection::$seq) in self.arcs.footprint FALSE"
+                              (branch "CUT: (self.arcs, java.util.Collection::#seq) in self.arcs.footprint FALSE"
                                   (builtin "One Step Simplification" (formula "13"))
                                  (rule "orLeft" (formula "13"))
-                                 (branch "exists int i; ( (self.arcs, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                 (branch "exists int i; ( (self.arcs, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                     (rule "exLeft" (formula "13") (inst "sk=i_0"))
                                     (rule "andLeft" (formula "13"))
                                     (rule "andLeft" (formula "13"))
@@ -4343,7 +4343,7 @@
                                        )
                                     )
                                  )
-                                 (branch "exists int i_0; ( (self.arcs, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                 (branch "exists int i_0; ( (self.arcs, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                     (rule "exLeft" (formula "13") (inst "sk=i_0_0"))
                                     (rule "andLeft" (formula "13"))
                                     (rule "andLeft" (formula "13"))
@@ -4639,7 +4639,7 @@
                            (rule "polySimp_mulLiterals" (formula "30") (term "1,1,0,0,1"))
                            (rule "polySimp_elimOne" (formula "30") (term "1,1,0,0,1"))
                            (rule "cut_direct" (formula "10") (term "0,0,0"))
-                           (branch "CUT: (self.arcs, java.util.Collection::$seq) in self.nodes.footprint TRUE"
+                           (branch "CUT: (self.arcs, java.util.Collection::#seq) in self.nodes.footprint TRUE"
                                (builtin "One Step Simplification" (formula "11"))
                               (rule "true_left" (formula "11"))
                               (rule "disjointNotInOtherLocset2" (formula "10") (ifseqformula "26"))
@@ -4669,12 +4669,12 @@
                                (builtin "One Step Simplification" (formula "32"))
                               (rule "closeTrue" (formula "32"))
                            )
-                           (branch "CUT: (self.arcs, java.util.Collection::$seq) in self.nodes.footprint FALSE"
+                           (branch "CUT: (self.arcs, java.util.Collection::#seq) in self.nodes.footprint FALSE"
                                (builtin "One Step Simplification" (formula "10"))
                               (rule "lenNonNegative" (formula "31") (term "0,0"))
                               (rule "inEqSimp_commuteLeq" (formula "1"))
                               (rule "cut_direct" (formula "11") (term "1,0"))
-                              (branch "CUT: (self.arcs, java.util.Collection::$seq) in self.arcs.footprint TRUE"
+                              (branch "CUT: (self.arcs, java.util.Collection::#seq) in self.arcs.footprint TRUE"
                                   (builtin "One Step Simplification" (formula "12"))
                                  (rule "true_left" (formula "12"))
                                  (rule "disjointNotInOtherLocset2" (formula "11") (ifseqformula "29"))
@@ -4708,10 +4708,10 @@
                                   (builtin "One Step Simplification" (formula "33"))
                                  (rule "closeTrue" (formula "33"))
                               )
-                              (branch "CUT: (self.arcs, java.util.Collection::$seq) in self.arcs.footprint FALSE"
+                              (branch "CUT: (self.arcs, java.util.Collection::#seq) in self.arcs.footprint FALSE"
                                   (builtin "One Step Simplification" (formula "11"))
                                  (rule "orLeft" (formula "11"))
-                                 (branch "exists int i; ( (self.arcs, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                                 (branch "exists int i; ( (self.arcs, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                                     (rule "exLeft" (formula "11") (inst "sk=i_0"))
                                     (rule "andLeft" (formula "11"))
                                     (rule "andLeft" (formula "11"))
@@ -4937,7 +4937,7 @@
                                        )
                                     )
                                  )
-                                 (branch "exists int i_0; ( (self.arcs, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                                 (branch "exists int i_0; ( (self.arcs, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                                     (rule "exLeft" (formula "11") (inst "sk=i_0_0"))
                                     (rule "andLeft" (formula "11"))
                                     (rule "andLeft" (formula "11"))
@@ -5221,7 +5221,7 @@
                   (rule "close" (formula "26") (ifseqformula "1"))
                )
             )
-            (branch " !( (self.nodes, java.util.Collection::$seq) in self.nodes.footprint | exists int i; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | (self.nodes, java.util.Collection::$seq) in self.arcs.footprint | exists int i_0; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | !self.nodes.<created> = TRUE FALSE"
+            (branch " !( (self.nodes, java.util.Collection::#seq) in self.nodes.footprint | exists int i; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | (self.nodes, java.util.Collection::#seq) in self.arcs.footprint | exists int i_0; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | !self.nodes.<created> = TRUE FALSE"
                (rule "orRight" (formula "20"))
                (rule "notRight" (formula "20"))
                (rule "notRight" (formula "21"))
@@ -5482,7 +5482,7 @@
       (rule "castedGetAny" (formula "16") (term "1,1,1,0,1,0"))
       (rule "selectOfAnon" (formula "11") (term "0") (userinteraction))
       (rule "ifthenelse_split" (formula "11") (term "0") (userinteraction))
-      (branch " (self.arcs, java.util.Collection::$seq) in allLocs setMinus self.footprint & ! java.util.Collection::$seq = java.lang.Object::#$created | (self.arcs, java.util.Collection::$seq) in freshLocs(heap) TRUE"
+      (branch " (self.arcs, java.util.Collection::#seq) in allLocs setMinus self.footprint & ! java.util.Collection::#seq = java.lang.Object::#$created | (self.arcs, java.util.Collection::#seq) in freshLocs(heap) TRUE"
           (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "15")))
          (rule "castedGetAny" (formula "11") (term "1,1,0,1,0,0,0,0,0"))
          (rule "castedGetAny" (formula "11") (term "1,1,0,1,0,0,0"))
@@ -5801,7 +5801,7 @@
             (rule "lenNonNegative" (formula "20") (term "1,1,1,0,0,1,0,0"))
             (rule "inEqSimp_commuteLeq" (formula "20"))
             (rule "ifthenelse_split" (formula "5") (term "0"))
-            (branch " !( (self.nodes, java.util.Collection::$seq) in self.nodes.footprint | exists int i; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | (self.nodes, java.util.Collection::$seq) in self.arcs.footprint | exists int i_0; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | !self.nodes.<created> = TRUE TRUE"
+            (branch " !( (self.nodes, java.util.Collection::#seq) in self.nodes.footprint | exists int i; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | (self.nodes, java.util.Collection::#seq) in self.arcs.footprint | exists int i_0; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | !self.nodes.<created> = TRUE TRUE"
                (rule "applyEqReverse" (formula "30") (term "0,0,0,1,0,1,0,1,0") (ifseqformula "6"))
                (rule "applyEqReverse" (formula "30") (term "0,1,1,1,0,1,0") (ifseqformula "6"))
                (rule "applyEqReverse" (formula "30") (term "0,1,1,0,0,1,0") (ifseqformula "6"))
@@ -6237,7 +6237,7 @@
                   (rule "close" (formula "28") (ifseqformula "1"))
                )
             )
-            (branch " !( (self.nodes, java.util.Collection::$seq) in self.nodes.footprint | exists int i; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | (self.nodes, java.util.Collection::$seq) in self.arcs.footprint | exists int i_0; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | !self.nodes.<created> = TRUE FALSE"
+            (branch " !( (self.nodes, java.util.Collection::#seq) in self.nodes.footprint | exists int i; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | (self.nodes, java.util.Collection::#seq) in self.arcs.footprint | exists int i_0; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)) | !self.nodes.<created> = TRUE FALSE"
                (rule "orRight" (formula "22"))
                (rule "notRight" (formula "23"))
                (rule "notRight" (formula "23"))
@@ -6258,7 +6258,7 @@
                 (builtin "One Step Simplification" (formula "15") (ifInst ""  (formula "8")))
                (rule "true_left" (formula "15"))
                (rule "cut_direct" (formula "2") (term "1,0"))
-               (branch "CUT: (self.nodes, java.util.Collection::$seq) in self.arcs.footprint TRUE"
+               (branch "CUT: (self.nodes, java.util.Collection::#seq) in self.arcs.footprint TRUE"
                    (builtin "One Step Simplification" (formula "3"))
                   (rule "true_left" (formula "3"))
                   (rule "elementOfSingleton" (formula "2"))
@@ -6267,20 +6267,20 @@
                    (builtin "One Step Simplification" (formula "25"))
                   (rule "closeTrue" (formula "25"))
                )
-               (branch "CUT: (self.nodes, java.util.Collection::$seq) in self.arcs.footprint FALSE"
+               (branch "CUT: (self.nodes, java.util.Collection::#seq) in self.arcs.footprint FALSE"
                    (builtin "One Step Simplification" (formula "2"))
                   (rule "cut_direct" (formula "2") (term "0,0"))
-                  (branch "CUT: (self.nodes, java.util.Collection::$seq) in self.nodes.footprint TRUE"
+                  (branch "CUT: (self.nodes, java.util.Collection::#seq) in self.nodes.footprint TRUE"
                       (builtin "One Step Simplification" (formula "3"))
                      (rule "true_left" (formula "3"))
                      (rule "elementOfSingleton" (formula "26"))
                       (builtin "One Step Simplification" (formula "26"))
                      (rule "closeTrue" (formula "26"))
                   )
-                  (branch "CUT: (self.nodes, java.util.Collection::$seq) in self.nodes.footprint FALSE"
+                  (branch "CUT: (self.nodes, java.util.Collection::#seq) in self.nodes.footprint FALSE"
                       (builtin "One Step Simplification" (formula "2"))
                      (rule "orLeft" (formula "2"))
-                     (branch "exists int i; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
+                     (branch "exists int i; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length)"
                         (rule "exLeft" (formula "2") (inst "sk=i_0"))
                         (rule "andLeft" (formula "2"))
                         (rule "andLeft" (formula "2"))
@@ -6807,7 +6807,7 @@
                            (rule "close" (formula "29") (ifseqformula "1"))
                         )
                      )
-                     (branch "exists int i_0; ( (self.nodes, java.util.Collection::$seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
+                     (branch "exists int i_0; ( (self.nodes, java.util.Collection::#seq) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length)"
                         (rule "exLeft" (formula "2") (inst "sk=i_0_0"))
                         (rule "andLeft" (formula "2"))
                         (rule "andLeft" (formula "2"))
@@ -7350,7 +7350,7 @@
             (rule "close" (formula "18") (ifseqformula "6"))
          )
       )
-      (branch " (self.arcs, java.util.Collection::$seq) in allLocs setMinus self.footprint & ! java.util.Collection::$seq = java.lang.Object::#$created | (self.arcs, java.util.Collection::$seq) in freshLocs(heap) FALSE"
+      (branch " (self.arcs, java.util.Collection::#seq) in allLocs setMinus self.footprint & ! java.util.Collection::#seq = java.lang.Object::#$created | (self.arcs, java.util.Collection::#seq) in freshLocs(heap) FALSE"
           (builtin "One Step Simplification" (formula "12"))
          (rule "closeTrue" (formula "12"))
       )
@@ -7359,7 +7359,7 @@
 (branch "Case 2"
    (rule "selectOfAnon" (formula "15") (term "0") (userinteraction))
    (rule "ifthenelse_split" (formula "15") (term "0") (userinteraction))
-   (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) TRUE"
+   (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in freshLocs(heap) TRUE"
        (builtin "One Step Simplification" (formula "11"))
        (builtin "One Step Simplification" (formula "10"))
        (builtin "One Step Simplification" (formula "9"))
@@ -7456,21 +7456,21 @@
        (builtin "One Step Simplification" (formula "11"))
       (rule "closeTrue" (formula "11"))
    )
-   (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) FALSE"
+   (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in freshLocs(heap) FALSE"
        (builtin "One Step Simplification" (formula "10") (userinteraction))
        (builtin "One Step Simplification" (formula "16") (userinteraction))
       (rule "eqTermCut" (formula "16") (term "0,1,1,0,0,1,0,0,0,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
       (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus self.footprint)] = self.nodes.seq"
          (rule "applyEq" (formula "17") (term "0,1,1,0,0,1,0,0,0,0,1") (ifseqformula "1") (userinteraction))
          (rule "applyEq" (formula "17") (term "0,0,1,1,0,1,0,0,0,0,1") (ifseqformula "1") (userinteraction))
          (rule "castedGetAny" (formula "17") (term "1,1,0,1,0,0,0,0,1") (userinteraction))
          (rule "eqTermCut" (formula "17") (term "0,0,1,1,0,1,0,0,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#arcs),
+            java.util.Collection::#seq)") (userinteraction))
          (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus self.footprint)] = self.arcs.seq"
             (rule "applyEq" (formula "18") (term "0,0,1,1,0,1,0,0,1") (ifseqformula "1") (userinteraction))
             (rule "castedGetAny" (formula "18") (term "1,1,0,1,0,0,1") (userinteraction))
@@ -7502,20 +7502,20 @@
                (rule "orRight" (formula "19"))
                (rule "orRight" (formula "19"))
                (rule "orLeft" (formula "1"))
-               (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i_0;}(if ( 0 <= i_0 & i_0 < self.arcs.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint) else ({})) | (ov_0, fv_0) in {(self, JMEGraph::$isleft)}"
+               (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i_0;}(if ( 0 <= i_0 & i_0 < self.arcs.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint) else ({})) | (ov_0, fv_0) in {(self, JMEGraph::#isleft)}"
                   (rule "orLeft" (formula "1"))
-                  (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i_0;}(if ( 0 <= i_0 & i_0 < self.arcs.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint) else ({}))"
+                  (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i_0;}(if ( 0 <= i_0 & i_0 < self.arcs.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint) else ({}))"
                      (rule "orLeft" (formula "1"))
-                     (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::$seq)}"
+                     (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::#seq)}"
                         (rule "orLeft" (formula "1"))
-                        (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) else ({}))"
+                        (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) else ({}))"
                            (rule "orLeft" (formula "1"))
-                           (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)}"
+                           (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)}"
                               (rule "orLeft" (formula "1"))
-                              (branch "(ov_0, fv_0) in {(self, JMEGraph::$footprint)}"
+                              (branch "(ov_0, fv_0) in {(self, JMEGraph::#footprint)}"
                                  (rule "close" (formula "19") (ifseqformula "1"))
                               )
-                              (branch "(ov_0, fv_0) in {(self.nodes, Collection::$seq)}"
+                              (branch "(ov_0, fv_0) in {(self.nodes, Collection::#seq)}"
                                  (rule "close" (formula "20") (ifseqformula "1"))
                               )
                            )
@@ -7608,9 +7608,9 @@
                                           (rule "Partial_inv_axiom_for_JML_class_invariant_in_up_jerboa_core_JerboaOrbit_no_2" (formula "15") (ifseqformula "20") (userinteraction))
                                           (rule "selectOfAnon" (formula "24") (term "2") (userinteraction))
                                           (rule "ifthenelse_split" (formula "24") (term "2") (userinteraction))
-                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in freshLocs(heap) TRUE"
+                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in allLocs setMinus self.footprint & !JMENode::#footprint = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in freshLocs(heap) TRUE"
                                              (rule "orLeft" (formula "1") (userinteraction))
-                                             (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::#$created"
+                                             (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in allLocs setMinus self.footprint & !JMENode::#footprint = java.lang.Object::#$created"
                                                  (builtin "One Step Simplification" (formula "20"))
                                                  (builtin "One Step Simplification" (formula "19"))
                                                  (builtin "One Step Simplification" (formula "1"))
@@ -8113,7 +8113,7 @@
                                                           (builtin "One Step Simplification" (formula "48"))
                                                          (rule "false_right" (formula "48"))
                                                          (rule "cut_direct" (formula "46") (term "0"))
-                                                         (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                                         (branch "CUT: fv_0 = Collection::#seq TRUE"
                                                              (builtin "One Step Simplification" (formula "47"))
                                                             (rule "replace_known_left" (formula "48") (term "0") (ifseqformula "1"))
                                                              (builtin "One Step Simplification" (formula "48"))
@@ -8247,7 +8247,7 @@
                                                              (builtin "One Step Simplification" (formula "32"))
                                                             (rule "closeTrue" (formula "32"))
                                                          )
-                                                         (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                                         (branch "CUT: fv_0 = Collection::#seq FALSE"
                                                              (builtin "One Step Simplification" (formula "47"))
                                                             (rule "false_right" (formula "47"))
                                                             (rule "replace_known_right" (formula "47") (term "0") (ifseqformula "46"))
@@ -8399,7 +8399,7 @@
                                                    (rule "close" (formula "32") (ifseqformula "16"))
                                                 )
                                              )
-                                             (branch "((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in freshLocs(heap)"
+                                             (branch "((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in freshLocs(heap)"
                                                  (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "23")) (userinteraction))
                                                 (rule "notLeft" (formula "1"))
                                                 (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "11") (inst "i=i") (ifseqformula "26") (userinteraction))
@@ -8477,7 +8477,7 @@
                                                 (rule "close" (formula "24") (ifseqformula "12"))
                                              )
                                           )
-                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in allLocs setMinus self.footprint & !JMENode::$footprint = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in freshLocs(heap) FALSE"
+                                          (branch " ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in allLocs setMinus self.footprint & !JMENode::#footprint = java.lang.Object::#$created | ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in freshLocs(heap) FALSE"
                                              (rule "close" (formula "25") (ifseqformula "3"))
                                           )
                                        )
@@ -8495,7 +8495,7 @@
                               )
                            )
                         )
-                        (branch "(ov_0, fv_0) in {(self.arcs, Collection::$seq)}"
+                        (branch "(ov_0, fv_0) in {(self.arcs, Collection::#seq)}"
                            (rule "close" (formula "22") (ifseqformula "1"))
                         )
                      )
@@ -8870,10 +8870,10 @@
                                  (rule "lenNonNegative" (formula "4") (term "0"))
                                  (rule "inEqSimp_commuteLeq" (formula "4"))
                                  (rule "ifthenelse_split" (formula "29") (term "2"))
-                                 (branch " exists int i; ( i >= 0 & i <= -1 + self.nodes.seq.length & ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) | exists int i_0; ( i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length & ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint) TRUE"
+                                 (branch " exists int i; ( i >= 0 & i <= -1 + self.nodes.seq.length & ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) | exists int i_0; ( i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length & ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint) TRUE"
                                     (rule "close" (formula "30") (ifseqformula "7"))
                                  )
-                                 (branch " exists int i; ( i >= 0 & i <= -1 + self.nodes.seq.length & ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) | exists int i_0; ( i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length & ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint) FALSE"
+                                 (branch " exists int i; ( i >= 0 & i <= -1 + self.nodes.seq.length & ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint) | exists int i_0; ( i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length & ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint) FALSE"
                                     (rule "orRight" (formula "29"))
                                     (rule "nnf_ex2all" (formula "30"))
                                     (rule "nnf_ex2all" (formula "30"))
@@ -9026,7 +9026,7 @@
                                              (rule "commute_and" (formula "1") (term "0,0,1,0,0"))
                                              (rule "commute_and" (formula "1") (term "0,0,0,0,0"))
                                              (rule "cut_direct" (formula "44") (term "1"))
-                                             (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                             (branch "CUT: fv_0 = Collection::#seq TRUE"
                                                  (builtin "One Step Simplification" (formula "45"))
                                                 (rule "replace_known_left" (formula "44") (term "1") (ifseqformula "1"))
                                                  (builtin "One Step Simplification" (formula "44"))
@@ -9045,11 +9045,11 @@
                                                  (builtin "One Step Simplification" (formula "45"))
                                                 (rule "false_right" (formula "45"))
                                                 (rule "ifthenelse_split" (formula "2") (term "0"))
-                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                                    (rule "applyEqReverse" (formula "36") (term "2") (ifseqformula "3"))
                                                    (rule "close" (formula "36") (ifseqformula "13"))
                                                 )
-                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                                    (rule "orRight" (formula "35"))
                                                    (rule "applyEqReverse" (formula "37") (term "2") (ifseqformula "2"))
                                                    (rule "hideAuxiliaryEq" (formula "2"))
@@ -9289,18 +9289,18 @@
                                                    (rule "closeTrue" (formula "68"))
                                                 )
                                              )
-                                             (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                             (branch "CUT: fv_0 = Collection::#seq FALSE"
                                                  (builtin "One Step Simplification" (formula "45"))
                                                 (rule "false_right" (formula "45"))
                                                 (rule "replace_known_right" (formula "43") (term "1") (ifseqformula "44"))
                                                  (builtin "One Step Simplification" (formula "43"))
                                                 (rule "false_right" (formula "43"))
                                                 (rule "ifthenelse_split" (formula "1") (term "0"))
-                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                                    (rule "applyEqReverse" (formula "35") (term "2") (ifseqformula "2"))
                                                    (rule "close" (formula "35") (ifseqformula "12"))
                                                 )
-                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                                    (rule "orRight" (formula "34"))
                                                    (rule "applyEqReverse" (formula "36") (term "2") (ifseqformula "1"))
                                                    (rule "hideAuxiliaryEq" (formula "1"))
@@ -9543,7 +9543,7 @@
                                               (builtin "One Step Simplification" (formula "37"))
                                              (rule "false_right" (formula "37"))
                                              (rule "cut_direct" (formula "38") (term "0"))
-                                             (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                             (branch "CUT: fv_0 = Collection::#seq TRUE"
                                                  (builtin "One Step Simplification" (formula "39"))
                                                 (rule "replace_known_left" (formula "38") (term "0") (ifseqformula "1"))
                                                  (builtin "One Step Simplification" (formula "38"))
@@ -9637,11 +9637,11 @@
                                                 (rule "commute_and" (formula "1") (term "0,0,0,0,0"))
                                                 (rule "commute_and" (formula "1") (term "0,0,1,0,0"))
                                                 (rule "ifthenelse_split" (formula "1") (term "0"))
-                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                                    (rule "applyEqReverse" (formula "35") (term "2") (ifseqformula "2"))
                                                    (rule "close" (formula "35") (ifseqformula "12"))
                                                 )
-                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                                    (rule "orRight" (formula "34"))
                                                    (rule "applyEqReverse" (formula "36") (term "2") (ifseqformula "1"))
                                                    (rule "hideAuxiliaryEq" (formula "1"))
@@ -9737,7 +9737,7 @@
                                                    )
                                                 )
                                              )
-                                             (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                             (branch "CUT: fv_0 = Collection::#seq FALSE"
                                                  (builtin "One Step Simplification" (formula "39"))
                                                 (rule "false_right" (formula "39"))
                                                 (rule "replace_known_right" (formula "37") (term "0") (ifseqformula "38"))
@@ -9830,11 +9830,11 @@
                                                 (rule "replace_known_right" (formula "1") (term "0") (ifseqformula "39"))
                                                  (builtin "One Step Simplification" (formula "1"))
                                                 (rule "ifthenelse_split" (formula "2") (term "0"))
-                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                                    (rule "applyEqReverse" (formula "36") (term "2") (ifseqformula "3"))
                                                    (rule "close" (formula "36") (ifseqformula "12"))
                                                 )
-                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                                (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                                    (rule "orRight" (formula "34"))
                                                    (rule "applyEqReverse" (formula "37") (term "2") (ifseqformula "2"))
                                                    (rule "hideAuxiliaryEq" (formula "2"))
@@ -9962,11 +9962,11 @@
                         )
                      )
                   )
-                  (branch "(ov_0, fv_0) in {(self, JMEGraph::$isleft)}"
+                  (branch "(ov_0, fv_0) in {(self, JMEGraph::#isleft)}"
                      (rule "close" (formula "24") (ifseqformula "1"))
                   )
                )
-               (branch "(ov_0, fv_0) in {(self, JMEGraph::$owner)}"
+               (branch "(ov_0, fv_0) in {(self, JMEGraph::#owner)}"
                   (rule "close" (formula "25") (ifseqformula "1"))
                )
             )
@@ -9990,20 +9990,20 @@
                (rule "elementOfUnion" (formula "1") (term "0,0,0,0") (userinteraction))
                (rule "elementOfUnion" (formula "1") (term "0,0,0,0,0") (userinteraction))
                (rule "orLeft" (formula "1"))
-               (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i_0;}(if ( 0 <= i_0 & i_0 < self.arcs.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({})) | (ov_0, fv_0) in {(self, JMEGraph::$isleft)}"
+               (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i_0;}(if ( 0 <= i_0 & i_0 < self.arcs.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({})) | (ov_0, fv_0) in {(self, JMEGraph::#isleft)}"
                   (rule "orLeft" (formula "1"))
-                  (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i_0;}(if ( 0 <= i_0 & i_0 < self.arcs.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({}))"
+                  (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i_0;}(if ( 0 <= i_0 & i_0 < self.arcs.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({}))"
                      (rule "orLeft" (formula "1"))
-                     (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::$seq)}"
+                     (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({})) | (ov_0, fv_0) in {(self.arcs, Collection::#seq)}"
                         (rule "orLeft" (formula "1"))
-                        (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({}))"
+                        (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)} | (ov_0, fv_0) in infiniteUnion{int i;}(if ( 0 <= i & i < self.nodes.seq.length) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint@heap[anon( allLocs setMinus self.footprint)]) else ({}))"
                            (rule "orLeft" (formula "1"))
-                           (branch " (ov_0, fv_0) in {(self, JMEGraph::$footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::$seq)}"
+                           (branch " (ov_0, fv_0) in {(self, JMEGraph::#footprint)} | (ov_0, fv_0) in {(self.nodes, Collection::#seq)}"
                               (rule "orLeft" (formula "1"))
-                              (branch "(ov_0, fv_0) in {(self, JMEGraph::$footprint)}"
+                              (branch "(ov_0, fv_0) in {(self, JMEGraph::#footprint)}"
                                  (rule "close" (formula "19") (ifseqformula "1"))
                               )
-                              (branch "(ov_0, fv_0) in {(self.nodes, Collection::$seq)}"
+                              (branch "(ov_0, fv_0) in {(self.nodes, Collection::#seq)}"
                                  (rule "close" (formula "20") (ifseqformula "1"))
                               )
                            )
@@ -10570,7 +10570,7 @@
                                            (builtin "One Step Simplification" (formula "35") (ifInst ""  (formula "41")))
                                           (rule "false_right" (formula "35"))
                                           (rule "cut_direct" (formula "46") (term "1"))
-                                          (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                          (branch "CUT: fv_0 = Collection::#seq TRUE"
                                               (builtin "One Step Simplification" (formula "47"))
                                              (rule "replace_known_left" (formula "48") (term "1") (ifseqformula "1"))
                                               (builtin "One Step Simplification" (formula "48"))
@@ -10587,7 +10587,7 @@
                                               (builtin "One Step Simplification" (formula "48"))
                                              (rule "false_right" (formula "48"))
                                              (rule "ifthenelse_split" (formula "9") (term "0"))
-                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                                 (rule "applyEqReverse" (formula "11") (term "2") (ifseqformula "10"))
                                                 (rule "hideAuxiliaryEq" (formula "10"))
                                                 (rule "elementOfUnion" (formula "10"))
@@ -10603,7 +10603,7 @@
                                                  (builtin "One Step Simplification" (formula "10"))
                                                 (rule "closeFalse" (formula "10"))
                                              )
-                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                                 (rule "orRight" (formula "36"))
                                                 (rule "applyEqReverse" (formula "10") (term "2") (ifseqformula "9"))
                                                 (rule "hideAuxiliaryEq" (formula "9"))
@@ -10714,14 +10714,14 @@
                                                 (rule "closeTrue" (formula "41"))
                                              )
                                           )
-                                          (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                          (branch "CUT: fv_0 = Collection::#seq FALSE"
                                               (builtin "One Step Simplification" (formula "47"))
                                              (rule "false_right" (formula "47"))
                                              (rule "replace_known_right" (formula "47") (term "1") (ifseqformula "46"))
                                               (builtin "One Step Simplification" (formula "47"))
                                              (rule "false_right" (formula "47"))
                                              (rule "ifthenelse_split" (formula "8") (term "0"))
-                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                                 (rule "applyEqReverse" (formula "10") (term "2") (ifseqformula "9"))
                                                 (rule "hideAuxiliaryEq" (formula "9"))
                                                 (rule "elementOfUnion" (formula "9"))
@@ -10743,7 +10743,7 @@
                                                 (rule "andLeft" (formula "9"))
                                                 (rule "close" (formula "46") (ifseqformula "10"))
                                              )
-                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                                 (rule "orRight" (formula "35"))
                                                 (rule "applyEqReverse" (formula "9") (term "2") (ifseqformula "8"))
                                                 (rule "hideAuxiliaryEq" (formula "8"))
@@ -10837,7 +10837,7 @@
                                            (builtin "One Step Simplification" (formula "42"))
                                           (rule "false_right" (formula "42"))
                                           (rule "cut_direct" (formula "42") (term "0"))
-                                          (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                          (branch "CUT: fv_0 = Collection::#seq TRUE"
                                               (builtin "One Step Simplification" (formula "43"))
                                              (rule "replace_known_left" (formula "44") (term "0") (ifseqformula "1"))
                                               (builtin "One Step Simplification" (formula "44"))
@@ -10966,7 +10966,7 @@
                                               (builtin "One Step Simplification" (formula "35"))
                                              (rule "false_right" (formula "35"))
                                              (rule "ifthenelse_split" (formula "8") (term "0"))
-                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                                 (rule "applyEqReverse" (formula "10") (term "2") (ifseqformula "9"))
                                                 (rule "hideAuxiliaryEq" (formula "9"))
                                                 (rule "elementOfUnion" (formula "9"))
@@ -10981,7 +10981,7 @@
                                                  (builtin "One Step Simplification" (formula "9"))
                                                 (rule "closeFalse" (formula "9"))
                                              )
-                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                                 (rule "orRight" (formula "35"))
                                                 (rule "applyEqReverse" (formula "9") (term "2") (ifseqformula "8"))
                                                 (rule "hideAuxiliaryEq" (formula "8"))
@@ -11049,7 +11049,7 @@
                                                 (rule "closeTrue" (formula "36"))
                                              )
                                           )
-                                          (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                          (branch "CUT: fv_0 = Collection::#seq FALSE"
                                               (builtin "One Step Simplification" (formula "43"))
                                              (rule "false_right" (formula "43"))
                                              (rule "replace_known_right" (formula "43") (term "0") (ifseqformula "42"))
@@ -11177,7 +11177,7 @@
                                              (rule "replace_known_right" (formula "1") (term "0") (ifseqformula "44"))
                                               (builtin "One Step Simplification" (formula "1"))
                                              (rule "ifthenelse_split" (formula "7") (term "0"))
-                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                                 (rule "applyEqReverse" (formula "9") (term "2") (ifseqformula "8"))
                                                 (rule "hideAuxiliaryEq" (formula "8"))
                                                 (rule "elementOfUnion" (formula "8"))
@@ -11198,7 +11198,7 @@
                                                  (builtin "One Step Simplification" (formula "35") (ifInst ""  (formula "8")))
                                                 (rule "closeTrue" (formula "35"))
                                              )
-                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                             (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_0], JMENode::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                                 (rule "orRight" (formula "34"))
                                                 (rule "applyEqReverse" (formula "8") (term "2") (ifseqformula "7"))
                                                 (rule "hideAuxiliaryEq" (formula "7"))
@@ -11237,7 +11237,7 @@
                                                 (rule "inEqSimp_sepPosMonomial0" (formula "1") (term "1,0,0"))
                                                 (rule "mul_literals" (formula "1") (term "1,1,0,0"))
                                                 (rule "cut_direct" (formula "36") (term "0"))
-                                                (branch "CUT: fv_0 = JerboaOrbit::$footprint TRUE"
+                                                (branch "CUT: fv_0 = JerboaOrbit::#footprint TRUE"
                                                     (builtin "One Step Simplification" (formula "37"))
                                                    (rule "applyEq" (formula "5") (term "1,0,0,0,0") (ifseqformula "1"))
                                                    (rule "applyEq" (formula "6") (term "1,0,0,0,0") (ifseqformula "1"))
@@ -11277,11 +11277,11 @@
                                                     (builtin "One Step Simplification" (formula "36"))
                                                    (rule "closeTrue" (formula "36"))
                                                 )
-                                                (branch "CUT: fv_0 = JerboaOrbit::$footprint FALSE"
+                                                (branch "CUT: fv_0 = JerboaOrbit::#footprint FALSE"
                                                     (builtin "One Step Simplification" (formula "37"))
                                                    (rule "false_right" (formula "37"))
                                                    (rule "cut_direct" (formula "35") (term "0"))
-                                                   (branch "CUT: fv_0 = JMENode::$footprint TRUE"
+                                                   (branch "CUT: fv_0 = JMENode::#footprint TRUE"
                                                        (builtin "One Step Simplification" (formula "36"))
                                                       (rule "applyEqRigid" (formula "49") (term "0") (ifseqformula "1"))
                                                        (builtin "One Step Simplification" (formula "49"))
@@ -11351,7 +11351,7 @@
                                                        (builtin "One Step Simplification" (formula "36"))
                                                       (rule "closeTrue" (formula "36"))
                                                    )
-                                                   (branch "CUT: fv_0 = JMENode::$footprint FALSE"
+                                                   (branch "CUT: fv_0 = JMENode::#footprint FALSE"
                                                        (builtin "One Step Simplification" (formula "36"))
                                                       (rule "false_right" (formula "36"))
                                                       (rule "allLeft" (formula "1") (inst "t=i_0"))
@@ -11410,7 +11410,7 @@
                               )
                            )
                         )
-                        (branch "(ov_0, fv_0) in {(self.arcs, Collection::$seq)}"
+                        (branch "(ov_0, fv_0) in {(self.arcs, Collection::#seq)}"
                            (rule "close" (formula "22") (ifseqformula "1"))
                         )
                      )
@@ -11817,11 +11817,11 @@
                                   (builtin "One Step Simplification" (formula "26"))
                                  (rule "true_left" (formula "26"))
                                  (rule "ifthenelse_split" (formula "6") (term "0"))
-                                 (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
+                                 (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) TRUE"
                                     (rule "applyEqReverse" (formula "8") (term "2") (ifseqformula "7"))
                                     (rule "close" (formula "31") (ifseqformula "8"))
                                  )
-                                 (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::$footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
+                                 (branch " exists int i; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i].footprint & i >= 0 & i <= -1 + self.nodes.seq.length) | exists int i_0; ( ((fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0_0], JMEArc::#footprint) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)self.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + self.arcs.seq.length) FALSE"
                                     (rule "orRight" (formula "30"))
                                     (rule "applyEqReverse" (formula "7") (term "2") (ifseqformula "6"))
                                     (rule "hideAuxiliaryEq" (formula "6"))
@@ -11902,7 +11902,7 @@
                                         (builtin "One Step Simplification" (formula "4"))
                                        (rule "notLeft" (formula "4"))
                                        (rule "cut_direct" (formula "41") (term "1"))
-                                       (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                       (branch "CUT: fv_0 = Collection::#seq TRUE"
                                            (builtin "One Step Simplification" (formula "42"))
                                           (rule "replace_known_left" (formula "43") (term "1") (ifseqformula "1"))
                                            (builtin "One Step Simplification" (formula "43"))
@@ -12187,7 +12187,7 @@
                                              )
                                           )
                                        )
-                                       (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                       (branch "CUT: fv_0 = Collection::#seq FALSE"
                                            (builtin "One Step Simplification" (formula "42"))
                                           (rule "false_right" (formula "42"))
                                           (rule "replace_known_right" (formula "42") (term "1") (ifseqformula "41"))
@@ -12233,7 +12233,7 @@
                                         (builtin "One Step Simplification" (formula "39"))
                                        (rule "false_right" (formula "39"))
                                        (rule "cut_direct" (formula "38") (term "0"))
-                                       (branch "CUT: fv_0 = Collection::$seq TRUE"
+                                       (branch "CUT: fv_0 = Collection::#seq TRUE"
                                            (builtin "One Step Simplification" (formula "39"))
                                           (rule "replace_known_left" (formula "38") (term "0") (ifseqformula "1"))
                                            (builtin "One Step Simplification" (formula "38"))
@@ -12806,7 +12806,7 @@
                                              )
                                           )
                                        )
-                                       (branch "CUT: fv_0 = Collection::$seq FALSE"
+                                       (branch "CUT: fv_0 = Collection::#seq FALSE"
                                            (builtin "One Step Simplification" (formula "39"))
                                           (rule "false_right" (formula "39"))
                                           (rule "replace_known_right" (formula "37") (term "0") (ifseqformula "38"))
@@ -13490,11 +13490,11 @@
                         )
                      )
                   )
-                  (branch "(ov_0, fv_0) in {(self, JMEGraph::$isleft)}"
+                  (branch "(ov_0, fv_0) in {(self, JMEGraph::#isleft)}"
                      (rule "close" (formula "24") (ifseqformula "1"))
                   )
                )
-               (branch "(ov_0, fv_0) in {(self, JMEGraph::$owner)}"
+               (branch "(ov_0, fv_0) in {(self, JMEGraph::#owner)}"
                   (rule "close" (formula "25") (ifseqformula "1"))
                )
             )

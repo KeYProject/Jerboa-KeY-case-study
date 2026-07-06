@@ -12448,9 +12448,9 @@
                                  (rule "orRight" (formula "48") (userinteraction))
                                  (rule "eqTermCut" (formula "37") (term "0,0") (inst "s=select<[Seq]>(anonIn_heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(anonIn_rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#right),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                  (branch "Assume java_util_Collection_seq_1<<selectSK>> = anonIn_rule.right.nodes.seq@anonIn_heap"
                                     (rule "applyEq" (formula "38") (term "0,0") (ifseqformula "37") (userinteraction))
                                      (builtin "Evaluate Query" (formula "42") (term "0") (newnames "callee,queryResult,res_size") (userinteraction))
@@ -12548,9 +12548,9 @@
                                        (branch "Case 1"
                                           (rule "eqTermCut" (formula "46") (term "0,0") (inst "s=select<[Seq]>(anonIn_heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(anonIn_rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#right),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                           (branch "Assume java_util_Collection_seq_9<<selectSK>> = anonIn_rule.right.nodes.seq@anonIn_heap"
                                              (rule "applyEq" (formula "47") (term "0,0") (ifseqformula "46") (userinteraction))
                                              (rule "lenNonNegative" (formula "47") (term "0") (userinteraction))
@@ -20861,9 +20861,9 @@
                                           (rule "notLeft" (formula "7"))
                                           (rule "eqTermCut" (formula "9") (term "0,1,1,0,0,0") (inst "s=select<[Seq]>(anonIn_heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(anonIn_rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#right),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                           (branch "Assume anonIn_rule.right.nodes.seq@heap[anon(allLocs, anonIn_heap<<anonHeapFunction>>)] = anonIn_rule.right.nodes.seq@anonIn_heap"
                                              (rule "applyEq" (formula "10") (term "0,1,1,0,0,0") (ifseqformula "9") (userinteraction))
                                              (rule "applyEq" (formula "10") (term "0,0,0,0,0,1,0") (ifseqformula "9") (userinteraction))
@@ -50671,9 +50671,9 @@
                                (builtin "One Step Simplification" (formula "40") (ifInst ""  (formula "41")) (userinteraction))
                               (rule "eqTermCut" (formula "37") (term "0,0") (inst "s=select<[Seq]>(anonIn_heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(anonIn_rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#right),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                               (branch "Assume java_util_Collection_seq_1<<selectSK>> = anonIn_rule.right.nodes.seq@anonIn_heap"
                                  (rule "applyEq" (formula "38") (term "0,0") (ifseqformula "37") (userinteraction))
                                  (rule "Class_invariant_axiom_for_fr_up_xlim_sic_ig_jerboa_jme_model_JMERule" (formula "4") (ifseqformula "46") (userinteraction))
@@ -50863,9 +50863,9 @@
                                     (rule "notRight" (formula "55"))
                                     (rule "eqTermCut" (formula "9") (term "0,1,0") (inst "s=select<[Seq]>(anonIn_heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(anonIn_rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#right),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                     (branch "Assume java_util_Collection_seq_6<<selectSK>> = anonIn_rule.right.nodes.seq@anonIn_heap"
                                        (rule "applyEq" (formula "10") (term "0,1,0") (ifseqformula "9") (userinteraction))
                                        (rule "applyEq" (formula "10") (term "0,0,0,0,0,1") (ifseqformula "9") (userinteraction))
@@ -50875,9 +50875,9 @@
                                        (rule "hide_left" (formula "47") (userinteraction))
                                        (rule "eqTermCut" (formula "54") (term "0,0") (inst "s=select<[Seq]>(anonIn_heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(anonIn_rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#right),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                        (branch "Assume java_util_Collection_seq_7<<selectSK>> = anonIn_rule.right.nodes.seq@anonIn_heap"
                                           (rule "applyEqRigid" (formula "55") (term "0,0") (ifseqformula "54") (userinteraction))
                                           (rule "lenNonNegative" (formula "55") (term "0") (userinteraction))

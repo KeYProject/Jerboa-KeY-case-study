@@ -346,7 +346,7 @@
       (rule "applyEqReverse" (formula "2") (term "2,0") (ifseqformula "1"))
       (rule "hideAuxiliaryEq" (formula "1"))
       (rule "ifthenelse_split" (formula "1") (term "0"))
-      (branch "f_0 = JMERuleError::$target & o_0 = j_1 TRUE"
+      (branch "f_0 = JMERuleError::#target & o_0 = j_1 TRUE"
          (rule "andLeft" (formula "1"))
          (rule "applyEqReverse" (formula "4") (term "2,0") (ifseqformula "3"))
          (rule "hideAuxiliaryEq" (formula "3"))
@@ -391,11 +391,11 @@
          (rule "eqSymm" (formula "3"))
          (rule "close" (formula "11") (ifseqformula "3"))
       )
-      (branch "f_0 = JMERuleError::$target & o_0 = j_1 FALSE"
+      (branch "f_0 = JMERuleError::#target & o_0 = j_1 FALSE"
          (rule "applyEqReverse" (formula "2") (term "2,0") (ifseqformula "1"))
          (rule "hideAuxiliaryEq" (formula "1"))
          (rule "ifthenelse_split" (formula "1") (term "0"))
-         (branch "f_0 = JMERuleError::$type & o_0 = j_1 TRUE"
+         (branch "f_0 = JMERuleError::#type & o_0 = j_1 TRUE"
             (rule "andLeft" (formula "1"))
             (rule "applyEqReverse" (formula "4") (term "2,0") (ifseqformula "3"))
             (rule "hideAuxiliaryEq" (formula "3"))
@@ -438,11 +438,11 @@
             (rule "applyEq" (formula "1") (term "1,0") (ifseqformula "3"))
             (rule "close" (formula "12") (ifseqformula "1"))
          )
-         (branch "f_0 = JMERuleError::$type & o_0 = j_1 FALSE"
+         (branch "f_0 = JMERuleError::#type & o_0 = j_1 FALSE"
             (rule "applyEqReverse" (formula "2") (term "2,0") (ifseqformula "1"))
             (rule "hideAuxiliaryEq" (formula "1"))
             (rule "ifthenelse_split" (formula "1") (term "0"))
-            (branch "f_0 = JMERuleError::$locality & o_0 = j_1 TRUE"
+            (branch "f_0 = JMERuleError::#locality & o_0 = j_1 TRUE"
                (rule "andLeft" (formula "1"))
                (rule "applyEqReverse" (formula "4") (term "2,0") (ifseqformula "3"))
                (rule "hideAuxiliaryEq" (formula "3"))
@@ -485,11 +485,11 @@
                (rule "applyEq" (formula "1") (term "1,0") (ifseqformula "3"))
                (rule "close" (formula "12") (ifseqformula "1"))
             )
-            (branch "f_0 = JMERuleError::$locality & o_0 = j_1 FALSE"
+            (branch "f_0 = JMERuleError::#locality & o_0 = j_1 FALSE"
                (rule "applyEqReverse" (formula "2") (term "2,0") (ifseqformula "1"))
                (rule "hideAuxiliaryEq" (formula "1"))
                (rule "ifthenelse_split" (formula "1") (term "0"))
-               (branch "f_0 = JMERuleError::$severity & o_0 = j_1 TRUE"
+               (branch "f_0 = JMERuleError::#severity & o_0 = j_1 TRUE"
                   (rule "andLeft" (formula "1"))
                   (rule "applyEqReverse" (formula "4") (term "2,0") (ifseqformula "3"))
                   (rule "hideAuxiliaryEq" (formula "3"))
@@ -530,11 +530,11 @@
                   (rule "applyEq" (formula "1") (term "0") (ifseqformula "3"))
                   (rule "close" (formula "11") (ifseqformula "1"))
                )
-               (branch "f_0 = JMERuleError::$severity & o_0 = j_1 FALSE"
+               (branch "f_0 = JMERuleError::#severity & o_0 = j_1 FALSE"
                   (rule "applyEqReverse" (formula "2") (term "2,0") (ifseqformula "1"))
                   (rule "hideAuxiliaryEq" (formula "1"))
                   (rule "ifthenelse_split" (formula "1") (term "0"))
-                  (branch "f_0 = java.lang.Object::$initialized> & o_0 = j_1 TRUE"
+                  (branch "f_0 = java.lang.Object::$#initialized> & o_0 = j_1 TRUE"
                      (rule "andLeft" (formula "1"))
                      (rule "applyEqReverse" (formula "23") (term "1") (ifseqformula "3"))
                      (rule "hideAuxiliaryEq" (formula "3"))
@@ -573,7 +573,7 @@
                      (rule "eqSymm" (formula "3"))
                      (rule "close" (formula "11") (ifseqformula "3"))
                   )
-                  (branch "f_0 = java.lang.Object::$initialized> & o_0 = j_1 FALSE"
+                  (branch "f_0 = java.lang.Object::$#initialized> & o_0 = j_1 FALSE"
                      (rule "close" (formula "22") (ifseqformula "1"))
                   )
                )

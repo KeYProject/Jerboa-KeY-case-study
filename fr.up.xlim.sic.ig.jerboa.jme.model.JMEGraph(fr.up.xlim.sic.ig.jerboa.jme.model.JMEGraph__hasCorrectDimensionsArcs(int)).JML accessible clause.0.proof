@@ -115,9 +115,9 @@
    (rule "andLeft" (formula "1"))
    (rule "eqTermCut" (formula "12") (term "0,0,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-            java.util.Collection::$seq)") (userinteraction))
-   (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$arcs)} cup self.arcs.footprint)] = self.arcs.seq"
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#arcs),
+            java.util.Collection::#seq)") (userinteraction))
+   (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self, JMEGraph::#arcs)} cup self.arcs.footprint)] = self.arcs.seq"
        (builtin "One Step Simplification" (formula "9"))
       (rule "true_left" (formula "9"))
       (rule "castedGetAny" (formula "4") (term "0,0,1,1,0"))
@@ -361,7 +361,7 @@
          (rule "closeFalse" (formula "7"))
       )
    )
-   (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$arcs)} cup self.arcs.footprint)] != self.arcs.seq"
+   (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self, JMEGraph::#arcs)} cup self.arcs.footprint)] != self.arcs.seq"
        (builtin "One Step Simplification" (formula "9"))
       (rule "true_left" (formula "9"))
       (rule "notLeft" (formula "1"))
@@ -573,7 +573,7 @@
       (rule "lenNonNegative" (formula "24") (term "0,0"))
       (rule "inEqSimp_commuteLeq" (formula "1"))
       (rule "ifthenelse_split" (formula "3") (term "0"))
-      (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::$seq) in self.arcs.footprint TRUE"
+      (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::#seq) in self.arcs.footprint TRUE"
          (rule "applyEqReverse" (formula "28") (term "0,0,0,1") (ifseqformula "4"))
          (rule "applyEqReverse" (formula "28") (term "0,0,0,0") (ifseqformula "4"))
          (rule "applyEqReverse" (formula "26") (term "0,1,1,0,0,1") (ifseqformula "4"))
@@ -756,7 +756,7 @@
             )
          )
       )
-      (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::$seq) in self.arcs.footprint FALSE"
+      (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::#seq) in self.arcs.footprint FALSE"
          (rule "orRight" (formula "22"))
          (rule "notRight" (formula "23"))
          (rule "notRight" (formula "23"))
@@ -779,9 +779,9 @@
    (rule "instAll" (formula "1") (term "1") (ifseqformula "3") (userinteraction))
    (rule "eqTermCut" (formula "1") (term "0,1,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
-            java.util.Collection::$seq)") (userinteraction))
-   (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$arcs)} cup self.arcs.footprint)] = self.arcs.seq"
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#arcs),
+            java.util.Collection::#seq)") (userinteraction))
+   (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self, JMEGraph::#arcs)} cup self.arcs.footprint)] = self.arcs.seq"
        (builtin "One Step Simplification" (formula "10"))
       (rule "true_left" (formula "10"))
       (rule "replace_known_left" (formula "2") (term "0,0") (ifseqformula "3"))
@@ -837,7 +837,7 @@
        (builtin "One Step Simplification" (formula "2") (ifInst ""  (formula "13")))
       (rule "closeFalse" (formula "2"))
    )
-   (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$arcs)} cup self.arcs.footprint)] != self.arcs.seq"
+   (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self, JMEGraph::#arcs)} cup self.arcs.footprint)] != self.arcs.seq"
        (builtin "One Step Simplification" (formula "10"))
       (rule "true_left" (formula "10"))
       (rule "notLeft" (formula "1"))
@@ -1070,7 +1070,7 @@
          (rule "lenNonNegative" (formula "27") (term "0,0"))
          (rule "inEqSimp_commuteLeq" (formula "1"))
          (rule "ifthenelse_split" (formula "8") (term "0"))
-         (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::$seq) in self.arcs.footprint TRUE"
+         (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::#seq) in self.arcs.footprint TRUE"
             (rule "applyEqReverse" (formula "5") (term "0,0,0,1,1") (ifseqformula "9"))
             (rule "applyEqReverse" (formula "29") (term "0,1,0") (ifseqformula "9"))
             (rule "applyEqReverse" (formula "29") (term "0,1,1,0,0,1") (ifseqformula "9"))
@@ -1280,7 +1280,7 @@
                )
             )
          )
-         (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::$seq) in self.arcs.footprint FALSE"
+         (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::#seq) in self.arcs.footprint FALSE"
             (rule "orRight" (formula "25"))
             (rule "notRight" (formula "26"))
             (rule "notRight" (formula "26"))
@@ -1320,7 +1320,7 @@
          (rule "lenNonNegative" (formula "26") (term "0,0"))
          (rule "inEqSimp_commuteLeq" (formula "1"))
          (rule "ifthenelse_split" (formula "7") (term "0"))
-         (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::$seq) in self.arcs.footprint TRUE"
+         (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::#seq) in self.arcs.footprint TRUE"
             (rule "applyEqReverse" (formula "4") (term "0,0,0,0,1") (ifseqformula "8"))
             (rule "applyEqReverse" (formula "10") (term "0,0,0,1,0") (ifseqformula "8"))
             (rule "applyEqReverse" (formula "28") (term "0,1,1,0,0,1") (ifseqformula "8"))
@@ -1524,7 +1524,7 @@
                )
             )
          )
-         (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::$seq) in self.arcs.footprint FALSE"
+         (branch " !self.arcs.<created> = TRUE | !(self.arcs, java.util.Collection::#seq) in self.arcs.footprint FALSE"
             (rule "orRight" (formula "24"))
             (rule "notRight" (formula "25"))
             (rule "notRight" (formula "25"))

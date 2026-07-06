@@ -13603,9 +13603,9 @@
                         (branch "Pre (verifHooksForNode)"
                            (rule "eqTermCut" (formula "52") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                            (branch "Assume java_util_Collection_seq_3<<selectSK>> = rule.left.nodes.seq"
                               (rule "applyEq" (formula "53") (term "0,0") (ifseqformula "52") (userinteraction))
                               (rule "andLeft" (formula "20") (userinteraction))
@@ -26127,9 +26127,9 @@
                                                       (branch "Case 2"
                                                          (rule "eqTermCut" (formula "82") (term "0,1,1,0,0,0,1,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                          (branch "Assume java_util_Collection_seq_2<<selectSK>> = rule.left.nodes.seq"
                                                             (rule "applyEq" (formula "83") (term "0,1,1,0,0,0,1,1,0") (ifseqformula "1") (userinteraction))
                                                             (rule "applyEq" (formula "83") (term "0,0,0,1,1,0,1,0,0,1,0") (ifseqformula "1") (userinteraction))
@@ -28489,9 +28489,9 @@
                                                 (branch "Case 2"
                                                    (rule "eqTermCut" (formula "89") (term "0,0,1,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume rule.left.nodes.seq@heapAfter_get = rule.left.nodes.seq"
                                                       (rule "castedGetAny" (formula "90") (term "1,1,0") (userinteraction))
                                                       (rule "applyEq" (formula "90") (term "0,1,1,0,0") (ifseqformula "1") (userinteraction))
@@ -30208,9 +30208,9 @@
                                                    (rule "notRight" (formula "90"))
                                                    (rule "eqTermCut" (formula "110") (term "0,0,0,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume java_util_Collection_seq_5<<selectSK>> = rule.left.nodes.seq"
                                                       (rule "applyEq" (formula "111") (term "0,0,0,0,0,0") (ifseqformula "1") (userinteraction))
                                                       (rule "applyEq" (formula "111") (term "0,0,0,1,0,0") (ifseqformula "1") (userinteraction))
@@ -32610,9 +32610,9 @@
                                           (branch "Case 2"
                                              (rule "eqTermCut" (formula "89") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                              (branch "Assume rule.left.nodes.seq@heapAfter_get = rule.left.nodes.seq"
                                                 (rule "applyEq" (formula "90") (term "0,1,1,0,0") (ifseqformula "1") (userinteraction))
                                                 (rule "applyEq" (formula "90") (term "0,0,0,0,0,1,0") (ifseqformula "1") (userinteraction))
@@ -32969,9 +32969,9 @@
                                                       (rule "applyEq" (formula "112") (term "0,1,1,0,0") (ifseqformula "3") (userinteraction))
                                                       (rule "eqTermCut" (formula "83") (term "0,0,1,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                       (branch "Assume java_util_Collection_seq_8<<selectSK>> = rule.left.nodes.seq"
                                                          (rule "applyEq" (formula "84") (term "0,0,1,0,0,0,1,0") (ifseqformula "83") (userinteraction))
                                                          (rule "applyEq" (formula "84") (term "0,0,0,0,0,0,0,1,0") (ifseqformula "83") (userinteraction))
@@ -44131,9 +44131,9 @@
                          (builtin "One Step Simplification" (formula "55") (ifInst ""  (formula "56")))
                         (rule "eqTermCut" (formula "52") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                         (branch "Assume java_util_Collection_seq_3<<selectSK>> = rule.left.nodes.seq"
                            (rule "applyEq" (formula "53") (term "0,0") (ifseqformula "52") (userinteraction))
                            (rule "andLeft" (formula "20") (userinteraction))
@@ -47843,9 +47843,9 @@
                         (rule "andLeft" (formula "20"))
                         (rule "eqTermCut" (formula "1") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                         (branch "Assume rule.left.nodes.seq@heapAfter_size[anon({})] = rule.left.nodes.seq"
                            (rule "applyEq" (formula "2") (term "0,1,1,0,0") (ifseqformula "1") (userinteraction))
                            (rule "applyEq" (formula "2") (term "0,1,1,0,0,0,1,0") (ifseqformula "1") (userinteraction))
@@ -49189,9 +49189,9 @@
                               (rule "notRight" (formula "52"))
                               (rule "eqTermCut" (formula "52") (term "0,0,0,1,1,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#left),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                               (branch "Assume java_util_Collection_seq_2<<selectSK>> = rule.left.nodes.seq"
                                  (rule "applyEq" (formula "2") (term "0,3,0,0,1,0") (ifseqformula "1") (userinteraction))
                                  (rule "applyEq" (formula "2") (term "0,2,0,0,1,0") (ifseqformula "1") (userinteraction))

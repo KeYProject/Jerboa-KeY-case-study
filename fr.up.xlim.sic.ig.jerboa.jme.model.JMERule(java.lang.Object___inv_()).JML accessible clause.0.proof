@@ -122,7 +122,7 @@
       (branch "Case 2"
          (rule "selectOfAnon" (formula "8") (term "1,0,1") (userinteraction))
          (rule "ifthenelse_split" (formula "8") (term "1,0,1") (userinteraction))
-         (branch " (self.left, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::#$created | (self.left, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) TRUE"
+         (branch " (self.left, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint = java.lang.Object::#$created | (self.left, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in freshLocs(heap) TRUE"
              (builtin "One Step Simplification" (formula "1"))
             (rule "eqSymm" (formula "9"))
             (rule "elementOfSetMinus" (formula "1") (term "0"))
@@ -286,10 +286,10 @@
             (rule "orRight" (formula "15"))
             (rule "close" (formula "15") (ifseqformula "4"))
          )
-         (branch " (self.left, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::#$created | (self.left, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) FALSE"
+         (branch " (self.left, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint = java.lang.Object::#$created | (self.left, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in freshLocs(heap) FALSE"
             (rule "selectOfAnon" (formula "9") (term "1,1") (userinteraction))
             (rule "ifthenelse_split" (formula "9") (term "1,1") (userinteraction))
-            (branch " (self.right, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::#$created | (self.right, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) TRUE"
+            (branch " (self.right, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint = java.lang.Object::#$created | (self.right, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in freshLocs(heap) TRUE"
                 (builtin "One Step Simplification" (formula "1"))
                 (builtin "One Step Simplification" (formula "9"))
                (rule "orRight" (formula "9"))
@@ -567,10 +567,10 @@
                (rule "orRight" (formula "19"))
                (rule "close" (formula "19") (ifseqformula "4"))
             )
-            (branch " (self.right, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint = java.lang.Object::#$created | (self.right, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$footprint) in freshLocs(heap) FALSE"
+            (branch " (self.right, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint = java.lang.Object::#$created | (self.right, fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#footprint) in freshLocs(heap) FALSE"
                (rule "selectOfAnon" (formula "10") (term "0") (userinteraction))
                (rule "ifthenelse_split" (formula "10") (term "0") (userinteraction))
-               (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$footprint) in freshLocs(heap) TRUE"
+               (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#footprint) in freshLocs(heap) TRUE"
                    (builtin "One Step Simplification" (formula "1") (ifInst ""  (formula "8")) (ifInst ""  (formula "4")))
                    (builtin "One Step Simplification" (formula "10"))
                    (builtin "One Step Simplification" (formula "9"))
@@ -630,7 +630,7 @@
                    (builtin "One Step Simplification" (formula "21"))
                   (rule "closeTrue" (formula "21"))
                )
-               (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$footprint) in freshLocs(heap) FALSE"
+               (branch " (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#footprint) in allLocs setMinus self.footprint & ! fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#footprint = java.lang.Object::#$created | (self, fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#footprint) in freshLocs(heap) FALSE"
                   (rule "Partial_inv_axiom_for_JML_class_invariant_in_fr_up_xlim_sic_ig_jerboa_jme_model_JMERule_no_7" (formula "6") (ifseqformula "7") (userinteraction))
                   (rule "close" (formula "12") (ifseqformula "6"))
                )

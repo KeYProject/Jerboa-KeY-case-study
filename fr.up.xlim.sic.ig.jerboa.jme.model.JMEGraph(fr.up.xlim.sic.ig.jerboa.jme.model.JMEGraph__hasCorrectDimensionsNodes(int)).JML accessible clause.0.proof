@@ -120,9 +120,9 @@
 (branch "Case '->'"
    (rule "eqTermCut" (formula "10") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
-   (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::$orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.footprint) else ({})))] = self.nodes.seq"
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
+   (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::#nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::#orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.footprint) else ({})))] = self.nodes.seq"
       (rule "applyEq" (formula "11") (term "0,1,1,0,0") (ifseqformula "1") (userinteraction))
       (rule "applyEq" (formula "11") (term "0,0,0,0,0,1,1,0,0,1,0") (ifseqformula "1") (userinteraction))
       (rule "applyEq" (formula "11") (term "0,0,0,0,1,0,0,1,0,1,0") (ifseqformula "1") (userinteraction))
@@ -201,7 +201,7 @@
                   (rule "notLeft" (formula "4"))
                   (rule "castedGetAny" (formula "4") (term "0,0,1,0") (userinteraction))
                   (rule "cut_direct" (formula "12") (term "0,0,0,0,0") (userinteraction))
-                  (branch "CUT: (self.nodes, Collection::$seq) in self.nodes.footprint TRUE"
+                  (branch "CUT: (self.nodes, Collection::#seq) in self.nodes.footprint TRUE"
                       (builtin "One Step Simplification" (formula "13"))
                      (rule "castedGetAny" (formula "21") (term "0,0,0") (userinteraction))
                      (rule "castedGetAny" (formula "22") (term "0,0,1,0") (userinteraction))
@@ -223,13 +223,13 @@
                          (builtin "One Step Simplification" (formula "27"))
                         (rule "notRight" (formula "27") (userinteraction))
                         (rule "eqTermCut" (formula "5") (term "0") (inst "s=select<[int]>(heap,
-            final<[int[]]>(final<[up.jerboa.core.JerboaOrbit]>((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(any::seqGet(select<[Seq]>(heap,
+            final<[int[]]>(final<[up.jerboa.core.JerboaOrbit]>((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(seqGet<[any]>(select<[Seq]>(heap,
                                                                                                                                 final<[java.util.List]>(self,
-                                                                                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-                                                                                                                                java.util.Collection::$seq),
+                                                                                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+                                                                                                                                java.util.Collection::#seq),
                                                                                                                     i_1_0)),
-                                                           fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::$orbit),
-                         up.jerboa.core.JerboaOrbit::$dim),
+                                                           fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::#orbit),
+                         up.jerboa.core.JerboaOrbit::#dim),
             arr(j_0))") (userinteraction))
                         (branch "Assume (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)self.nodes.seq[i_1_0].orbit.dim[j_0]@anon_heap<<anonHeapFunction>> = (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i_1_0]).orbit.dim[j_0]"
                             (builtin "One Step Simplification" (formula "25"))
@@ -611,7 +611,7 @@
                         (rule "close" (formula "21") (ifseqformula "16"))
                      )
                   )
-                  (branch "CUT: (self.nodes, Collection::$seq) in self.nodes.footprint FALSE"
+                  (branch "CUT: (self.nodes, Collection::#seq) in self.nodes.footprint FALSE"
                       (builtin "One Step Simplification" (formula "12"))
                      (rule "applyEqReverse" (formula "24") (term "0,1") (ifseqformula "4"))
                      (rule "applyEqReverse" (formula "24") (term "0,0") (ifseqformula "4"))
@@ -894,7 +894,7 @@
          )
       )
    )
-   (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::$orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.footprint) else ({})))] != self.nodes.seq"
+   (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::#nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::#orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.footprint) else ({})))] != self.nodes.seq"
        (builtin "One Step Simplification" (formula "7"))
       (rule "true_left" (formula "7"))
       (rule "notLeft" (formula "1"))
@@ -1334,7 +1334,7 @@
        (builtin "One Step Simplification" (formula "6"))
       (rule "true_left" (formula "6"))
       (rule "ifthenelse_split" (formula "8") (term "0"))
-      (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::$seq) in self.nodes.footprint TRUE"
+      (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::#seq) in self.nodes.footprint TRUE"
          (rule "applyEqReverse" (formula "30") (term "0,1,1,0,0,1") (ifseqformula "9"))
          (rule "applyEqReverse" (formula "10") (term "0,0") (ifseqformula "9"))
          (rule "applyEqReverse" (formula "3") (term "0,0,0,1,0,0,0,1,0,0,0,0") (ifseqformula "9"))
@@ -2053,7 +2053,7 @@
             )
          )
       )
-      (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::$seq) in self.nodes.footprint FALSE"
+      (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::#seq) in self.nodes.footprint FALSE"
          (rule "orRight" (formula "26"))
          (rule "notRight" (formula "26"))
          (rule "notRight" (formula "27"))
@@ -2078,9 +2078,9 @@
 (branch "Case '<-'"
    (rule "eqTermCut" (formula "1") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(self,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
-   (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::$orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.dim.*) else ({})))] = self.nodes.seq"
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
+   (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::#nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::#orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.dim.*) else ({})))] = self.nodes.seq"
       (rule "applyEq" (formula "2") (term "0,1,1,0,0") (ifseqformula "1") (userinteraction))
       (rule "applyEq" (formula "2") (term "0,0,0,0,0,1,1,0,0,1,0") (ifseqformula "1") (userinteraction))
       (rule "applyEq" (formula "2") (term "0,0,0,0,1,0,0,1,0,1,0") (ifseqformula "1") (userinteraction))
@@ -3010,7 +3010,7 @@
          )
       )
    )
-   (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::$orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.dim.*) else ({})))] != self.nodes.seq"
+   (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::#nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::#orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.dim.*) else ({})))] != self.nodes.seq"
        (builtin "One Step Simplification" (formula "7"))
       (rule "true_left" (formula "7"))
       (rule "notLeft" (formula "1"))
@@ -3433,7 +3433,7 @@
           (builtin "One Step Simplification" (formula "7"))
          (rule "true_left" (formula "7"))
          (rule "ifthenelse_split" (formula "10") (term "0"))
-         (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::$seq) in self.nodes.footprint TRUE"
+         (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::#seq) in self.nodes.footprint TRUE"
             (rule "applyEqReverse" (formula "31") (term "0,1,0") (ifseqformula "11"))
             (rule "applyEqReverse" (formula "31") (term "0,1,1,0,0,1") (ifseqformula "11"))
             (rule "applyEqReverse" (formula "3") (term "0,0") (ifseqformula "11"))
@@ -3547,7 +3547,7 @@
                (rule "closeTrue" (formula "32"))
             )
          )
-         (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::$seq) in self.nodes.footprint FALSE"
+         (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::#seq) in self.nodes.footprint FALSE"
             (rule "orRight" (formula "27"))
             (rule "notRight" (formula "28"))
             (rule "notRight" (formula "28"))
@@ -3588,7 +3588,7 @@
           (builtin "One Step Simplification" (formula "6"))
          (rule "true_left" (formula "6"))
          (rule "ifthenelse_split" (formula "9") (term "0"))
-         (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::$seq) in self.nodes.footprint TRUE"
+         (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::#seq) in self.nodes.footprint TRUE"
             (rule "applyEqReverse" (formula "2") (term "0,0") (ifseqformula "10"))
             (rule "applyEqReverse" (formula "12") (term "0,0,0,0,1,1,0,0,0") (ifseqformula "10"))
             (rule "applyEqReverse" (formula "11") (term "0,0,0,1,0,1,0,0") (ifseqformula "10"))
@@ -3698,7 +3698,7 @@
                (rule "closeTrue" (formula "30"))
             )
          )
-         (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::$seq) in self.nodes.footprint FALSE"
+         (branch " !self.nodes.<created> = TRUE | !(self.nodes, java.util.Collection::#seq) in self.nodes.footprint FALSE"
             (rule "orRight" (formula "26"))
             (rule "notRight" (formula "27"))
             (rule "notRight" (formula "27"))

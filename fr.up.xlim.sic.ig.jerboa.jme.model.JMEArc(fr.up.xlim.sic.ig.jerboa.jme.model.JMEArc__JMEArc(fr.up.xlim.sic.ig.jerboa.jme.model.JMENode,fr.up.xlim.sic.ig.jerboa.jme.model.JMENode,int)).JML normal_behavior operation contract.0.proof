@@ -761,7 +761,7 @@
          (rule "applyEqReverse" (formula "2") (term "2,0") (ifseqformula "1"))
          (rule "hideAuxiliaryEq" (formula "1"))
          (rule "ifthenelse_split" (formula "1") (term "0"))
-         (branch "f_0 = JMEArc::$footprint & o_0 = j_1 TRUE"
+         (branch "f_0 = JMEArc::#footprint & o_0 = j_1 TRUE"
             (rule "andLeft" (formula "1"))
             (rule "applyEqReverse" (formula "4") (term "2,0") (ifseqformula "3"))
             (rule "hideAuxiliaryEq" (formula "3"))
@@ -801,7 +801,7 @@
             (rule "applyEq" (formula "1") (term "1,0") (ifseqformula "3"))
             (rule "close" (formula "30") (ifseqformula "1"))
          )
-         (branch "f_0 = JMEArc::$footprint & o_0 = j_1 FALSE"
+         (branch "f_0 = JMEArc::#footprint & o_0 = j_1 FALSE"
             (rule "applyEqReverse" (formula "2") (term "2,0") (ifseqformula "1"))
             (rule "hideAuxiliaryEq" (formula "1"))
             (rule "onlyCreatedObjectsAreReferencedFinal" (formula "23") (term "0") (ifseqformula "6") (ifseqformula "8"))

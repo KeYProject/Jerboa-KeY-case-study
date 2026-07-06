@@ -314,7 +314,7 @@
                   (rule "notRight" (formula "33"))
                   (rule "eqTermCut" (formula "39") (term "0,1,1,0,0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_0<<selectSK>> = result_getHooks.seq@anon_heap_getHooks"
                      (rule "applyEq" (formula "40") (term "0,1,1,0,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "40") (term "0,0,0,0,0,1,0,1,0") (ifseqformula "1") (userinteraction))
@@ -1190,7 +1190,7 @@
                   (rule "notRight" (formula "46"))
                   (rule "eqTermCut" (formula "47") (term "0,1,0,0,0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_0<<selectSK>> = result_getHooks.seq@anon_heap_getHooks"
                      (rule "applyEq" (formula "48") (term "0,1,0,0,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "48") (term "0,0,0,0,0,1,0,1,0") (ifseqformula "1") (userinteraction))
@@ -1198,7 +1198,7 @@
                      (rule "applyEq" (formula "48") (term "0,1,1,1,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "eqTermCut" (formula "41") (term "0,1,0,0,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                      (branch "Assume result_getHooks_0.seq@anon_heap_getHooks_0<<anonHeapFunction>> = result_getHooks.seq@anon_heap_getHooks"
                         (rule "applyEq" (formula "42") (term "0,1,0,0,0") (ifseqformula "41") (userinteraction))
                         (rule "applyEq" (formula "42") (term "0,0,0,0,0,1,0") (ifseqformula "41") (userinteraction))
@@ -8700,7 +8700,7 @@
                   (rule "notRight" (formula "50"))
                   (rule "eqTermCut" (formula "31") (term "0,1,0,0,0,1,0,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_0<<selectSK>> = result_getHooks.seq@anon_heap_getHooks"
                      (rule "applyEq" (formula "32") (term "0,1,0,0,0,1,0,0") (ifseqformula "31") (userinteraction))
                      (rule "applyEq" (formula "32") (term "0,0,0,0,0,1,0,1,0,0") (ifseqformula "31") (userinteraction))
@@ -8708,7 +8708,7 @@
                      (rule "applyEq" (formula "32") (term "0,1,1,1,0,1,0,0") (ifseqformula "31") (userinteraction))
                      (rule "eqTermCut" (formula "45") (term "0,1,0,0,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                      (branch "Assume result_getHooks_0.seq@anon_heap_getHooks_0<<anonHeapFunction>> = result_getHooks.seq@anon_heap_getHooks"
                         (rule "applyEq" (formula "46") (term "0,1,0,0,0") (ifseqformula "45") (userinteraction))
                         (rule "applyEq" (formula "46") (term "0,0,0,0,0,1,0") (ifseqformula "45") (userinteraction))
@@ -8718,9 +8718,9 @@
                         (rule "applyEq" (formula "32") (term "0,1,1,0,0,0,1") (ifseqformula "31") (userinteraction))
                         (rule "eqTermCut" (formula "32") (term "0,0,0,0,0,1,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
-                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                                                                     fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::#right),
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                         (branch "Assume java_util_Collection_seq_2<<selectSK>> = rule.right.nodes.seq"
                            (rule "applyEq" (formula "33") (term "0,0,0,0,0,1,1") (ifseqformula "32") (userinteraction))
                            (rule "applyEq" (formula "33") (term "0,1,1,0,0,1,1") (ifseqformula "32") (userinteraction))

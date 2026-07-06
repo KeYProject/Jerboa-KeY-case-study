@@ -1224,7 +1224,7 @@
                            (branch "Case 1"
                               (rule "eqTermCut" (formula "72") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_remove,
             newStack,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                               (branch "Assume newStack.seq@heapAfter_remove = newStack.seq@anon_heap_remove"
                                  (rule "applyEq" (formula "73") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                                  (rule "applyEq" (formula "73") (term "0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -1241,7 +1241,7 @@
                                              (branch "Case 1"
                                                 (rule "andRight" (formula "73") (userinteraction))
                                                 (branch "Case 1"
-                                                   (rule "eqTermCut" (formula "73") (term "0,1,1,0,0,0,0,1,0,1") (inst "s=select<[Seq]>(heap, visited, java.util.Collection::$seq)") (userinteraction))
+                                                   (rule "eqTermCut" (formula "73") (term "0,1,1,0,0,0,0,1,0,1") (inst "s=select<[Seq]>(heap, visited, java.util.Collection::#seq)") (userinteraction))
                                                    (branch "Assume visited.seq@heapAfter_remove = visited.seq"
                                                       (rule "applyEq" (formula "74") (term "0,1,1,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                                       (rule "applyEq" (formula "74") (term "0,0,1,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -29189,7 +29189,7 @@
                      (branch "Case 1"
                         (rule "eqTermCut" (formula "54") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             newStack,
-            java.util.Collection::$seq)") (userinteraction))
+            java.util.Collection::#seq)") (userinteraction))
                         (branch "Assume newStack.seq@heapAfter_contains = newStack.seq@anon_heap_LOOP_0"
                            (rule "applyEq" (formula "55") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                            (rule "applyEq" (formula "55") (term "0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -29205,7 +29205,7 @@
                                        (rule "andRight" (formula "55") (userinteraction))
                                        (branch "Case 1"
                                           (rule "applyEq" (formula "55") (term "0,0,1,0,1,1,0,1") (ifseqformula "1") (userinteraction))
-                                          (rule "eqTermCut" (formula "55") (term "0,0,1,0,0,0,1,0,1") (inst "s=select<[Seq]>(heap, visited, java.util.Collection::$seq)") (userinteraction))
+                                          (rule "eqTermCut" (formula "55") (term "0,0,1,0,0,0,1,0,1") (inst "s=select<[Seq]>(heap, visited, java.util.Collection::#seq)") (userinteraction))
                                           (branch "Assume visited.seq@heapAfter_contains = visited.seq"
                                              (rule "applyEq" (formula "56") (term "0,0,1,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
                                              (rule "applyEq" (formula "56") (term "0,1,1,0,0,0,0,1,0,1") (ifseqformula "1") (userinteraction))
@@ -53783,12 +53783,12 @@
             (branch "Case 1"
                (rule "eqTermCut" (formula "38") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             newStack,
-            java.util.Collection::$seq)") (userinteraction))
-               (branch "Assume newStack.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = newStack.seq@anon_heap_LOOP_0"
+            java.util.Collection::#seq)") (userinteraction))
+               (branch "Assume newStack.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = newStack.seq@anon_heap_LOOP_0"
                   (rule "applyEq" (formula "39") (term "0,1,1,0,0,1") (ifseqformula "1") (userinteraction))
                   (rule "applyEq" (formula "39") (term "0,1,1,0,0,1,0,1") (ifseqformula "1") (userinteraction))
-                  (rule "eqTermCut" (formula "39") (term "0,1,1,0,0,0,1,1,0,1") (inst "s=select<[Seq]>(heap, visited, java.util.Collection::$seq)") (userinteraction))
-                  (branch "Assume visited.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq"
+                  (rule "eqTermCut" (formula "39") (term "0,1,1,0,0,0,1,1,0,1") (inst "s=select<[Seq]>(heap, visited, java.util.Collection::#seq)") (userinteraction))
+                  (branch "Assume visited.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] = visited.seq"
                      (rule "applyEq" (formula "40") (term "0,0,1,0,0,1,1,0,1") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "40") (term "0,1,1,0,0,0,1,1,0,1") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "40") (term "0,1,1,0,0,1,1,0,1") (ifseqformula "2") (userinteraction))
@@ -57156,7 +57156,7 @@
                         )
                      )
                   )
-                  (branch "Assume visited.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq"
+                  (branch "Assume visited.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != visited.seq"
                      (rule "replaceKnownSelect_taclet10_2" (formula "2") (term "0"))
                      (rule "replaceKnownAuxiliaryConstant_taclet10_3" (formula "2") (term "0"))
                       (builtin "One Step Simplification" (formula "2"))
@@ -57167,7 +57167,7 @@
                      (rule "closeFalse" (formula "1"))
                   )
                )
-               (branch "Assume newStack.seq@heapAfter_size[anon({(newStack, java.util.Collection::$seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != newStack.seq@anon_heap_LOOP_0"
+               (branch "Assume newStack.seq@heapAfter_size[anon({(newStack, java.util.Collection::#seq)}, anon_heap_LOOP_0<<anonHeapFunction>>)] != newStack.seq@anon_heap_LOOP_0"
                   (rule "replaceKnownSelect_taclet10_2" (formula "1") (term "0,0"))
                   (rule "replaceKnownAuxiliaryConstant_taclet10_3" (formula "1") (term "0,0"))
                    (builtin "One Step Simplification" (formula "1"))

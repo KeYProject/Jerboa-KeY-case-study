@@ -841,13 +841,13 @@
                            (rule "commute_and" (formula "1") (term "1,0,0,0,0"))
                            (rule "commute_and" (formula "1") (term "0,0,1,0"))
                            (rule "orLeft" (formula "1"))
-                           (branch " ov_0 = graph & fv_0 = JMEGraph::$footprint | ov_0 = graph & fv_0 = JMEGraph::$isleft | fv_0 = JMEGraph::$owner & ov_0 = graph | fv_0 = Collection::$seq & ov_0 = graph.arcs | fv_0 = Collection::$seq & ov_0 = graph.nodes | exists int i_0; ( (ov_0, fv_0) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)graph.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + graph.arcs.seq.length)"
+                           (branch " ov_0 = graph & fv_0 = JMEGraph::#footprint | ov_0 = graph & fv_0 = JMEGraph::#isleft | fv_0 = JMEGraph::#owner & ov_0 = graph | fv_0 = Collection::#seq & ov_0 = graph.arcs | fv_0 = Collection::#seq & ov_0 = graph.nodes | exists int i_0; ( (ov_0, fv_0) in (fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc)graph.arcs.seq[i_0].footprint & i_0 >= 0 & i_0 <= -1 + graph.arcs.seq.length)"
                               (rule "orLeft" (formula "1"))
-                              (branch " ov_0 = graph & fv_0 = JMEGraph::$footprint | ov_0 = graph & fv_0 = JMEGraph::$isleft | fv_0 = JMEGraph::$owner & ov_0 = graph | fv_0 = Collection::$seq & ov_0 = graph.arcs | fv_0 = Collection::$seq & ov_0 = graph.nodes"
+                              (branch " ov_0 = graph & fv_0 = JMEGraph::#footprint | ov_0 = graph & fv_0 = JMEGraph::#isleft | fv_0 = JMEGraph::#owner & ov_0 = graph | fv_0 = Collection::#seq & ov_0 = graph.arcs | fv_0 = Collection::#seq & ov_0 = graph.nodes"
                                  (rule "orLeft" (formula "1"))
-                                 (branch " ov_0 = graph & fv_0 = JMEGraph::$footprint | ov_0 = graph & fv_0 = JMEGraph::$isleft | fv_0 = JMEGraph::$owner & ov_0 = graph | fv_0 = Collection::$seq & ov_0 = graph.arcs"
+                                 (branch " ov_0 = graph & fv_0 = JMEGraph::#footprint | ov_0 = graph & fv_0 = JMEGraph::#isleft | fv_0 = JMEGraph::#owner & ov_0 = graph | fv_0 = Collection::#seq & ov_0 = graph.arcs"
                                     (rule "orLeft" (formula "1"))
-                                    (branch " ov_0 = graph & fv_0 = JMEGraph::$footprint | ov_0 = graph & fv_0 = JMEGraph::$isleft | fv_0 = JMEGraph::$owner & ov_0 = graph"
+                                    (branch " ov_0 = graph & fv_0 = JMEGraph::#footprint | ov_0 = graph & fv_0 = JMEGraph::#isleft | fv_0 = JMEGraph::#owner & ov_0 = graph"
                                        (rule "commute_and" (formula "1") (term "0,0"))
                                        (rule "commute_and" (formula "1") (term "1,0"))
                                        (rule "cnf_rightDist" (formula "1") (term "0"))
@@ -861,7 +861,7 @@
                                        (rule "commute_or" (formula "1") (term "1,0,0"))
                                        (rule "commute_and_2" (formula "1") (term "0"))
                                        (rule "orLeft" (formula "1"))
-                                       (branch " ( fv_0 = JMEGraph::$footprint | fv_0 = JMEGraph::$isleft) & ( ov_0 = graph & (fv_0 = JMEGraph::$footprint | ov_0 = graph)) & (fv_0 = JMEGraph::$isleft | ov_0 = graph)"
+                                       (branch " ( fv_0 = JMEGraph::#footprint | fv_0 = JMEGraph::#isleft) & ( ov_0 = graph & (fv_0 = JMEGraph::#footprint | ov_0 = graph)) & (fv_0 = JMEGraph::#isleft | ov_0 = graph)"
                                           (rule "andLeft" (formula "1"))
                                           (rule "andLeft" (formula "1"))
                                           (rule "andLeft" (formula "2"))
@@ -875,13 +875,13 @@
                                           (rule "applyEq" (formula "39") (term "1,0") (ifseqformula "2"))
                                           (rule "close" (formula "39") (ifseqformula "8"))
                                        )
-                                       (branch "fv_0 = JMEGraph::$owner & ov_0 = graph"
+                                       (branch "fv_0 = JMEGraph::#owner & ov_0 = graph"
                                           (rule "andLeft" (formula "1"))
                                           (rule "applyEq" (formula "40") (term "1,0") (ifseqformula "2"))
                                           (rule "close" (formula "40") (ifseqformula "8"))
                                        )
                                     )
-                                    (branch "fv_0 = Collection::$seq & ov_0 = graph.arcs"
+                                    (branch "fv_0 = Collection::#seq & ov_0 = graph.arcs"
                                        (rule "andLeft" (formula "1"))
                                        (rule "applyEq" (formula "3") (term "1") (ifseqformula "1"))
                                        (rule "applyEq" (formula "39") (term "0") (ifseqformula "2"))
@@ -892,7 +892,7 @@
                                        (rule "close" (formula "39") (ifseqformula "8"))
                                     )
                                  )
-                                 (branch "fv_0 = Collection::$seq & ov_0 = graph.nodes"
+                                 (branch "fv_0 = Collection::#seq & ov_0 = graph.nodes"
                                     (rule "andLeft" (formula "1"))
                                     (rule "applyEq" (formula "3") (term "0") (ifseqformula "2"))
                                     (rule "applyEq" (formula "40") (term "1,0") (ifseqformula "2"))
@@ -2106,8 +2106,8 @@
                          (builtin "One Step Simplification" (formula "65") (userinteraction))
                         (rule "eqTermCut" (formula "55") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                         (branch "Assume java_util_Collection_seq_3<<selectSK>> = graph.nodes.seq"
                            (rule "applyEq" (formula "56") (term "0,0") (ifseqformula "55") (userinteraction))
                            (rule "Class_invariant_axiom_for_fr_up_xlim_sic_ig_jerboa_jme_model_JMEGraph" (formula "20") (inst "i_0=i_0") (inst "i=i_2") (inst "j=j") (inst "i_1=i_1") (ifseqformula "64") (userinteraction))
@@ -6423,7 +6423,7 @@
                                                     (builtin "One Step Simplification" (formula "40"))
                                                    (rule "true_left" (formula "40"))
                                                    (rule "cut_direct" (formula "73") (term "0,0,0"))
-                                                   (branch "CUT: (self_0, Map::$key_seq) in result_get.(fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::footprint) TRUE"
+                                                   (branch "CUT: (self_0, Map::#key_seq) in result_get.(fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::footprint) TRUE"
                                                        (builtin "One Step Simplification" (formula "74"))
                                                       (rule "true_left" (formula "74"))
                                                       (rule "allLeft" (formula "19") (inst "t=i_0"))
@@ -6444,7 +6444,7 @@
                                                        (builtin "One Step Simplification" (formula "73") (ifInst ""  (formula "19")))
                                                       (rule "closeFalse" (formula "73"))
                                                    )
-                                                   (branch "CUT: (self_0, Map::$key_seq) in result_get.(fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::footprint) FALSE"
+                                                   (branch "CUT: (self_0, Map::#key_seq) in result_get.(fr.up.xlim.sic.ig.jerboa.jme.model.JMENode::footprint) FALSE"
                                                        (builtin "One Step Simplification" (formula "73"))
                                                       (rule "allLeft" (formula "19") (inst "t=i_0"))
                                                       (rule "inEqSimp_commuteGeq" (formula "19") (term "1"))
@@ -12778,8 +12778,8 @@
                                        (branch "Case 1"
                                           (rule "eqTermCut" (formula "94") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                           (branch "Assume graph.nodes.seq@heapAfter_JMERuleError = graph.nodes.seq"
                                              (rule "applyEq" (formula "95") (term "0,1,1,0,0") (ifseqformula "1") (userinteraction))
                                              (rule "applyEq" (formula "95") (term "0,1,1,0,0,1,0") (ifseqformula "1") (userinteraction))
@@ -12792,8 +12792,8 @@
                                                 (rule "andLeft" (formula "71"))
                                                 (rule "eqTermCut" (formula "66") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                 (branch "Assume java_util_Collection_seq_3<<selectSK>> = graph.nodes.seq"
                                                    (rule "applyEq" (formula "67") (term "0,0") (ifseqformula "66") (userinteraction))
                                                    (rule "Class_invariant_axiom_for_fr_up_xlim_sic_ig_jerboa_jme_model_JMEGraph" (formula "25") (inst "i_0=i_0") (inst "i=i_2") (inst "j=j_1") (inst "i_1=i_1") (ifseqformula "97") (userinteraction))
@@ -13081,8 +13081,8 @@
                                                       (rule "ineffectiveCast2" (formula "75") (term "0") (ifseqformula "28") (userinteraction))
                                                       (rule "eqTermCut" (formula "11") (term "0,0,1,0,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                       (branch "Assume java_util_Collection_seq_2<<selectSK>> = graph.nodes.seq"
                                                          (rule "applyEq" (formula "12") (term "0,0,1,0,0,1,0") (ifseqformula "11") (userinteraction))
                                                          (rule "allLeft" (formula "12") (inst "t=i_1") (userinteraction))
@@ -18879,7 +18879,7 @@
                                                           (builtin "One Step Simplification" (formula "87"))
                                                          (rule "true_left" (formula "87"))
                                                          (rule "ifthenelse_split" (formula "17") (term "0"))
-                                                         (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                         (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                             (rule "andLeft" (formula "17"))
                                                             (rule "andLeft" (formula "17"))
                                                             (rule "andLeft" (formula "17"))
@@ -18899,7 +18899,7 @@
                                                             (rule "applyEq" (formula "15") (term "1,0") (ifseqformula "17"))
                                                             (rule "close" (formula "124") (ifseqformula "15"))
                                                          )
-                                                         (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                         (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                             (rule "close" (formula "129") (ifseqformula "17"))
                                                          )
                                                       )
@@ -19559,7 +19559,7 @@
                                                              (builtin "One Step Simplification" (formula "84"))
                                                             (rule "true_left" (formula "84"))
                                                             (rule "ifthenelse_split" (formula "14") (term "0"))
-                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                (rule "andLeft" (formula "14"))
                                                                (rule "andLeft" (formula "14"))
                                                                (rule "andLeft" (formula "14"))
@@ -19580,7 +19580,7 @@
                                                                (rule "applyEq" (formula "12") (term "1,0") (ifseqformula "14"))
                                                                (rule "close" (formula "122") (ifseqformula "12"))
                                                             )
-                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                (rule "close" (formula "127") (ifseqformula "14"))
                                                             )
                                                          )
@@ -19630,7 +19630,7 @@
                                                                 (builtin "One Step Simplification" (formula "84"))
                                                                (rule "true_left" (formula "84"))
                                                                (rule "ifthenelse_split" (formula "14") (term "0"))
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                   (rule "andLeft" (formula "14"))
                                                                   (rule "andLeft" (formula "14"))
                                                                   (rule "andLeft" (formula "14"))
@@ -19651,7 +19651,7 @@
                                                                   (rule "applyEq" (formula "12") (term "1,0") (ifseqformula "14"))
                                                                   (rule "close" (formula "123") (ifseqformula "12"))
                                                                )
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                   (rule "close" (formula "128") (ifseqformula "14"))
                                                                )
                                                             )
@@ -19666,7 +19666,7 @@
                                                                 (builtin "One Step Simplification" (formula "83"))
                                                                (rule "true_left" (formula "83"))
                                                                (rule "ifthenelse_split" (formula "14") (term "0"))
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                   (rule "andLeft" (formula "14"))
                                                                   (rule "andLeft" (formula "14"))
                                                                   (rule "andLeft" (formula "14"))
@@ -19687,7 +19687,7 @@
                                                                   (rule "applyEq" (formula "12") (term "1,0") (ifseqformula "14"))
                                                                   (rule "close" (formula "123") (ifseqformula "12"))
                                                                )
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                   (rule "close" (formula "128") (ifseqformula "14"))
                                                                )
                                                             )
@@ -20328,7 +20328,7 @@
                                                                 (builtin "One Step Simplification" (formula "85"))
                                                                (rule "true_left" (formula "85"))
                                                                (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                   (rule "andLeft" (formula "15"))
                                                                   (rule "andLeft" (formula "15"))
                                                                   (rule "andLeft" (formula "15"))
@@ -20348,7 +20348,7 @@
                                                                   (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                   (rule "close" (formula "123") (ifseqformula "13"))
                                                                )
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                   (rule "close" (formula "128") (ifseqformula "15"))
                                                                )
                                                             )
@@ -20431,7 +20431,7 @@
                                                                    (builtin "One Step Simplification" (formula "85"))
                                                                   (rule "true_left" (formula "85"))
                                                                   (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
@@ -20451,7 +20451,7 @@
                                                                      (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                      (rule "close" (formula "124") (ifseqformula "13"))
                                                                   )
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                      (rule "close" (formula "129") (ifseqformula "15"))
                                                                   )
                                                                )
@@ -20466,7 +20466,7 @@
                                                                    (builtin "One Step Simplification" (formula "84"))
                                                                   (rule "true_left" (formula "84"))
                                                                   (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
@@ -20486,7 +20486,7 @@
                                                                      (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                      (rule "close" (formula "124") (ifseqformula "13"))
                                                                   )
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                      (rule "close" (formula "129") (ifseqformula "15"))
                                                                   )
                                                                )
@@ -20548,7 +20548,7 @@
                                                                       (builtin "One Step Simplification" (formula "85"))
                                                                      (rule "true_left" (formula "85"))
                                                                      (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
@@ -20568,7 +20568,7 @@
                                                                         (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                         (rule "close" (formula "124") (ifseqformula "13"))
                                                                      )
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                         (rule "close" (formula "129") (ifseqformula "15"))
                                                                      )
                                                                   )
@@ -20605,7 +20605,7 @@
                                                                       (builtin "One Step Simplification" (formula "84"))
                                                                      (rule "true_left" (formula "84"))
                                                                      (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
@@ -20626,7 +20626,7 @@
                                                                         (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                         (rule "close" (formula "124") (ifseqformula "13"))
                                                                      )
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                         (rule "close" (formula "129") (ifseqformula "15"))
                                                                      )
                                                                   )
@@ -20645,7 +20645,7 @@
                                                                       (builtin "One Step Simplification" (formula "83"))
                                                                      (rule "true_left" (formula "83"))
                                                                      (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
@@ -20664,7 +20664,7 @@
                                                                         (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                         (rule "close" (formula "123") (ifseqformula "13"))
                                                                      )
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                         (rule "close" (formula "128") (ifseqformula "15"))
                                                                      )
                                                                   )
@@ -21402,7 +21402,7 @@
                                                              (builtin "One Step Simplification" (formula "87"))
                                                             (rule "true_left" (formula "87"))
                                                             (rule "ifthenelse_split" (formula "17") (term "0"))
-                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                (rule "andLeft" (formula "17"))
                                                                (rule "andLeft" (formula "17"))
                                                                (rule "andLeft" (formula "17"))
@@ -21423,7 +21423,7 @@
                                                                (rule "applyEq" (formula "15") (term "1,0") (ifseqformula "17"))
                                                                (rule "close" (formula "125") (ifseqformula "15"))
                                                             )
-                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                (rule "close" (formula "130") (ifseqformula "17"))
                                                             )
                                                          )
@@ -21437,7 +21437,7 @@
                                                              (builtin "One Step Simplification" (formula "88"))
                                                             (rule "true_left" (formula "88"))
                                                             (rule "ifthenelse_split" (formula "17") (term "0"))
-                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                (rule "andLeft" (formula "17"))
                                                                (rule "andLeft" (formula "17"))
                                                                (rule "andLeft" (formula "17"))
@@ -21458,7 +21458,7 @@
                                                                (rule "applyEq" (formula "15") (term "1,0") (ifseqformula "17"))
                                                                (rule "close" (formula "127") (ifseqformula "15"))
                                                             )
-                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                            (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                (rule "close" (formula "132") (ifseqformula "17"))
                                                             )
                                                          )
@@ -22125,7 +22125,7 @@
                                                                 (builtin "One Step Simplification" (formula "84"))
                                                                (rule "true_left" (formula "84"))
                                                                (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                   (rule "andLeft" (formula "15"))
                                                                   (rule "andLeft" (formula "15"))
                                                                   (rule "andLeft" (formula "15"))
@@ -22145,7 +22145,7 @@
                                                                   (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                   (rule "close" (formula "123") (ifseqformula "13"))
                                                                )
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                   (rule "close" (formula "128") (ifseqformula "15"))
                                                                )
                                                             )
@@ -22159,7 +22159,7 @@
                                                                 (builtin "One Step Simplification" (formula "85"))
                                                                (rule "true_left" (formula "85"))
                                                                (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                   (rule "andLeft" (formula "15"))
                                                                   (rule "andLeft" (formula "15"))
                                                                   (rule "andLeft" (formula "15"))
@@ -22179,7 +22179,7 @@
                                                                   (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                   (rule "close" (formula "125") (ifseqformula "13"))
                                                                )
-                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                               (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                   (rule "close" (formula "130") (ifseqformula "15"))
                                                                )
                                                             )
@@ -22242,7 +22242,7 @@
                                                                    (builtin "One Step Simplification" (formula "84"))
                                                                   (rule "true_left" (formula "84"))
                                                                   (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
@@ -22261,7 +22261,7 @@
                                                                      (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                      (rule "close" (formula "124") (ifseqformula "13"))
                                                                   )
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                      (rule "close" (formula "129") (ifseqformula "15"))
                                                                   )
                                                                )
@@ -22276,7 +22276,7 @@
                                                                    (builtin "One Step Simplification" (formula "83"))
                                                                   (rule "true_left" (formula "83"))
                                                                   (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
@@ -22296,7 +22296,7 @@
                                                                      (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                      (rule "close" (formula "124") (ifseqformula "13"))
                                                                   )
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                      (rule "close" (formula "129") (ifseqformula "15"))
                                                                   )
                                                                )
@@ -22317,7 +22317,7 @@
                                                                    (builtin "One Step Simplification" (formula "85"))
                                                                   (rule "true_left" (formula "85"))
                                                                   (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
@@ -22337,7 +22337,7 @@
                                                                      (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                      (rule "close" (formula "126") (ifseqformula "13"))
                                                                   )
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                      (rule "close" (formula "131") (ifseqformula "15"))
                                                                   )
                                                                )
@@ -22352,7 +22352,7 @@
                                                                    (builtin "One Step Simplification" (formula "84"))
                                                                   (rule "true_left" (formula "84"))
                                                                   (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
@@ -22373,7 +22373,7 @@
                                                                      (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                      (rule "close" (formula "126") (ifseqformula "13"))
                                                                   )
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                      (rule "close" (formula "131") (ifseqformula "15"))
                                                                   )
                                                                )
@@ -23021,7 +23021,7 @@
                                                                    (builtin "One Step Simplification" (formula "85"))
                                                                   (rule "true_left" (formula "85"))
                                                                   (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
@@ -23041,7 +23041,7 @@
                                                                      (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                      (rule "close" (formula "124") (ifseqformula "13"))
                                                                   )
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                      (rule "close" (formula "129") (ifseqformula "15"))
                                                                   )
                                                                )
@@ -23055,7 +23055,7 @@
                                                                    (builtin "One Step Simplification" (formula "86"))
                                                                   (rule "true_left" (formula "86"))
                                                                   (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
                                                                      (rule "andLeft" (formula "15"))
@@ -23075,7 +23075,7 @@
                                                                      (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                      (rule "close" (formula "126") (ifseqformula "13"))
                                                                   )
-                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                  (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                      (rule "close" (formula "131") (ifseqformula "15"))
                                                                   )
                                                                )
@@ -23171,7 +23171,7 @@
                                                                       (builtin "One Step Simplification" (formula "85"))
                                                                      (rule "true_left" (formula "85"))
                                                                      (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
@@ -23191,7 +23191,7 @@
                                                                         (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                         (rule "close" (formula "125") (ifseqformula "13"))
                                                                      )
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                         (rule "close" (formula "130") (ifseqformula "15"))
                                                                      )
                                                                   )
@@ -23206,7 +23206,7 @@
                                                                       (builtin "One Step Simplification" (formula "84"))
                                                                      (rule "true_left" (formula "84"))
                                                                      (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
@@ -23225,7 +23225,7 @@
                                                                         (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                         (rule "close" (formula "125") (ifseqformula "13"))
                                                                      )
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                         (rule "close" (formula "130") (ifseqformula "15"))
                                                                      )
                                                                   )
@@ -23246,7 +23246,7 @@
                                                                       (builtin "One Step Simplification" (formula "86"))
                                                                      (rule "true_left" (formula "86"))
                                                                      (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
@@ -23266,7 +23266,7 @@
                                                                         (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                         (rule "close" (formula "127") (ifseqformula "13"))
                                                                      )
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                         (rule "close" (formula "132") (ifseqformula "15"))
                                                                      )
                                                                   )
@@ -23281,7 +23281,7 @@
                                                                       (builtin "One Step Simplification" (formula "85"))
                                                                      (rule "true_left" (formula "85"))
                                                                      (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
                                                                         (rule "andLeft" (formula "15"))
@@ -23302,7 +23302,7 @@
                                                                         (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                         (rule "close" (formula "127") (ifseqformula "13"))
                                                                      )
-                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                     (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                         (rule "close" (formula "132") (ifseqformula "15"))
                                                                      )
                                                                   )
@@ -23377,7 +23377,7 @@
                                                                          (builtin "One Step Simplification" (formula "85"))
                                                                         (rule "true_left" (formula "85"))
                                                                         (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
@@ -23398,7 +23398,7 @@
                                                                            (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                            (rule "close" (formula "125") (ifseqformula "13"))
                                                                         )
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                            (rule "close" (formula "130") (ifseqformula "15"))
                                                                         )
                                                                      )
@@ -23435,7 +23435,7 @@
                                                                          (builtin "One Step Simplification" (formula "84"))
                                                                         (rule "true_left" (formula "84"))
                                                                         (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
@@ -23456,7 +23456,7 @@
                                                                            (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                            (rule "close" (formula "125") (ifseqformula "13"))
                                                                         )
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                            (rule "close" (formula "130") (ifseqformula "15"))
                                                                         )
                                                                      )
@@ -23475,7 +23475,7 @@
                                                                          (builtin "One Step Simplification" (formula "83"))
                                                                         (rule "true_left" (formula "83"))
                                                                         (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
@@ -23494,7 +23494,7 @@
                                                                            (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                            (rule "close" (formula "124") (ifseqformula "13"))
                                                                         )
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                            (rule "close" (formula "129") (ifseqformula "15"))
                                                                         )
                                                                      )
@@ -23526,7 +23526,7 @@
                                                                          (builtin "One Step Simplification" (formula "86"))
                                                                         (rule "true_left" (formula "86"))
                                                                         (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
@@ -23547,7 +23547,7 @@
                                                                            (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                            (rule "close" (formula "127") (ifseqformula "13"))
                                                                         )
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                            (rule "close" (formula "132") (ifseqformula "15"))
                                                                         )
                                                                      )
@@ -23584,7 +23584,7 @@
                                                                          (builtin "One Step Simplification" (formula "85"))
                                                                         (rule "true_left" (formula "85"))
                                                                         (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
@@ -23605,7 +23605,7 @@
                                                                            (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                            (rule "close" (formula "127") (ifseqformula "13"))
                                                                         )
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                            (rule "close" (formula "132") (ifseqformula "15"))
                                                                         )
                                                                      )
@@ -23624,7 +23624,7 @@
                                                                          (builtin "One Step Simplification" (formula "84"))
                                                                         (rule "true_left" (formula "84"))
                                                                         (rule "ifthenelse_split" (formula "15") (term "0"))
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
                                                                            (rule "andLeft" (formula "15"))
@@ -23643,7 +23643,7 @@
                                                                            (rule "applyEq" (formula "13") (term "1,0") (ifseqformula "15"))
                                                                            (rule "close" (formula "126") (ifseqformula "13"))
                                                                         )
-                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                                                                        (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                                                                            (rule "close" (formula "131") (ifseqformula "15"))
                                                                         )
                                                                      )
@@ -23714,8 +23714,8 @@
                                      (builtin "One Step Simplification" (formula "79") (ifInst ""  (formula "72")) (ifInst ""  (formula "73")) (ifInst ""  (formula "78")) (ifInst ""  (formula "70")) (ifInst ""  (formula "72")) (ifInst ""  (formula "73")) (ifInst ""  (formula "78")) (ifInst ""  (formula "70")) (userinteraction))
                                     (rule "eqTermCut" (formula "63") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                     (branch "Assume java_util_Collection_seq_3<<selectSK>> = graph.nodes.seq"
                                        (rule "applyEq" (formula "64") (term "0,0") (ifseqformula "63") (userinteraction))
                                        (rule "Class_invariant_axiom_for_fr_up_xlim_sic_ig_jerboa_jme_model_JMEGraph" (formula "24") (inst "i_0=i_0") (inst "i=i_2") (inst "j=j_1") (inst "i_1=i_1") (ifseqformula "78") (userinteraction))
@@ -30439,13 +30439,13 @@
                                                             (branch "Assume j_0 = i_0"
                                                                (rule "eqTermCut" (formula "91") (term "0,0,1,1") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                (branch "Assume graph.nodes.seq@heapAfter_put = graph.nodes.seq"
                                                                   (rule "eqTermCut" (formula "68") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                                                   (branch "Assume java_util_Collection_seq_3<<selectSK>> = graph.nodes.seq"
                                                                      (rule "applyEq" (formula "69") (term "0,0") (ifseqformula "68") (userinteraction))
                                                                      (rule "applyEq" (formula "93") (term "0,0,1,1") (ifseqformula "1") (userinteraction))
@@ -42020,8 +42020,8 @@
                                         (builtin "One Step Simplification" (formula "79") (ifInst ""  (formula "67")) (ifInst ""  (formula "70")) (ifInst ""  (formula "70")) (userinteraction))
                                        (rule "eqTermCut" (formula "62") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                                        (branch "Assume java_util_Collection_seq_3<<selectSK>> = graph.nodes.seq"
                                           (rule "applyEq" (formula "63") (term "0,0") (ifseqformula "62") (userinteraction))
                                           (rule "Class_invariant_axiom_for_fr_up_xlim_sic_ig_jerboa_jme_model_JMEGraph" (formula "23") (inst "i_0=i_0") (inst "i=i_2") (inst "j=j") (inst "i_1=i_1") (ifseqformula "78") (userinteraction))
@@ -42306,7 +42306,7 @@
                                                    (rule "castedGetAny" (formula "3") (term "0") (userinteraction))
                                                    (rule "eqTermCut" (formula "2") (term "0,1") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             self_0,
-            java.util.Map::$key_seq)") (userinteraction))
+            java.util.Map::#key_seq)") (userinteraction))
                                                    (branch "Assume self_0.key_seq@heapAfter_containsKey = self_0.key_seq@anon_heap_LOOP_0"
                                                       (rule "applyEq" (formula "4") (term "0,0") (ifseqformula "2") (userinteraction))
                                                       (rule "applyEq" (formula "3") (term "0,1") (ifseqformula "2") (userinteraction))
@@ -47081,8 +47081,8 @@
                                (builtin "One Step Simplification" (formula "67") (userinteraction))
                               (rule "eqTermCut" (formula "56") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                               (branch "Assume java_util_Collection_seq_3<<selectSK>> = graph.nodes.seq"
                                  (rule "applyEq" (formula "57") (term "0,0") (ifseqformula "56") (userinteraction))
                                  (rule "Class_invariant_axiom_for_fr_up_xlim_sic_ig_jerboa_jme_model_JMEGraph" (formula "21") (inst "i_0=i_0") (inst "i=i_2") (inst "j=j") (inst "i_1=i_1") (ifseqformula "66") (userinteraction))
@@ -51962,8 +51962,8 @@
                       (builtin "One Step Simplification" (formula "57") (ifInst ""  (formula "58")) (userinteraction))
                      (rule "eqTermCut" (formula "55") (term "0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                      (branch "Assume java_util_Collection_seq_3<<selectSK>> = graph.nodes.seq"
                         (rule "applyEq" (formula "56") (term "0,0") (ifseqformula "55") (userinteraction))
                         (rule "Class_invariant_axiom_for_fr_up_xlim_sic_ig_jerboa_jme_model_JMEGraph" (formula "20") (inst "i_0=i_0") (inst "i=i_2") (inst "j=j") (inst "i_1=i_1") (ifseqformula "65") (userinteraction))
@@ -55624,9 +55624,9 @@
                   (branch "Case 1"
                      (rule "eqTermCut" (formula "54") (term "0,1,1,0,0,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
-                     (branch "Assume graph.nodes.seq@heapAfter_size[anon( {(self_0, Map::$key_seq)} cup {(self_0, Map::$value_seq)})] = graph.nodes.seq"
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
+                     (branch "Assume graph.nodes.seq@heapAfter_size[anon( {(self_0, Map::#key_seq)} cup {(self_0, Map::#value_seq)})] = graph.nodes.seq"
                         (rule "applyEq" (formula "55") (term "0,0,1,1,0,1,0,0") (ifseqformula "1") (userinteraction))
                         (rule "applyEq" (formula "55") (term "0,0,0,1,0,1,0,0") (ifseqformula "1") (userinteraction))
                         (rule "applyEq" (formula "55") (term "0,1,1,0,0,1,0,0") (ifseqformula "1") (userinteraction))
@@ -55640,8 +55640,8 @@
                         (rule "andLeft" (formula "3"))
                         (rule "eqTermCut" (formula "11") (term "0,0,1,0,0,1,0") (inst "s=select<[Seq]>(heap,
             final<[java.util.List]>(graph,
-                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
-            java.util.Collection::$seq)") (userinteraction))
+                                  fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::#nodes),
+            java.util.Collection::#seq)") (userinteraction))
                         (branch "Assume java_util_Collection_seq_2<<selectSK>> = graph.nodes.seq"
                            (rule "applyEq" (formula "12") (term "0,0,1,0,0,1,0") (ifseqformula "11") (userinteraction))
                            (rule "allLeft" (formula "12") (inst "t=a_0") (userinteraction))
@@ -57359,8 +57359,8 @@
                                  (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Map_no_13" (formula "23") (inst "a=a_1") (inst "b=b_2") (ifseqformula "67") (userinteraction))
                                  (rule "eqTermCut" (formula "23") (term "0,1,1,0,0,0") (inst "s=select<[Seq]>(anon_heap_LOOP_0,
             self_0,
-            java.util.Map::$key_seq)") (userinteraction))
-                                 (branch "Assume self_0.key_seq@heapAfter_size[anon( {(self_0, Map::$key_seq)} cup {(self_0, Map::$value_seq)})] = self_0.key_seq@anon_heap_LOOP_0"
+            java.util.Map::#key_seq)") (userinteraction))
+                                 (branch "Assume self_0.key_seq@heapAfter_size[anon( {(self_0, Map::#key_seq)} cup {(self_0, Map::#value_seq)})] = self_0.key_seq@anon_heap_LOOP_0"
                                     (rule "applyEq" (formula "24") (term "0,1,1,0,0,0") (ifseqformula "23") (userinteraction))
                                     (rule "applyEq" (formula "24") (term "0,1,1,0,0,0,1,0,0") (ifseqformula "23") (userinteraction))
                                     (rule "applyEq" (formula "24") (term "0,0,1,0,1,0,0") (ifseqformula "23") (userinteraction))
@@ -59431,7 +59431,7 @@
                                        )
                                     )
                                  )
-                                 (branch "Assume self_0.key_seq@heapAfter_size[anon( {(self_0, Map::$key_seq)} cup {(self_0, Map::$value_seq)})] != self_0.key_seq@anon_heap_LOOP_0"
+                                 (branch "Assume self_0.key_seq@heapAfter_size[anon( {(self_0, Map::#key_seq)} cup {(self_0, Map::#value_seq)})] != self_0.key_seq@anon_heap_LOOP_0"
                                     (rule "typeEqDerived2" (formula "19") (term "0") (ifseqformula "16"))
                                     (rule "typeEqDerived2" (formula "15") (term "0") (ifseqformula "12"))
                                      (builtin "One Step Simplification" (formula "18"))
@@ -59451,7 +59451,7 @@
                            (rule "close" (formula "52") (ifseqformula "6"))
                         )
                      )
-                     (branch "Assume graph.nodes.seq@heapAfter_size[anon( {(self_0, Map::$key_seq)} cup {(self_0, Map::$value_seq)})] != graph.nodes.seq"
+                     (branch "Assume graph.nodes.seq@heapAfter_size[anon( {(self_0, Map::#key_seq)} cup {(self_0, Map::#value_seq)})] != graph.nodes.seq"
                         (rule "replaceKnownSelect_taclet1000_15" (formula "1") (term "0,0"))
                         (rule "replaceKnownSelect_taclet1000_15" (formula "55") (term "0,1,1,0,0,0"))
                         (rule "replaceKnownSelect_taclet1000_15" (formula "55") (term "0,1,1,0,0,1,0,0"))
@@ -61968,7 +61968,7 @@
                            (rule "commute_or_2" (formula "4") (term "0,0,0,0,0"))
                            (rule "commute_or" (formula "4") (term "0,0,0,0,0,0"))
                            (rule "ifthenelse_split" (formula "11") (term "0"))
-                           (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) TRUE"
+                           (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) TRUE"
                               (rule "andLeft" (formula "11"))
                               (rule "andLeft" (formula "11"))
                               (rule "andLeft" (formula "11"))
@@ -61989,7 +61989,7 @@
                               (rule "applyEq" (formula "3") (term "1,0") (ifseqformula "11"))
                               (rule "close" (formula "75") (ifseqformula "3"))
                            )
-                           (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::$key_seq | f_0 = Map::$value_seq) & (f_0 = Map::$key_seq | o_0 = self_0) & (f_0 = Map::$value_seq | o_0 = self_0) FALSE"
+                           (branch " !f_0 = java.lang.Object::#$created & o_0 = self_0 & (f_0 = Map::#key_seq | f_0 = Map::#value_seq) & (f_0 = Map::#key_seq | o_0 = self_0) & (f_0 = Map::#value_seq | o_0 = self_0) FALSE"
                               (rule "close" (formula "80") (ifseqformula "11"))
                            )
                         )

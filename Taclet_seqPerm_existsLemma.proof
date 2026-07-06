@@ -105,8 +105,8 @@
                     -> (\\exists int v_k;
                           ((  (leq(Z(0(#)), v_k)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
                             & lt(v_k, seqLen(s2))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
-                            & (  any::seqGet(s1, v_i)
-                               = any::seqGet(s2, v_k))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
+                            & (  seqGet<[any]>(s1, v_i)
+                               = seqGet<[any]>(s2, v_k))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
              & (\\forall int v_i;
                   ((   (  leq(Z(0(#)), v_i)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
                         & lt(v_i, seqLen(s1))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
@@ -114,9 +114,9 @@
                           ((   (  leq(Z(0(#)), v_j)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
                                 & lt(v_j, seqLen(s1))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
                             -> (  (v_i = v_j)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
-                                | (!(  any::seqGet(s1,
+                                | (!(  seqGet<[any]>(s1,
                                                    v_i)
-                                     = any::seqGet(s1,
+                                     = seqGet<[any]>(s1,
                                                    v_j))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
         -> (\\forall int v_k;
               ((   (  leq(Z(0(#)), v_k)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
@@ -124,8 +124,8 @@
                 -> (\\exists int v_i;
                       ((  (leq(Z(0(#)), v_i)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
                         & lt(v_i, seqLen(s1))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>
-                        & (  any::seqGet(s1, v_i)
-                           = any::seqGet(s2, v_k))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>") (inst "nv=nv") (userinteraction))
+                        & (  seqGet<[any]>(s1, v_i)
+                           = seqGet<[any]>(s2, v_k))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>))<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>)<<origin(\"User_Interaction @ node 3 (int_induction)\",\"[]\")>>") (inst "nv=nv") (userinteraction))
 (branch "Base Case"
    (rule "allRight" (formula "5") (inst "sk=v_k_0"))
    (rule "impRight" (formula "5"))
