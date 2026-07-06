@@ -83,8 +83,8 @@
 // 
 { 
     "class" : "de.uka.ilkd.key.proof.init.DependencyContractPO",
-    "contract" : "fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc[java.lang.Object::<inv>()].JML accessible clause.0",
-    "name" : "fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc[java.lang.Object::<inv>()].JML accessible clause.0"
+    "contract" : "fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc[java.lang.Object::$inv()].JML accessible clause.0",
+    "name" : "fr.up.xlim.sic.ig.jerboa.jme.model.JMEArc[java.lang.Object::$inv()].JML accessible clause.0"
  }
 
 \proof {

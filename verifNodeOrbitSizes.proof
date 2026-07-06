@@ -312,7 +312,7 @@
                   (rule "emptyModality" (formula "33") (term "1"))
                    (builtin "One Step Simplification" (formula "33") (userinteraction))
                   (rule "notRight" (formula "33"))
-                  (rule "eqTermCut" (formula "39") (term "0,1,1,0,0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                  (rule "eqTermCut" (formula "39") (term "0,1,1,0,0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_0<<selectSK>> = result_getHooks.seq@anon_heap_getHooks"
@@ -1188,7 +1188,7 @@
                   (rule "emptyModality" (formula "46") (term "1"))
                    (builtin "One Step Simplification" (formula "46") (userinteraction))
                   (rule "notRight" (formula "46"))
-                  (rule "eqTermCut" (formula "47") (term "0,1,0,0,0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                  (rule "eqTermCut" (formula "47") (term "0,1,0,0,0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_0<<selectSK>> = result_getHooks.seq@anon_heap_getHooks"
@@ -1196,7 +1196,7 @@
                      (rule "applyEq" (formula "48") (term "0,0,0,0,0,1,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "48") (term "0,0,0,1,0,1,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "48") (term "0,1,1,1,0,1,0") (ifseqformula "1") (userinteraction))
-                     (rule "eqTermCut" (formula "41") (term "0,1,0,0,0") (inst "s=Seq::select(anon_heap_getHooks,
+                     (rule "eqTermCut" (formula "41") (term "0,1,0,0,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                      (branch "Assume result_getHooks_0.seq@anon_heap_getHooks_0<<anonHeapFunction>> = result_getHooks.seq@anon_heap_getHooks"
@@ -2084,7 +2084,7 @@
                         (rule "notLeft" (formula "12"))
                         (rule "notLeft" (formula "11"))
                         (rule "notLeft" (formula "10"))
-                         (builtin "Use Dependency Contract" (formula "42") (ifInst ""  (formula "18") (term "0")) (ifInst ""  (formula "18")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                         (builtin "Use Dependency Contract" (formula "42") (ifInst ""  (formula "18") (term "0")) (ifInst ""  (formula "18")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                         (rule "wellFormedAnonEQ" (formula "35") (term "1,1,0,0") (ifseqformula "18"))
                         (rule "eqSymm" (formula "10"))
                         (rule "replace_known_right" (formula "44") (term "0,0,0,0,0") (ifseqformula "40"))
@@ -3847,7 +3847,7 @@
                                        (rule "returnUnfold" (formula "77") (term "1") (inst "#v0=j_3"))
                                        (rule "variableDeclarationAssign" (formula "77") (term "1"))
                                        (rule "variableDeclaration" (formula "77") (term "1") (newnames "j_3"))
-                                        (builtin "Use Dependency Contract" (formula "70") (term "1") (ifInst ""  (formula "13") (term "0")) (ifInst ""  (formula "13")) (contract "java.util.List[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                        (builtin "Use Dependency Contract" (formula "70") (term "1") (ifInst ""  (formula "13") (term "0")) (ifInst ""  (formula "13")) (contract "java.util.List[java.lang.Object::$inv()].JML accessible clause.0"))
                                        (rule "wellFormedAnonEQ" (formula "65") (term "1,1,0,0") (ifseqformula "13"))
                                        (rule "replace_known_right" (formula "65") (term "0,0,0,0,0") (ifseqformula "73"))
                                         (builtin "One Step Simplification" (formula "65") (ifInst ""  (formula "4")) (ifInst ""  (formula "4")) (ifInst ""  (formula "12")))
@@ -8698,7 +8698,7 @@
                   (rule "emptyModality" (formula "50") (term "1"))
                    (builtin "One Step Simplification" (formula "50") (userinteraction))
                   (rule "notRight" (formula "50"))
-                  (rule "eqTermCut" (formula "31") (term "0,1,0,0,0,1,0,0") (inst "s=Seq::select(anon_heap_getHooks,
+                  (rule "eqTermCut" (formula "31") (term "0,1,0,0,0,1,0,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_0<<selectSK>> = result_getHooks.seq@anon_heap_getHooks"
@@ -8706,7 +8706,7 @@
                      (rule "applyEq" (formula "32") (term "0,0,0,0,0,1,0,1,0,0") (ifseqformula "31") (userinteraction))
                      (rule "applyEq" (formula "32") (term "0,0,0,1,0,1,0,1,0,0") (ifseqformula "31") (userinteraction))
                      (rule "applyEq" (formula "32") (term "0,1,1,1,0,1,0,0") (ifseqformula "31") (userinteraction))
-                     (rule "eqTermCut" (formula "45") (term "0,1,0,0,0") (inst "s=Seq::select(anon_heap_getHooks,
+                     (rule "eqTermCut" (formula "45") (term "0,1,0,0,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                      (branch "Assume result_getHooks_0.seq@anon_heap_getHooks_0<<anonHeapFunction>> = result_getHooks.seq@anon_heap_getHooks"
@@ -8716,8 +8716,8 @@
                         (rule "applyEq" (formula "46") (term "0,1,1,1,0") (ifseqformula "45") (userinteraction))
                         (rule "applyEq" (formula "32") (term "0,0,0,0,0,0,1") (ifseqformula "31") (userinteraction))
                         (rule "applyEq" (formula "32") (term "0,1,1,0,0,0,1") (ifseqformula "31") (userinteraction))
-                        (rule "eqTermCut" (formula "32") (term "0,0,0,0,0,1,1") (inst "s=Seq::select(heap,
-            java.util.List::final(fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
+                        (rule "eqTermCut" (formula "32") (term "0,0,0,0,0,1,1") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))

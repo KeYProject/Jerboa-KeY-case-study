@@ -1887,8 +1887,8 @@
                   (rule "tryEmpty" (formula "30") (term "1"))
                   (rule "emptyModality" (formula "30") (term "1"))
                    (builtin "One Step Simplification" (formula "30") (ifInst ""  (formula "24")))
-                  (rule "eqTermCut" (formula "26") (term "0,1,0,0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
+                  (rule "eqTermCut" (formula "26") (term "0,1,0,0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$right),
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))
@@ -1897,8 +1897,8 @@
                      (rule "applyEq" (formula "27") (term "0,0,0,0,0,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "27") (term "0,0,1,0,0,0,1,0") (ifseqformula "1") (userinteraction))
                      (rule "applyEq" (formula "27") (term "0,1,1,0,1,0") (ifseqformula "1") (userinteraction))
-                     (rule "eqTermCut" (formula "28") (term "0,1,0,0,0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
+                     (rule "eqTermCut" (formula "28") (term "0,1,0,0,0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))
@@ -4243,7 +4243,7 @@
             )
             (branch "Pre (verifDuplicateNodeGraph)"
                 (builtin "One Step Simplification" (formula "19") (ifInst ""  (formula "14")) (ifInst ""  (formula "18")) (ifInst ""  (formula "18")))
-                (builtin "Use Dependency Contract" (formula "19") (term "0,0") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
+                (builtin "Use Dependency Contract" (formula "19") (term "0,0") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
                (rule "wellFormedAnonEQ" (formula "20") (term "0,0,1") (ifseqformula "12"))
                (rule "wellFormedAnonEQ" (formula "16") (term "1,1,0,0") (ifseqformula "12"))
                (rule "replace_known_left" (formula "20") (term "0,0,0,1") (ifseqformula "2"))

@@ -85,8 +85,8 @@
 // 
 { 
     "class" : "de.uka.ilkd.key.proof.init.DependencyContractPO",
-    "contract" : "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0",
-    "name" : "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0"
+    "contract" : "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0",
+    "name" : "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0"
  }
 
 \proof {

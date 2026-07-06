@@ -85,8 +85,8 @@
 // 
 { 
     "class" : "de.uka.ilkd.key.proof.init.DependencyContractPO",
-    "contract" : "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0",
-    "name" : "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"
+    "contract" : "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0",
+    "name" : "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"
  }
 
 \proof {
@@ -643,7 +643,7 @@
       (rule "andLeft" (formula "6"))
       (rule "andRight" (formula "10") (userinteraction))
       (branch "Case 1"
-          (builtin "Use Dependency Contract" (formula "10") (ifInst ""  (formula "6")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+          (builtin "Use Dependency Contract" (formula "10") (ifInst ""  (formula "6")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
          (rule "wellFormedAnon" (formula "9") (term "1,1,0,0,0"))
          (rule "replace_known_left" (formula "9") (term "1,1,1,0,0,0") (ifseqformula "2"))
           (builtin "One Step Simplification" (formula "9") (ifInst ""  (formula "1")) (ifInst ""  (formula "1")) (ifInst ""  (formula "6")) (ifInst ""  (formula "11")) (ifInst ""  (formula "6")))
@@ -1280,7 +1280,7 @@
          )
       )
       (branch "Case 2"
-          (builtin "Use Dependency Contract" (formula "10") (ifInst ""  (formula "7")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+          (builtin "Use Dependency Contract" (formula "10") (ifInst ""  (formula "7")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
          (rule "wellFormedAnon" (formula "9") (term "1,1,0,0,0"))
          (rule "replace_known_left" (formula "9") (term "1,1,1,0,0,0") (ifseqformula "2"))
           (builtin "One Step Simplification" (formula "9") (ifInst ""  (formula "1")) (ifInst ""  (formula "1")) (ifInst ""  (formula "7")) (ifInst ""  (formula "11")) (ifInst ""  (formula "7")))

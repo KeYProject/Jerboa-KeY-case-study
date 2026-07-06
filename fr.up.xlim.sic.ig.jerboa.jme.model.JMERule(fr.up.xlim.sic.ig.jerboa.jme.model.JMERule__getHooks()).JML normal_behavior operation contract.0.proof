@@ -2466,7 +2466,7 @@
             )
          )
          (branch "Case 2"
-             (builtin "Use Dependency Contract" (formula "22") (ifInst ""  (formula "8") (term "0")) (ifInst ""  (formula "8")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+             (builtin "Use Dependency Contract" (formula "22") (ifInst ""  (formula "8") (term "0")) (ifInst ""  (formula "8")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
             (rule "wellFormedAnonEQ" (formula "17") (term "1,1,0,0") (ifseqformula "8"))
             (rule "replace_known_left" (formula "17") (term "0,1,0,0") (ifseqformula "1"))
              (builtin "One Step Simplification" (formula "17") (ifInst ""  (formula "22")) (ifInst ""  (formula "2")) (ifInst ""  (formula "1")) (ifInst ""  (formula "7")) (ifInst ""  (formula "6")) (ifInst ""  (formula "23")) (ifInst ""  (formula "6")))

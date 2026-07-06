@@ -124,8 +124,8 @@
 (rule "castedGetAny" (formula "14") (term "0,0,1,1,0,0,1,0,0") (userinteraction))
 (rule "castedGetAny" (formula "14") (term "0,0,1,0,1,0,0") (userinteraction))
 (rule "castedGetAny" (formula "14") (term "0,2,0,1,1,0,0") (userinteraction))
-(rule "eqTermCut" (formula "14") (term "0,1,1,0,0,1") (inst "s=Seq::select(heap,
-            java.util.List::final(self,
+(rule "eqTermCut" (formula "14") (term "0,1,1,0,0,1") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(self,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
 (branch "Assume self.arcs.seq@heap[anon( allLocs setMinus {(self.arcs, java.util.Collection::$seq)} cup orbit.dim.*, anon_heap<<anonHeapFunction>>)] = self.arcs.seq"

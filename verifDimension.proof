@@ -595,9 +595,9 @@
                                         (builtin "Use Dependency Contract" (formula "38") (term "0") (ifInst ""  (formula "32") (term "0")) (ifInst ""  (formula "32")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::hasCorrectDimensionsNodes(int)].JML accessible clause.0"))
                                         (builtin "Use Dependency Contract" (formula "36") (term "1,1") (ifInst ""  (formula "27") (term "0")) (ifInst ""  (formula "27")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::hasCorrectDimensionsNodes(int)].JML accessible clause.0"))
                                         (builtin "Use Dependency Contract" (formula "37") (term "1,1") (ifInst ""  (formula "22") (term "0")) (ifInst ""  (formula "22")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::hasCorrectDimensionsNodes(int)].JML accessible clause.0"))
-                                        (builtin "Use Dependency Contract" (formula "36") (term "1,0") (ifInst ""  (formula "27") (term "0")) (ifInst ""  (formula "27")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                        (builtin "Use Dependency Contract" (formula "39") (term "1,1") (ifInst ""  (formula "22") (term "0")) (ifInst ""  (formula "22")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                        (builtin "Use Dependency Contract" (formula "40") (term "1,1") (ifInst ""  (formula "15") (term "0")) (ifInst ""  (formula "15")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                                        (builtin "Use Dependency Contract" (formula "36") (term "1,0") (ifInst ""  (formula "27") (term "0")) (ifInst ""  (formula "27")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                        (builtin "Use Dependency Contract" (formula "39") (term "1,1") (ifInst ""  (formula "22") (term "0")) (ifInst ""  (formula "22")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                        (builtin "Use Dependency Contract" (formula "40") (term "1,1") (ifInst ""  (formula "15") (term "0")) (ifInst ""  (formula "15")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                                        (rule "impLeft" (formula "41") (userinteraction))
                                        (branch "Case 1"
                                            (builtin "One Step Simplification" (formula "38"))
@@ -1255,9 +1255,9 @@
                                           (rule "notLeft" (formula "15"))
                                            (builtin "Use Dependency Contract" (formula "47") (term "0") (ifInst ""  (formula "38") (term "0")) (ifInst ""  (formula "38")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::hasCorrectDimensionsArcs(int)].JML accessible clause.0") (userinteraction))
                                            (builtin "Use Dependency Contract" (formula "42") (term "1,1") (ifInst ""  (formula "33") (term "0")) (ifInst ""  (formula "33")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::hasCorrectDimensionsArcs(int)].JML accessible clause.0") (userinteraction))
-                                           (builtin "Use Dependency Contract" (formula "42") (term "1,0") (ifInst ""  (formula "33") (term "0")) (ifInst ""  (formula "33")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                           (builtin "Use Dependency Contract" (formula "44") (term "1,1") (ifInst ""  (formula "28") (term "0")) (ifInst ""  (formula "28")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                           (builtin "Use Dependency Contract" (formula "45") (term "1,1") (ifInst ""  (formula "22") (term "0")) (ifInst ""  (formula "22")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                                           (builtin "Use Dependency Contract" (formula "42") (term "1,0") (ifInst ""  (formula "33") (term "0")) (ifInst ""  (formula "33")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                           (builtin "Use Dependency Contract" (formula "44") (term "1,1") (ifInst ""  (formula "28") (term "0")) (ifInst ""  (formula "28")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                           (builtin "Use Dependency Contract" (formula "45") (term "1,1") (ifInst ""  (formula "22") (term "0")) (ifInst ""  (formula "22")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                                           (rule "impLeft" (formula "46") (userinteraction))
                                           (branch "Case 1"
                                               (builtin "One Step Simplification" (formula "43") (ifInst ""  (formula "48")))
@@ -1710,9 +1710,9 @@
                                                    (rule "close" (formula "37") (ifseqformula "10"))
                                                 )
                                                 (branch "Case 2"
-                                                    (builtin "Use Dependency Contract" (formula "38") (ifInst ""  (formula "29") (term "0")) (ifInst ""  (formula "29")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                                    (builtin "Use Dependency Contract" (formula "38") (term "1,1") (ifInst ""  (formula "24") (term "0")) (ifInst ""  (formula "24")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                                    (builtin "Use Dependency Contract" (formula "39") (term "1,1") (ifInst ""  (formula "17") (term "0")) (ifInst ""  (formula "17")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                                                    (builtin "Use Dependency Contract" (formula "38") (ifInst ""  (formula "29") (term "0")) (ifInst ""  (formula "29")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                                    (builtin "Use Dependency Contract" (formula "38") (term "1,1") (ifInst ""  (formula "24") (term "0")) (ifInst ""  (formula "24")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                                    (builtin "Use Dependency Contract" (formula "39") (term "1,1") (ifInst ""  (formula "17") (term "0")) (ifInst ""  (formula "17")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                                                    (rule "impLeft" (formula "40") (userinteraction))
                                                    (branch "Case 1"
                                                       (rule "wellFormedAnonEQ" (formula "40") (term "1,1,0") (ifseqformula "17"))
@@ -2083,12 +2083,12 @@
                                  (branch "Case 1"
                                     (rule "andRight" (formula "30") (userinteraction))
                                     (branch "Case 1"
-                                        (builtin "Use Dependency Contract" (formula "30") (term "1") (ifInst ""  (formula "24") (term "0")) (ifInst ""  (formula "24")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"))
-                                        (builtin "Use Dependency Contract" (formula "28") (term "1,1") (ifInst ""  (formula "19") (term "0")) (ifInst ""  (formula "19")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"))
-                                        (builtin "Use Dependency Contract" (formula "29") (term "1,1") (ifInst ""  (formula "14") (term "0")) (ifInst ""  (formula "14")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"))
-                                        (builtin "Use Dependency Contract" (formula "33") (term "0") (ifInst ""  (formula "24") (term "0")) (ifInst ""  (formula "24")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
-                                        (builtin "Use Dependency Contract" (formula "31") (term "1,1") (ifInst ""  (formula "19") (term "0")) (ifInst ""  (formula "19")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
-                                        (builtin "Use Dependency Contract" (formula "32") (term "1,1") (ifInst ""  (formula "14") (term "0")) (ifInst ""  (formula "14")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                        (builtin "Use Dependency Contract" (formula "30") (term "1") (ifInst ""  (formula "24") (term "0")) (ifInst ""  (formula "24")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"))
+                                        (builtin "Use Dependency Contract" (formula "28") (term "1,1") (ifInst ""  (formula "19") (term "0")) (ifInst ""  (formula "19")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"))
+                                        (builtin "Use Dependency Contract" (formula "29") (term "1,1") (ifInst ""  (formula "14") (term "0")) (ifInst ""  (formula "14")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"))
+                                        (builtin "Use Dependency Contract" (formula "33") (term "0") (ifInst ""  (formula "24") (term "0")) (ifInst ""  (formula "24")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
+                                        (builtin "Use Dependency Contract" (formula "31") (term "1,1") (ifInst ""  (formula "19") (term "0")) (ifInst ""  (formula "19")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
+                                        (builtin "Use Dependency Contract" (formula "32") (term "1,1") (ifInst ""  (formula "14") (term "0")) (ifInst ""  (formula "14")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
                                        (rule "wellFormedAnonEQ" (formula "28") (term "0,1,0,0") (ifseqformula "19"))
                                        (rule "wellFormedAnonEQ" (formula "29") (term "1,1,0,0") (ifseqformula "19"))
                                        (rule "wellFormedAnonEQ" (formula "29") (term "0,1,0,0") (ifseqformula "14"))
@@ -2949,8 +2949,8 @@
                               (branch "Case 1"
                                  (rule "andRight" (formula "24") (userinteraction))
                                  (branch "Case 1"
-                                     (builtin "Use Dependency Contract" (formula "24") (ifInst ""  (formula "18") (term "0")) (ifInst ""  (formula "18")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
-                                     (builtin "Use Dependency Contract" (formula "22") (term "1,1") (ifInst ""  (formula "13") (term "0")) (ifInst ""  (formula "13")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                     (builtin "Use Dependency Contract" (formula "24") (ifInst ""  (formula "18") (term "0")) (ifInst ""  (formula "18")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
+                                     (builtin "Use Dependency Contract" (formula "22") (term "1,1") (ifInst ""  (formula "13") (term "0")) (ifInst ""  (formula "13")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
                                     (rule "wellFormedAnonEQ" (formula "22") (term "0,1,0,0") (ifseqformula "13"))
                                     (rule "wellFormedAnonEQ" (formula "23") (term "1,1,0,0") (ifseqformula "13"))
                                     (rule "wellFormedAnonEQ" (formula "22") (term "1,1,0,0") (ifseqformula "18"))
@@ -4207,8 +4207,8 @@
                                     )
                                  )
                                  (branch "Case 2"
-                                     (builtin "Use Dependency Contract" (formula "24") (ifInst ""  (formula "18") (term "0")) (ifInst ""  (formula "18")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"))
-                                     (builtin "Use Dependency Contract" (formula "22") (term "1,1") (ifInst ""  (formula "13") (term "0")) (ifInst ""  (formula "13")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                     (builtin "Use Dependency Contract" (formula "24") (ifInst ""  (formula "18") (term "0")) (ifInst ""  (formula "18")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"))
+                                     (builtin "Use Dependency Contract" (formula "22") (term "1,1") (ifInst ""  (formula "13") (term "0")) (ifInst ""  (formula "13")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"))
                                     (rule "wellFormedAnonEQ" (formula "22") (term "0,1,0,0") (ifseqformula "13"))
                                     (rule "wellFormedAnonEQ" (formula "23") (term "1,1,0,0") (ifseqformula "13"))
                                     (rule "wellFormedAnonEQ" (formula "22") (term "1,1,0,0") (ifseqformula "18"))
@@ -4357,8 +4357,8 @@
                   (branch "Case 1"
                      (rule "andRight" (formula "18") (userinteraction))
                      (branch "Case 1"
-                         (builtin "Use Dependency Contract" (formula "18") (term "1") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"))
-                         (builtin "Use Dependency Contract" (formula "19") (term "0") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
+                         (builtin "Use Dependency Contract" (formula "18") (term "1") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"))
+                         (builtin "Use Dependency Contract" (formula "19") (term "0") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
                         (rule "wellFormedAnonEQ" (formula "16") (term "1,1,0,0") (ifseqformula "12"))
                         (rule "wellFormedAnonEQ" (formula "17") (term "1,1,0,0") (ifseqformula "12"))
                         (rule "replace_known_right" (formula "16") (term "0,0,0,0,0") (ifseqformula "19"))

@@ -1268,14 +1268,14 @@
             (branch "Case 1"
                (rule "andRight" (formula "22") (userinteraction))
                (branch "Case 1"
-                   (builtin "Use Dependency Contract" (formula "22") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
+                   (builtin "Use Dependency Contract" (formula "22") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
                   (rule "wellFormedAnonEQ" (formula "17") (term "1,1,0,0") (ifseqformula "12"))
                   (rule "replace_known_left" (formula "17") (term "0,1,0,0") (ifseqformula "1"))
                    (builtin "One Step Simplification" (formula "17") (ifInst ""  (formula "18")) (ifInst ""  (formula "5")) (ifInst ""  (formula "1")) (ifInst ""  (formula "11")) (ifInst ""  (formula "7")) (ifInst ""  (formula "23")) (ifInst ""  (formula "7")))
                   (rule "closeFalse" (formula "17"))
                )
                (branch "Case 2"
-                   (builtin "Use Dependency Contract" (formula "22") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"))
+                   (builtin "Use Dependency Contract" (formula "22") (ifInst ""  (formula "12") (term "0")) (ifInst ""  (formula "12")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"))
                   (rule "wellFormedAnonEQ" (formula "17") (term "1,1,0,0") (ifseqformula "12"))
                   (rule "replace_known_left" (formula "17") (term "0,1,0,0") (ifseqformula "1"))
                    (builtin "One Step Simplification" (formula "17") (ifInst ""  (formula "19")) (ifInst ""  (formula "4")) (ifInst ""  (formula "1")) (ifInst ""  (formula "11")) (ifInst ""  (formula "8")) (ifInst ""  (formula "23")) (ifInst ""  (formula "8")))
@@ -1521,16 +1521,16 @@
                                   (builtin "One Step Simplification" (formula "1") (userinteraction))
                                  (rule "castedGetAny" (formula "1") (term "0,0,0,1,0") (userinteraction))
                                  (rule "castedGetAny" (formula "1") (term "0,0,1,1,0") (userinteraction))
-                                 (rule "eqTermCut" (formula "1") (term "0,1,1,0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                                 (rule "eqTermCut" (formula "1") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                                  (branch "Assume graph.arcs.seq@heapAfter_JMERuleError = graph.arcs.seq"
                                     (rule "applyEq" (formula "2") (term "0,0,0,1,1,0") (ifseqformula "1") (userinteraction))
                                     (rule "applyEq" (formula "2") (term "0,0,0,0,1,0") (ifseqformula "1") (userinteraction))
                                     (rule "applyEq" (formula "2") (term "0,1,1,0,0") (ifseqformula "1") (userinteraction))
-                                    (rule "eqTermCut" (formula "41") (term "0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                                    (rule "eqTermCut" (formula "41") (term "0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                                     (branch "Assume java_util_Collection_seq_1<<selectSK>> = graph.arcs.seq"
@@ -8967,8 +8967,8 @@
                         )
                         (branch "Pre (JMERuleError)"
                             (builtin "One Step Simplification" (formula "47") (ifInst ""  (formula "46")) (ifInst ""  (formula "45")) (ifInst ""  (formula "43")) (ifInst ""  (formula "46")) (ifInst ""  (formula "45")) (ifInst ""  (formula "43")))
-                           (rule "eqTermCut" (formula "39") (term "0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                           (rule "eqTermCut" (formula "39") (term "0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                            (branch "Assume java_util_Collection_seq_1<<selectSK>> = graph.arcs.seq"
@@ -18728,8 +18728,8 @@
                                        (rule "notRight" (formula "59"))
                                        (rule "Definition_axiom_for_hasCorrectDimensionsArcs_in_fr_up_xlim_sic_ig_jerboa_jme_model_JMEGraph" (formula "1") (term "0") (inst "i=i_3") (ifseqformula "55") (userinteraction))
                                         (builtin "One Step Simplification" (formula "1") (userinteraction))
-                                       (rule "eqTermCut" (formula "1") (term "0,0,0,0,0,1,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                                       (rule "eqTermCut" (formula "1") (term "0,0,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                                        (branch "Assume graph.arcs.seq@heapAfter_JMERuleError = graph.arcs.seq"
@@ -18738,8 +18738,8 @@
                                           (rule "applyEq" (formula "2") (term "0,1,1,0,0") (ifseqformula "1") (userinteraction))
                                           (rule "castedGetAny" (formula "2") (term "0,0,1,1,0") (userinteraction))
                                           (rule "castedGetAny" (formula "2") (term "0,0,0,1,0") (userinteraction))
-                                          (rule "eqTermCut" (formula "41") (term "0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                                          (rule "eqTermCut" (formula "41") (term "0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                                           (branch "Assume java_util_Collection_seq_1<<selectSK>> = graph.arcs.seq"
@@ -26276,8 +26276,8 @@
                               )
                               (branch "Pre (JMERuleError)"
                                   (builtin "One Step Simplification" (formula "48") (ifInst ""  (formula "47")) (ifInst ""  (formula "46")) (ifInst ""  (formula "44")) (ifInst ""  (formula "47")) (ifInst ""  (formula "46")) (ifInst ""  (formula "44")))
-                                 (rule "eqTermCut" (formula "39") (term "0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                                 (rule "eqTermCut" (formula "39") (term "0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                                  (branch "Assume java_util_Collection_seq_1<<selectSK>> = graph.arcs.seq"
@@ -36748,15 +36748,15 @@
                                           (rule "allRight" (formula "48") (inst "sk=a_0") (userinteraction))
                                           (rule "impRight" (formula "48"))
                                           (rule "andLeft" (formula "1"))
-                                          (rule "eqTermCut" (formula "50") (term "0,0,0,0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                                          (rule "eqTermCut" (formula "50") (term "0,0,0,0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                                           (branch "Assume graph.arcs.seq@heapAfter_get = graph.arcs.seq"
                                              (rule "applyEq" (formula "51") (term "0,0,0,0,0") (ifseqformula "1") (userinteraction))
                                              (rule "applyEq" (formula "51") (term "0,0,0,0,1") (ifseqformula "1") (userinteraction))
-                                             (rule "eqTermCut" (formula "8") (term "0,0,0,0,0,1,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                                             (rule "eqTermCut" (formula "8") (term "0,0,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                                              (branch "Assume graph.arcs.seq@heapAfter_size[anon({})] = graph.arcs.seq"
@@ -36764,8 +36764,8 @@
                                                 (rule "applyEq" (formula "9") (term "0,0,0,0,0,1,0") (ifseqformula "8") (userinteraction))
                                                 (rule "eqTermCut" (formula "3") (term "0") (inst "s=i_0") (userinteraction))
                                                 (branch "Assume a_0 = i_0"
-                                                   (rule "eqTermCut" (formula "43") (term "0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                                                   (rule "eqTermCut" (formula "43") (term "0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                                                    (branch "Assume java_util_Collection_seq_1<<selectSK>> = graph.arcs.seq"
@@ -43266,7 +43266,7 @@
                                     (branch "Case 2"
                                        (rule "andRight" (formula "48") (userinteraction))
                                        (branch "Case 1"
-                                           (builtin "Use Dependency Contract" (formula "48") (ifInst ""  (formula "29") (term "0")) (ifInst ""  (formula "29")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                           (builtin "Use Dependency Contract" (formula "48") (ifInst ""  (formula "29") (term "0")) (ifInst ""  (formula "29")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph[java.lang.Object::$inv()].JML accessible clause.0"))
                                           (rule "replace_known_left" (formula "40") (term "1,1") (ifseqformula "6") (userinteraction))
                                           (rule "replace_known_right" (formula "40") (term "0,1") (ifseqformula "49") (userinteraction))
                                           (rule "replace_known_left" (formula "40") (term "1,0") (ifseqformula "6") (userinteraction))
@@ -43333,7 +43333,7 @@
                                           (rule "close" (formula "40") (ifseqformula "15"))
                                        )
                                        (branch "Case 2"
-                                           (builtin "Use Dependency Contract" (formula "48") (ifInst ""  (formula "29") (term "0")) (ifInst ""  (formula "29")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                           (builtin "Use Dependency Contract" (formula "48") (ifInst ""  (formula "29") (term "0")) (ifInst ""  (formula "29")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMERule[java.lang.Object::$inv()].JML accessible clause.0"))
                                           (rule "replace_known_left" (formula "40") (term "1,1") (ifseqformula "7") (userinteraction))
                                           (rule "replace_known_left" (formula "40") (term "1,0") (ifseqformula "7") (userinteraction))
                                            (builtin "One Step Simplification" (formula "40") (ifInst ""  (formula "45")) (ifInst ""  (formula "49")))
@@ -43593,8 +43593,8 @@
                         )
                         (branch "Null Reference (i < leftArcsSize = null)"
                             (builtin "One Step Simplification" (formula "1"))
-                           (rule "eqTermCut" (formula "39") (term "0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                           (rule "eqTermCut" (formula "39") (term "0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                            (branch "Assume java_util_Collection_seq_1<<selectSK>> = graph.arcs.seq"
@@ -47682,8 +47682,8 @@
                   )
                   (branch "Null Reference (i < leftArcsSize = null)"
                       (builtin "One Step Simplification" (formula "1"))
-                     (rule "eqTermCut" (formula "36") (term "0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                     (rule "eqTermCut" (formula "36") (term "0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                      (branch "Assume java_util_Collection_seq_1<<selectSK>> = graph.arcs.seq"
@@ -51441,8 +51441,8 @@
                (branch "ClassCastException (!(o instanceof JMEArc))"
                    (builtin "One Step Simplification" (formula "37") (ifInst ""  (formula "38")))
                   (rule "false_right" (formula "44") (userinteraction))
-                  (rule "eqTermCut" (formula "35") (term "0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(graph,
+                  (rule "eqTermCut" (formula "35") (term "0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(graph,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$arcs),
             java.util.Collection::$seq)") (userinteraction))
                   (branch "Assume java_util_Collection_seq_1<<selectSK>> = graph.arcs.seq"

@@ -608,12 +608,12 @@
                         (rule "closeTrue" (formula "42"))
                      )
                      (branch "Case 2"
-                        (rule "eqTermCut" (formula "42") (term "0,1") (inst "s=Seq::select(anon_heap_getHooks,
+                        (rule "eqTermCut" (formula "42") (term "0,1") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                         (branch "Assume result_getHooks.seq@heapAfter_size = result_getHooks.seq@anon_heap_getHooks"
                            (rule "applyEq" (formula "43") (term "0,1") (ifseqformula "1") (userinteraction))
-                            (builtin "Use Dependency Contract" (formula "43") (ifInst ""  (formula "31") (term "0")) (ifInst ""  (formula "31")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMENode[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                            (builtin "Use Dependency Contract" (formula "43") (ifInst ""  (formula "31") (term "0")) (ifInst ""  (formula "31")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMENode[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                            (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "27") (inst "i=i_1") (ifseqformula "41") (userinteraction))
                            (rule "allLeftHide" (formula "27") (inst "t=j_0") (userinteraction))
                            (rule "impLeft" (formula "27") (userinteraction))
@@ -735,7 +735,7 @@
                            (branch "Case 2"
                               (rule "createdDefinition" (formula "27") (term "0") (userinteraction))
                               (rule "castedGetAny" (formula "27") (term "1,0") (userinteraction))
-                              (rule "eqTermCut" (formula "27") (term "0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                              (rule "eqTermCut" (formula "27") (term "0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                               (branch "Assume result_getHooks.seq@heapAfter_getHooks = result_getHooks.seq@anon_heap_getHooks"
@@ -1451,8 +1451,8 @@
                                   (builtin "One Step Simplification" (formula "74") (ifInst ""  (formula "65")) (userinteraction))
                                  (rule "andRight" (formula "74") (userinteraction))
                                  (branch "Case 1"
-                                    (rule "eqTermCut" (formula "74") (term "0,1,1,0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
+                                    (rule "eqTermCut" (formula "74") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))
@@ -1475,8 +1475,8 @@
                                           (rule "ineffectiveCast" (formula "9") (term "0") (ifseqformula "8") (userinteraction))
                                           (rule "seqGetAlphaCast" (formula "50") (term "0") (userinteraction))
                                           (rule "ineffectiveCast2" (formula "50") (term "0") (ifseqformula "9") (userinteraction))
-                                          (rule "eqTermCut" (formula "33") (term "0,0,0,0,0,0,0,1,0") (inst "s=Seq::select(heap,
-            java.util.List::final(fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
+                                          (rule "eqTermCut" (formula "33") (term "0,0,0,0,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))
@@ -10662,12 +10662,12 @@
                                                                      (rule "ineffectiveCast2" (formula "28") (term "0") (ifseqformula "37") (userinteraction))
                                                                      (rule "andRight" (formula "110") (userinteraction))
                                                                      (branch "Case 1"
-                                                                         (builtin "Use Dependency Contract" (formula "110") (ifInst ""  (formula "100") (term "0")) (ifInst ""  (formula "100")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                                                         (builtin "Use Dependency Contract" (formula "105") (term "1,1") (ifInst ""  (formula "84") (term "0")) (ifInst ""  (formula "84")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                                                         (builtin "Use Dependency Contract" (formula "106") (term "1,1") (ifInst ""  (formula "74") (term "0")) (ifInst ""  (formula "74")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                                                         (builtin "Use Dependency Contract" (formula "107") (term "1,1") (ifInst ""  (formula "107") (term "0,1,1")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                                                         (builtin "Use Dependency Contract" (formula "108") (term "1,1") (ifInst ""  (formula "69") (term "0")) (ifInst ""  (formula "69")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                                                         (builtin "Use Dependency Contract" (formula "109") (term "1,1") (ifInst ""  (formula "49") (term "0")) (ifInst ""  (formula "49")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                                                                         (builtin "Use Dependency Contract" (formula "110") (ifInst ""  (formula "100") (term "0")) (ifInst ""  (formula "100")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                                                         (builtin "Use Dependency Contract" (formula "105") (term "1,1") (ifInst ""  (formula "84") (term "0")) (ifInst ""  (formula "84")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                                                         (builtin "Use Dependency Contract" (formula "106") (term "1,1") (ifInst ""  (formula "74") (term "0")) (ifInst ""  (formula "74")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                                                         (builtin "Use Dependency Contract" (formula "107") (term "1,1") (ifInst ""  (formula "107") (term "0,1,1")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                                                         (builtin "Use Dependency Contract" (formula "108") (term "1,1") (ifInst ""  (formula "69") (term "0")) (ifInst ""  (formula "69")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                                                         (builtin "Use Dependency Contract" (formula "109") (term "1,1") (ifInst ""  (formula "49") (term "0")) (ifInst ""  (formula "49")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                                                                         (rule "typeEqDerived" (formula "37") (term "0") (ifseqformula "34"))
                                                                          (builtin "One Step Simplification" (formula "31"))
                                                                          (builtin "One Step Simplification" (formula "37"))
@@ -22041,7 +22041,7 @@
                                                 (rule "andLeft" (formula "2"))
                                                 (rule "eqTermCut" (formula "3") (term "1,1") (inst "s=j_0") (userinteraction))
                                                 (branch "Assume i_0 = j_0"
-                                                   (rule "eqTermCut" (formula "1") (term "0,0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                                                   (rule "eqTermCut" (formula "1") (term "0,0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                    (branch "Assume result_getHooks.seq@heapAfter_contains = result_getHooks.seq@anon_heap_getHooks"
@@ -22128,7 +22128,7 @@
                                                             (rule "notRight" (formula "64"))
                                                             (rule "ifthenelse_split" (formula "63") (term "0") (userinteraction))
                                                             (branch "exists int i; ( i < (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)java_util_Collection_seq_5<<selectSK>>[i_0].orbit.dim.length & i >= 0 & (fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)java_util_Collection_seq_5<<selectSK>>[i_0].orbit.dim[i]@heapAfter_contains_0 = -1) TRUE"
-                                                               (rule "eqTermCut" (formula "63") (term "0,0,0,0,1,0,0,0") (inst "s=Seq::select(anon_heap_getHooks,
+                                                               (rule "eqTermCut" (formula "63") (term "0,0,0,0,1,0,0,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                                (branch "Assume java_util_Collection_seq_5<<selectSK>> = result_getHooks.seq@anon_heap_getHooks"
@@ -23685,7 +23685,7 @@
                                                    (branch "Case 2"
                                                       (rule "notLeft" (formula "3"))
                                                       (rule "notLeft" (formula "7"))
-                                                      (rule "eqTermCut" (formula "1") (term "0,0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                                                      (rule "eqTermCut" (formula "1") (term "0,0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                       (branch "Assume result_getHooks.seq@heapAfter_contains = result_getHooks.seq@anon_heap_getHooks"
@@ -24006,7 +24006,7 @@
                                                                (rule "closeFalse" (formula "7"))
                                                             )
                                                             (branch "Case 2"
-                                                               (rule "eqTermCut" (formula "34") (term "0,0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                                                               (rule "eqTermCut" (formula "34") (term "0,0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                                (branch "Assume result_getHooks.seq@heapAfter_getHooks = result_getHooks.seq@anon_heap_getHooks"
@@ -25912,7 +25912,7 @@
                                                                      (rule "Partial_inv_axiom_for_JML_class_invariant_in_fr_up_xlim_sic_ig_jerboa_jme_model_JMENode_no_7" (formula "13") (ifseqformula "60") (userinteraction))
                                                                      (rule "Partial_inv_axiom_for_JML_class_invariant_in_fr_up_xlim_sic_ig_jerboa_jme_model_JMENode_no_2" (formula "14") (ifseqformula "61") (userinteraction))
                                                                      (rule "notLeft" (formula "14"))
-                                                                      (builtin "Use Dependency Contract" (formula "64") (term "1") (ifInst ""  (formula "48") (term "0")) (ifInst ""  (formula "48")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                                                                      (builtin "Use Dependency Contract" (formula "64") (term "1") (ifInst ""  (formula "48") (term "0")) (ifInst ""  (formula "48")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                                                                      (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "54") (inst "i=i_2") (ifseqformula "75") (userinteraction))
                                                                      (rule "allLeft" (formula "54") (inst "t=j_0") (userinteraction))
                                                                      (rule "impLeft" (formula "54") (userinteraction))
@@ -26221,7 +26221,7 @@
                                                                      (branch "Case 2"
                                                                         (rule "createdDefinition" (formula "54") (term "0") (userinteraction))
                                                                         (rule "castedGetAny" (formula "54") (term "1,0") (userinteraction))
-                                                                        (rule "eqTermCut" (formula "54") (term "0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                                                                        (rule "eqTermCut" (formula "54") (term "0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                                         (branch "Assume result_getHooks.seq@heapAfter_get = result_getHooks.seq@anon_heap_getHooks"
@@ -26247,7 +26247,7 @@
                                                                                  (rule "orRight" (formula "66"))
                                                                                  (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "46") (inst "i=i_2") (ifseqformula "83") (userinteraction))
                                                                                  (rule "allLeft" (formula "46") (inst "t=j_0") (userinteraction))
-                                                                                 (rule "eqTermCut" (formula "46") (term "0,0,1,0,1") (inst "s=Seq::select(anon_heap_getHooks,
+                                                                                 (rule "eqTermCut" (formula "46") (term "0,0,1,0,1") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                                                  (branch "Assume result_getHooks.seq@heapAfter_size = result_getHooks.seq@anon_heap_getHooks"
@@ -26751,7 +26751,7 @@
                                                                               (branch "Case 1"
                                                                                  (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "46") (inst "i=i_2") (ifseqformula "78") (userinteraction))
                                                                                  (rule "allLeft" (formula "46") (inst "t=j_0") (userinteraction))
-                                                                                 (rule "eqTermCut" (formula "46") (term "0,0,1,0,1") (inst "s=Seq::select(anon_heap_getHooks,
+                                                                                 (rule "eqTermCut" (formula "46") (term "0,0,1,0,1") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                                                  (branch "Assume result_getHooks.seq@heapAfter_size = result_getHooks.seq@anon_heap_getHooks"
@@ -26759,7 +26759,7 @@
                                                                                     (rule "castedGetAny" (formula "47") (term "1,0,1") (userinteraction))
                                                                                     (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "39") (inst "i=i_2") (ifseqformula "81") (userinteraction))
                                                                                     (rule "allLeft" (formula "39") (inst "t=j_0") (userinteraction))
-                                                                                    (rule "eqTermCut" (formula "39") (term "0,0,1,0,1") (inst "s=Seq::select(anon_heap_getHooks,
+                                                                                    (rule "eqTermCut" (formula "39") (term "0,0,1,0,1") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                                                     (branch "Assume result_getHooks.seq@heapAfter_getHooks = result_getHooks.seq@anon_heap_getHooks"
@@ -27785,7 +27785,7 @@
                                              )
                                           )
                                           (branch "Case 2"
-                                              (builtin "Use Dependency Contract" (formula "61") (ifInst ""  (formula "48") (term "0")) (ifInst ""  (formula "48")) (contract "java.util.List[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                                              (builtin "Use Dependency Contract" (formula "61") (ifInst ""  (formula "48") (term "0")) (ifInst ""  (formula "48")) (contract "java.util.List[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                                              (rule "wellFormedAnonEQ" (formula "51") (term "0,1,0,0") (ifseqformula "39"))
                                              (rule "wellFormedAnonEQ" (formula "51") (term "1,1,0,0") (ifseqformula "48"))
                                              (rule "wellFormedAnon" (formula "51") (term "0,0,1,0,0"))
@@ -27942,8 +27942,8 @@
                                              (rule "andLeft" (formula "8"))
                                              (rule "andLeft" (formula "8"))
                                              (rule "notLeft" (formula "8"))
-                                              (builtin "Use Dependency Contract" (formula "66") (term "1") (ifInst ""  (formula "52") (term "0")) (ifInst ""  (formula "52")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMENode[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
-                                              (builtin "Use Dependency Contract" (formula "55") (term "1,1") (ifInst ""  (formula "43") (term "0")) (ifInst ""  (formula "43")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMENode[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                                              (builtin "Use Dependency Contract" (formula "66") (term "1") (ifInst ""  (formula "52") (term "0")) (ifInst ""  (formula "52")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMENode[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
+                                              (builtin "Use Dependency Contract" (formula "55") (term "1,1") (ifInst ""  (formula "43") (term "0")) (ifInst ""  (formula "43")) (contract "fr.up.xlim.sic.ig.jerboa.jme.model.JMENode[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                                              (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "34") (inst "i=i_2") (ifseqformula "65") (userinteraction))
                                              (rule "allLeft" (formula "34") (inst "t=j_0") (userinteraction))
                                              (rule "impLeft" (formula "34") (userinteraction))
@@ -28135,7 +28135,7 @@
                                                 (rule "seqGetAlphaCast" (formula "9") (term "1") (userinteraction))
                                                 (rule "ineffectiveCast" (formula "9") (term "0") (ifseqformula "8") (userinteraction))
                                                 (rule "hide_left" (formula "36") (userinteraction))
-                                                (rule "eqTermCut" (formula "36") (term "0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                                                (rule "eqTermCut" (formula "36") (term "0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                                 (branch "Assume result_getHooks.seq@heapAfter_getHooks = result_getHooks.seq@anon_heap_getHooks"
@@ -29363,7 +29363,7 @@
                                                 (rule "applyEq" (formula "50") (term "1") (ifseqformula "11"))
                                                 (rule "lenNonNegative" (formula "34") (term "0"))
                                                 (rule "inEqSimp_commuteLeq" (formula "34"))
-                                                 (builtin "Use Dependency Contract" (formula "76") (ifInst ""  (formula "59") (term "0")) (ifInst ""  (formula "59")) (contract "java.util.List[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                                 (builtin "Use Dependency Contract" (formula "76") (ifInst ""  (formula "59") (term "0")) (ifInst ""  (formula "59")) (contract "java.util.List[java.lang.Object::$inv()].JML accessible clause.0"))
                                                 (rule "wellFormedAnonEQ" (formula "62") (term "0,1,0,0") (ifseqformula "53"))
                                                 (rule "wellFormedAnonEQ" (formula "62") (term "1,1,0,0") (ifseqformula "59"))
                                                 (rule "replaceKnownSelect_taclet21001000001000_22" (formula "62") (term "0,1,0,0,0"))
@@ -29814,7 +29814,7 @@
                                                    (rule "applyEq" (formula "50") (term "1") (ifseqformula "11"))
                                                    (rule "lenNonNegative" (formula "34") (term "0"))
                                                    (rule "inEqSimp_commuteLeq" (formula "34"))
-                                                    (builtin "Use Dependency Contract" (formula "77") (ifInst ""  (formula "59") (term "0")) (ifInst ""  (formula "59")) (contract "java.util.List[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                                    (builtin "Use Dependency Contract" (formula "77") (ifInst ""  (formula "59") (term "0")) (ifInst ""  (formula "59")) (contract "java.util.List[java.lang.Object::$inv()].JML accessible clause.0"))
                                                    (rule "wellFormedAnonEQ" (formula "62") (term "1,1,0,0") (ifseqformula "59"))
                                                    (rule "wellFormedAnonEQ" (formula "62") (term "0,1,0,0") (ifseqformula "53"))
                                                    (rule "replaceKnownSelect_taclet21001000001000_22" (formula "62") (term "0,1,0,0,0"))
@@ -29856,7 +29856,7 @@
                                                    (rule "applyEq" (formula "50") (term "1") (ifseqformula "11"))
                                                    (rule "lenNonNegative" (formula "34") (term "0"))
                                                    (rule "inEqSimp_commuteLeq" (formula "34"))
-                                                    (builtin "Use Dependency Contract" (formula "79") (ifInst ""  (formula "60") (term "0")) (ifInst ""  (formula "60")) (contract "java.util.List[java.lang.Object::<inv>()].JML accessible clause.0"))
+                                                    (builtin "Use Dependency Contract" (formula "79") (ifInst ""  (formula "60") (term "0")) (ifInst ""  (formula "60")) (contract "java.util.List[java.lang.Object::$inv()].JML accessible clause.0"))
                                                    (rule "wellFormedAnonEQ" (formula "63") (term "0,1,0,0") (ifseqformula "53"))
                                                    (rule "wellFormedAnonEQ" (formula "63") (term "1,1,0,0") (ifseqformula "60"))
                                                    (rule "replaceKnownSelect_taclet21001000001000_22" (formula "63") (term "0,1,0,0,0"))
@@ -30303,7 +30303,7 @@
                                     (rule "notLeft" (formula "11"))
                                     (rule "notLeft" (formula "10"))
                                     (rule "notLeft" (formula "9"))
-                                     (builtin "Use Dependency Contract" (formula "68") (ifInst ""  (formula "44") (term "0")) (ifInst ""  (formula "44")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::<inv>()].JML accessible clause.0") (userinteraction))
+                                     (builtin "Use Dependency Contract" (formula "68") (ifInst ""  (formula "44") (term "0")) (ifInst ""  (formula "44")) (contract "up.jerboa.core.JerboaOrbit[java.lang.Object::$inv()].JML accessible clause.0") (userinteraction))
                                     (rule "impLeft" (formula "54") (userinteraction))
                                     (branch "Case 1"
                                        (rule "Partial_inv_axiom_for_JML_class_invariant_in_java_util_Collection_no_1" (formula "42") (inst "i=i_1") (ifseqformula "66") (userinteraction))
@@ -30499,7 +30499,7 @@
                                        (branch "Case 2"
                                           (rule "createdDefinition" (formula "42") (term "0") (userinteraction))
                                           (rule "castedGetAny" (formula "42") (term "1,0") (userinteraction))
-                                          (rule "eqTermCut" (formula "42") (term "0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                                          (rule "eqTermCut" (formula "42") (term "0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                           (branch "Assume result_getHooks.seq@heapAfter_size = result_getHooks.seq@anon_heap_getHooks"
@@ -36153,7 +36153,7 @@
                                     (branch "Case 2"
                                        (rule "createdDefinition" (formula "41") (term "0") (userinteraction))
                                        (rule "castedGetAny" (formula "41") (term "1,0") (userinteraction))
-                                       (rule "eqTermCut" (formula "41") (term "0,1,0") (inst "s=Seq::select(anon_heap_getHooks,
+                                       (rule "eqTermCut" (formula "41") (term "0,1,0") (inst "s=select<[Seq]>(anon_heap_getHooks,
             result_getHooks,
             java.util.Collection::$seq)") (userinteraction))
                                        (branch "Assume result_getHooks.seq@heapAfter_size = result_getHooks.seq@anon_heap_getHooks"
@@ -41375,8 +41375,8 @@
                (rule "andRight" (formula "45") (userinteraction))
                (branch "Case 1"
                   (rule "notRight" (formula "45"))
-                  (rule "eqTermCut" (formula "1") (term "0,1,1,0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
+                  (rule "eqTermCut" (formula "1") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))
@@ -41388,8 +41388,8 @@
                      (rule "andLeft" (formula "2"))
                      (rule "andLeft" (formula "2"))
                      (rule "andLeft" (formula "4"))
-                     (rule "eqTermCut" (formula "30") (term "0,0,0,0,1,0") (inst "s=Seq::select(heap,
-            java.util.List::final(fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::final(rule,
+                     (rule "eqTermCut" (formula "30") (term "0,0,0,0,1,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(final<[fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph]>(rule,
                                                                                      fr.up.xlim.sic.ig.jerboa.jme.model.JMERule::$left),
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))

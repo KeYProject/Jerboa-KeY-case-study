@@ -118,8 +118,8 @@
  (builtin "One Step Simplification" (formula "9"))
 (rule "equiv_right" (formula "9") (userinteraction))
 (branch "Case '->'"
-   (rule "eqTermCut" (formula "10") (term "0,1,1,0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(self,
+   (rule "eqTermCut" (formula "10") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(self,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))
    (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::$orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.footprint) else ({})))] = self.nodes.seq"
@@ -222,9 +222,9 @@
                         (rule "replace_known_right" (formula "27") (term "0,0") (ifseqformula "24") (userinteraction))
                          (builtin "One Step Simplification" (formula "27"))
                         (rule "notRight" (formula "27") (userinteraction))
-                        (rule "eqTermCut" (formula "5") (term "0") (inst "s=int::select(heap,
-            int[]::final(up.jerboa.core.JerboaOrbit::final((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(any::seqGet(Seq::select(heap,
-                                                                                                                                java.util.List::final(self,
+                        (rule "eqTermCut" (formula "5") (term "0") (inst "s=select<[int]>(heap,
+            final<[int[]]>(final<[up.jerboa.core.JerboaOrbit]>((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(any::seqGet(select<[Seq]>(heap,
+                                                                                                                                final<[java.util.List]>(self,
                                                                                                                                                       fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
                                                                                                                                 java.util.Collection::$seq),
                                                                                                                     i_1_0)),
@@ -1593,7 +1593,7 @@
                 (builtin "One Step Simplification" (formula "9"))
                (rule "true_left" (formula "9"))
                (rule "cut_direct" (formula "36") (term "1"))
-               (branch "CUT: int::select(heap, null, arr(j_0)) <= modDim TRUE"
+               (branch "CUT: select<[int]>(heap, null, arr(j_0)) <= modDim TRUE"
                    (builtin "One Step Simplification" (formula "37"))
                   (rule "inEqSimp_geqRight" (formula "37"))
                   (rule "mul_literals" (formula "1") (term "1,0,0"))
@@ -1687,7 +1687,7 @@
                      (rule "closeFalse" (formula "11"))
                   )
                )
-               (branch "CUT: int::select(heap, null, arr(j_0)) <= modDim FALSE"
+               (branch "CUT: select<[int]>(heap, null, arr(j_0)) <= modDim FALSE"
                    (builtin "One Step Simplification" (formula "37"))
                   (rule "false_right" (formula "37"))
                   (rule "inEqSimp_leqRight" (formula "36"))
@@ -2076,8 +2076,8 @@
    )
 )
 (branch "Case '<-'"
-   (rule "eqTermCut" (formula "1") (term "0,1,1,0,0") (inst "s=Seq::select(heap,
-            java.util.List::final(self,
+   (rule "eqTermCut" (formula "1") (term "0,1,1,0,0") (inst "s=select<[Seq]>(heap,
+            final<[java.util.List]>(self,
                                   fr.up.xlim.sic.ig.jerboa.jme.model.JMEGraph::$nodes),
             java.util.Collection::$seq)") (userinteraction))
    (branch "Assume self.nodes.seq@heap[anon( allLocs setMinus {(self, JMEGraph::$nodes)} cup self.nodes.footprint cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ({((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]), JMENode::$orbit)}) else ({})) cup infiniteUnion{int i;}(if (( 0 <= i & i < self.nodes.seq.length)<<SC>>) then ((fr.up.xlim.sic.ig.jerboa.jme.model.JMENode)(self.nodes.seq[i]).orbit.dim.*) else ({})))] = self.nodes.seq"
